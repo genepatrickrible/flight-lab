@@ -537,7 +537,9 @@
       "name": "Mehmed Said San",
       "role": "student",
       "group": "Graduate students",
-      "title": "Graduate Researcher"
+      "title": "Graduate Researcher",
+      "photo": "static/images/people/mehmed-said-san.jpg",
+      "photo_ok": true
     },
     {
       "name": "Zohrab Aliyev",
@@ -560,35 +562,45 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Humanoid Robotics Team",
-      "area": "humanoid-robotics"
+      "area": "humanoid-robotics",
+      "photo": "static/images/people/william-perkins.jpg",
+      "photo_ok": true
     },
     {
       "name": "Eric Popa",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/eric-popa.jpg",
+      "photo_ok": true
     },
     {
       "name": "Michael Demattia",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner (Team Lead)",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/michael-demattia.jpg",
+      "photo_ok": true
     },
     {
       "name": "Halle Rogers",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/halle-rogers.jpg",
+      "photo_ok": true
     },
     {
       "name": "Benjamin Killebrew",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/benjamin-killebrew.jpg",
+      "photo_ok": true
     },
     {
       "name": "Roxanne Farahi",
@@ -611,28 +623,36 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/aarav-sahoo.jpg",
+      "photo_ok": true
     },
     {
       "name": "Ashton Tran",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/ashton-tran.jpg",
+      "photo_ok": true
     },
     {
       "name": "Tanush Jegannathan",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/tanush-jegannathan.jpg",
+      "photo_ok": true
     },
     {
       "name": "Vincent Guo",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/vincent-guo.jpg",
+      "photo_ok": true
     },
     {
       "name": "Claire Jeong",
@@ -653,7 +673,9 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Surgical Instrument Recognition",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/zoe-williams.jpg",
+      "photo_ok": true
     },
     {
       "name": "Reem Alnuaimi",
@@ -667,14 +689,18 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Microrobot Surgery",
-      "area": "microrobots"
+      "area": "microrobots",
+      "photo": "static/images/people/karan-patmor.jpg",
+      "photo_ok": true
     },
     {
       "name": "Sreehitesh Accham",
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Microrobot Surgery",
-      "area": "microrobots"
+      "area": "microrobots",
+      "photo": "static/images/people/sreehitesh-accham.jpg",
+      "photo_ok": true
     },
     {
       "name": "Reagan Anderson",
@@ -690,7 +716,9 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Obesity Digital Twin",
-      "area": "digital-twin"
+      "area": "digital-twin",
+      "photo": "static/images/people/swatika-sivaramasubramaniam.jpg",
+      "photo_ok": true
     },
     {
       "name": "Muhammad Irfaan Imithias Khan",
@@ -704,7 +732,9 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Obesity Digital Twin",
-      "area": "digital-twin"
+      "area": "digital-twin",
+      "photo": "static/images/people/sanjeev-santhosh.jpg",
+      "photo_ok": true
     },
     {
       "name": "Willow Huse",
@@ -718,7 +748,9 @@
       "role": "student",
       "group": "Senior design team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
-      "area": "kilimodrone"
+      "area": "kilimodrone",
+      "photo": "static/images/people/nicholas-ashmore.jpg",
+      "photo_ok": true
     },
     {
       "name": "Elisha Brabson-Hughes",
@@ -734,21 +766,27 @@
       "role": "student",
       "group": "Senior design team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
-      "area": "kilimodrone"
+      "area": "kilimodrone",
+      "photo": "static/images/people/steven-chen.jpg",
+      "photo_ok": true
     },
     {
       "name": "Brennan Lee",
       "role": "student",
       "group": "Senior design team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
-      "area": "kilimodrone"
+      "area": "kilimodrone",
+      "photo": "static/images/people/brennan-lee.jpg",
+      "photo_ok": true
     },
     {
       "name": "Joshua Esteves Pereira",
       "role": "student",
       "group": "Senior design team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
-      "area": "kilimodrone"
+      "area": "kilimodrone",
+      "photo": "static/images/people/joshua-esteves-pereira.jpg",
+      "photo_ok": true
     },
     {
       "name": "Jindong Tan, PhD",
@@ -816,7 +854,9 @@
       "role": "student",
       "group": "Alumni",
       "title": "Undergraduate Researcher, Microrobot Surgery (MAG-MiNER), Fall 2026",
-      "area": "microrobots"
+      "area": "microrobots",
+      "photo": "static/images/people/di-anthoni-billey.jpg",
+      "photo_ok": true
     }
   ],
   "bold_authors": [
