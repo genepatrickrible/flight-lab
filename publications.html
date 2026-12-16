@@ -19,11 +19,14 @@
   <link rel="icon" type="image/png" sizes="192x192" href="https://genepatrickrible.github.io/flight-lab/static/images/favicon-192.png">
   <link rel="icon" type="image/png" sizes="48x48" href="https://genepatrickrible.github.io/flight-lab/static/images/favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="https://genepatrickrible.github.io/flight-lab/static/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
   <link rel="stylesheet" href="static/css/lab.css">
+  <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,174 +45,287 @@
     "jobTitle": "Teaching Assistant Professor, Department of Applied Engineering"
   },
   "sameAs": [
+    "https://orcid.org/0000-0002-4404-3040",
     "https://www.linkedin.com/in/genepatrickrible/",
+    "https://github.com/genepatrickrible",
+    "https://www.youtube.com/@GenePatrickSalasRible",
     "https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/"
   ]
 }
   </script>
 </head>
-<body>
-<nav class="navbar is-white lab-nav" role="navigation" aria-label="main navigation">
-  <div class="container is-max-desktop">
-    <div class="navbar-brand">
-      <a class="navbar-item lab-brand" href="index.html"><img src="static/images/flight-lab-wing.svg" alt="" class="lab-logo"><strong>FLIGHT Lab</strong></a>
-      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="labMenu">
-        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-      </a>
-    </div>
-    <div id="labMenu" class="navbar-menu"><div class="navbar-end"><a class="navbar-item" href="index.html">Home</a><a class="navbar-item" href="research.html">Research</a><a class="navbar-item" href="people.html">People</a><a class="navbar-item is-active" href="publications.html">Publications</a><a class="navbar-item" href="news.html">News</a><a class="navbar-item" href="join.html">Join</a></div></div>
+<body class="page-publications">
+<header class="lab-nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="lab-brand" href="index.html"><img src="static/images/flight-lab-wing.svg" alt="" class="lab-logo"><span class="brand-text">FLIGHT Lab</span></a>
+    <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="research.html">Research</a><a class="nav-link" href="people.html">People</a><a class="nav-link is-active" href="publications.html">Publications</a><a class="nav-link" href="news.html">News</a><a class="nav-link" href="join.html">Join</a></nav>
   </div>
-</nav>
-<section class="section">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3">Publications</h2>
-    <h3 class="title is-5 mt-5">In preparation</h3><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">STaR-Grasp: Safe, Task-Aware, and Reachable Grasp Selection for Surgical Instrument Handling <span class="tag is-light is-small">Under review</span></p>
-  <p class="is-size-7">A. Hossain, <strong>G. P. S. Rible</strong>, J. C. DeLong, G. J. Mancini, J. Tan, S. Li</p>
-  <p class="is-size-7"><i>Submitted to IEEE ICRA 2027</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">FlowSIS: Instance Segmentation for Surgical Instrument Tray Inspection <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7">K. Li, <strong>G. P. S. Rible</strong>, J. C. DeLong, G. J. Mancini, J. Tan</p>
-  <p class="is-size-7"><i>Target: CVPR</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Physics-Informed Design of a Reconfigurable Soft Robotic Nozzle for Adaptive Airflow Control in Laparoscopic Surgery <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, S. Li, J. Tan</p>
-  <p class="is-size-7"><i>Target: IEEE/RSJ IROS</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Control and Navigation of Magnetically Actuated Microrobots in Vascular Environments: Challenges, Methods, and the Path to Clinical Translation (review) <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>Target: IEEE Transactions on Medical Robotics and Bionics</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Soft Crawling Robots for Intra-Abdominal Imaging: From Rigid Mobile Cameras to Tissue-Adaptive Endoluminal Robots (review) <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>Target: IEEE Transactions on Medical Robotics and Bionics</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Robotic Handling of Surgical Instruments Outside the Patient: Perception, Grasping, Handover, and Workflow Automation (review) <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7">A. Hossain, <strong>G. P. S. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>Target: IEEE Transactions on Medical Robotics and Bionics</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Dynamic wetting of fiber arrays and mammalian fur: from synthetic substrates to biological pelts (review) <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7">J. H. Boger, <strong>G. P. S. Rible</strong>, A. Dickerson</p>
-  <p class="is-size-7"><i>Target: Advances in Colloid and Interface Science</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Generating velocity wells for drop levitation in a vertical wind tunnel <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, T. T. Truscott, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Target: Geophysical Research Letters</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Drop collisions in a vertical wind tunnel <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Target: Geophysical Research Letters</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">A method of generating velocity wells using honeycomb patterns to control the motion of levitating drops <span class="tag is-light is-small">In preparation</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Target: Geophysical Research Letters</i>, In preparation</p>
-  <div class="mt-1"></div>
-</div><h3 class="title is-5 mt-5">2026</h3><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Aerodynamic levitation of nanofluid drops <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, C. K. Traynor, J. T. Watkins, S. J. Raza, H. P. Sebek, A. R. Bottoms, T. T. Truscott, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Physical Review Fluids 11 (5): 053604</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1103/s7rj-swb3" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/levitated-drops/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Fur roughness, density, and length reduce raindrop penetration of mammalian pelts <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, J. M. Wylie, B. K. Elbers, D. J. Dooley, C. L. Thomas, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Bioinspiration and Biomimetics 21: 036008</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1088/1748-3190/ae66c1" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/fur-wetting/fur-pelts/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">NeuVue Perfusion: Geometry-Corrected Quantitative Fluorescence Mapping for Real-Time Assessment of Tissue Viability <span class="tag is-light is-small">Conference</span></p>
-  <p class="is-size-7"><strong>G. P. Rible</strong>, J. C. DeLong, G. J. Mancini, J. Tan</p>
-  <p class="is-size-7"><i>SAGES Annual Meeting, Tampa</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://epostersonline.com/sages2026/node/5788" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-display"></i></span><span>ePoster</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Design of a Tendon-Driven Crawling Mechanism For Improved Visualization in Laparoscopic Surgeries <span class="tag is-light is-small">Poster</span></p>
-  <p class="is-size-7">L. Harvey, B. Shreve, B. Killebrew, A. Tran, R. Farahi, <strong>G. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>Discovery Day, University of Tennessee, Knoxville</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://symposium.foragerone.com/discovery-day-2026/presentations/82500" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link"></i></span><span>Abstract</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Development of a Multi-Camera Laparoscope for Wider Visualization and Guided Trajectory Navigation in Minimally Invasive Surgery <span class="tag is-light is-small">Poster</span></p>
-  <p class="is-size-7">L. Harvey, A. Sahoo, <strong>G. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://symposium.foragerone.com/eureca-2026/presentations/78809" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link"></i></span><span>Abstract</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Development of an Intelligent Robotic Arm System for the Precision Inspection of Surgical Tools <span class="tag is-light is-small">Poster</span></p>
-  <p class="is-size-7">A. Sahoo, K. Li, J. Tan, <strong>G. Rible</strong></p>
-  <p class="is-size-7"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://symposium.foragerone.com/eureca-2026/presentations/78942" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link"></i></span><span>Abstract</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Toward Automated Bimanual Surgical Tool Inspection with Vision Language-Action Models <span class="tag is-light is-small">Poster</span></p>
-  <p class="is-size-7">V. Guo, M. A. Hossain, <strong>G. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://symposium.foragerone.com/eureca-2026/presentations/78926" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link"></i></span><span>Abstract</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Tracking Tissue During Cutting and Deformation in Minimally Invasive Surgery <span class="tag is-light is-small">Poster</span></p>
-  <p class="is-size-7">V. Prakash, <strong>G. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://symposium.foragerone.com/eureca-2026/presentations/78920" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link"></i></span><span>Abstract</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Predictive AI for Optimal Camera Placement in Laparoscopic Surgery <span class="tag is-light is-small">Poster</span></p>
-  <p class="is-size-7">O. McQueen, M. A. Hossain, <strong>G. Rible</strong>, J. Tan</p>
-  <p class="is-size-7"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://symposium.foragerone.com/eureca-2026/presentations/79024" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link"></i></span><span>Abstract</span></a></div>
-</div><h3 class="title is-5 mt-5">2025</h3><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Vertically oriented fiber arrays suppress splashing by restricting spreading of impacting drops <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, S. J. Raza, J. T. Watkins, A. Lin, V. Chakpuang, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Physics of Fluids 37 (9): 092106</i>, 2025</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1063/5.0286271" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/fur-wetting/splash-suppression/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Sequential drop impacts onto horizontal fiber arrays <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, A. Soto, R. C. Shome, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Physics of Fluids 37 (7): 072128 (featured article)</i>, 2025</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1063/5.0281512" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/fur-wetting/sequential-impacts/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Dynamic drop penetration of vertically oriented fiber arrays <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, V. Chakpuang, A. D. Holihan, H. P. Sebek, H. H. Osman, K. R. Brown, W. Wang, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Physics of Fluids 37 (2): 022108 (featured article)</i>, 2025</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1063/5.0246986" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/fur-wetting/vertical-fibers/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><h3 class="title is-5 mt-5">2024</h3><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Dynamic Drop Penetration of Horizontally Oriented Fiber Arrays <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, M. A. Spinazzola III, R. E. Jones III, R. U. Constantin, W. Wang, A. K. Dickerson</p>
-  <p class="is-size-7"><i>Langmuir 40 (26): 13339-13354 (front cover)</i>, 2024</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1021/acs.langmuir.4c00371" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/fur-wetting/horizontal-fibers/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Nonlinear Swing-Up and Stabilization of Inverted Pendulum on a Cart Using Energy Control Method Based on Multiple Lyapunov Functions, Sliding Mode Control, and Pole Placement <span class="tag is-light is-small">Preprint</span></p>
-  <p class="is-size-7"><strong>G. P. Rible</strong></p>
-  <p class="is-size-7"><i>Preprints 2024, 2024051003</i>, 2024</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.20944/preprints202405.1003.v1" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/inverted-pendulum/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><h3 class="title is-5 mt-5">2020</h3><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Modeling and Implementation of Quadcopter Autonomous Flight Based on Alternative Methods to Determine Propeller Parameters <span class="tag is-light is-small">Journal</span></p>
-  <p class="is-size-7"><strong>G. P. Rible</strong>, N. A. Arriola, M. Ramos</p>
-  <p class="is-size-7"><i>Advances in Science, Technology and Engineering Systems Journal 5 (5): 727-741</i>, 2020</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.25046/aj050589" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/quadcopter-failsafe/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div><div class="pub-entry mb-4">
-  <p class="has-text-weight-semibold">Fail-Safe Controller Architectures for Quadcopter with Motor Failures <span class="tag is-light is-small">Conference</span></p>
-  <p class="is-size-7"><strong>G. P. S. Rible</strong>, N. A. A. Arriola, M. C. Ramos</p>
-  <p class="is-size-7"><i>6th International Conference on Control, Automation and Robotics (ICCAR), Best Presentation Award</i>, 2020</p>
-  <div class="mt-1"><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://doi.org/10.1109/ICCAR49639.2020.9108038" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-doi"></i></span><span>DOI</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://genepatrickrible.github.io/quadcopter-failsafe/" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
-</div>
-  </div>
+</header>
+<main><section class="page-banner"><video class="banner-bg" autoplay muted loop playsinline preload="metadata"><source src="static/videos/fur-splash.mp4" type="video/mp4"></video><div class="banner-shade"></div>
+  <div class="wrap banner-inner"><h1 class="banner-title reveal">Publications</h1><p class="banner-sub reveal">Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.</p></div>
 </section>
-<footer class="footer lab-footer">
-  <div class="container is-max-desktop has-text-centered is-size-7">
-    <p>FLIGHT Lab<br>Department of Applied Engineering, Tickle College of Engineering<br>University of Tennessee, Knoxville<br>317 Ferris Hall, 1508 Middle Drive, Knoxville, TN 37996<br><a href="mailto:grible@utk.edu">grible@utk.edu</a></p>
-    <p class="mt-3">&copy; 2026 FLIGHT Lab</p>
+<section class="lab-section"><div class="wrap"><div class="pub-tools reveal"><div class="chips"><button type="button" class="chip is-active" data-filter="">All <span class="count">28</span></button><button type="button" class="chip" data-filter="Journal">Journal <span class="count">8</span></button><button type="button" class="chip" data-filter="Conference">Conference <span class="count">2</span></button><button type="button" class="chip" data-filter="Preprint">Preprint <span class="count">1</span></button><button type="button" class="chip" data-filter="Dissertation">Dissertation <span class="count">1</span></button><button type="button" class="chip" data-filter="Poster">Poster <span class="count">6</span></button><button type="button" class="chip" data-filter="Under review">Under review <span class="count">1</span></button><button type="button" class="chip" data-filter="In preparation">In preparation <span class="count">9</span></button></div><label class="search"><i class="fas fa-magnifying-glass"></i><input type="search" placeholder="Search titles, authors, venues" aria-label="Search publications"></label></div><div class="pub-list"><h2 class="year-title" data-year="2026">2026</h2><article class="pub-card reveal" data-kind="Journal" data-text="shape, oscillation modes, and orientation dynamics of aerodynamically levitated nanofluid drops g. p. s. rible s. j. raza c. k. traynor j. t. watkins h. p. sebek a. r. bottoms t. t. truscott a. k. dickerson physical review fluids 11 (5): 053604">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/levitated-drops.jpg" alt="Shape, oscillation modes, and orientation dynamics of aerodynamically levitated nanofluid drops" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span></div>
+    <h3 class="pub-title">Shape, oscillation modes, and orientation dynamics of aerodynamically levitated nanofluid drops</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, S. J. Raza, C. K. Traynor, J. T. Watkins, H. P. Sebek, A. R. Bottoms, T. T. Truscott, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Physical Review Fluids 11 (5): 053604</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1103/s7rj-swb3" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/levitated-drops/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://journals.aps.org/prfluids/abstract/10.1103/s7rj-swb3" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Publisher page (APS)</span></a><a class="btn btn-sm btn-ghost" href="https://link.aps.org/accepted/10.1103/s7rj-swb3" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Accepted manuscript (APS)</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_4551effc1f514a2483417867e42bd38d.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://journals.aps.org/prfluids/supplemental/10.1103/s7rj-swb3/sm.pdf" target="_blank" rel="noopener"><i class="fas fa-paperclip"></i><span>Supplemental material (APS)</span></a><a class="btn btn-sm btn-ghost" href="https://github.com/genepatrickrible/Aerodynamic-levitation-of-nanofluid-drops" target="_blank" rel="noopener"><i class="fab fa-github"></i><span>Code (GitHub)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.17488370" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Data (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20493438" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>APS DFD 2024 slides</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/playlist?list=PLaxoeadWOB0pN0QxObsl6vmfSh9PKcmg2" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Videos (YouTube playlist)</span></a><a class="btn btn-sm btn-ghost" href="https://meetings-archive.aps.org/dfd/2024/j10/2" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>APS DFD 2024 talk</span></a></div>
   </div>
+</article><article class="pub-card reveal" data-kind="Journal" data-text="fur roughness, density, and length reduce raindrop penetration of mammalian pelts g. p. s. rible j. m. wylie b. k. elbers d. j. dooley c. l. thomas a. k. dickerson bioinspiration and biomimetics 21: 036008">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/fur-pelts.jpg" alt="Fur roughness, density, and length reduce raindrop penetration of mammalian pelts" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span></div>
+    <h3 class="pub-title">Fur roughness, density, and length reduce raindrop penetration of mammalian pelts</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, J. M. Wylie, B. K. Elbers, D. J. Dooley, C. L. Thomas, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Bioinspiration and Biomimetics 21: 036008</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1088/1748-3190/ae66c1" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/fur-pelts/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://iopscience.iop.org/article/10.1088/1748-3190/ae66c1" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Publisher page (IOP)</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_e2d81489481e419ea2f86865cb1419e4.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/static/pdfs/fur-pelts/supplementary.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Supplementary PDF</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.19632180" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Data (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/static/videos/fur-pelts/caribou_teaser.mp4" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Teaser video (caribou)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Conference" data-text="neuvue perfusion: geometry-corrected quantitative fluorescence mapping for real-time assessment of tissue viability g. p. rible j. c. delong g. j. mancini j. tan sages annual meeting, tampa">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-file-lines"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Conference</span></div>
+    <h3 class="pub-title">NeuVue Perfusion: Geometry-Corrected Quantitative Fluorescence Mapping for Real-Time Assessment of Tissue Viability</h3>
+    <p class="pub-authors"><strong>G. P. Rible</strong>, J. C. DeLong, G. J. Mancini, J. Tan</p>
+    <p class="pub-venue"><i>SAGES Annual Meeting, Tampa</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://epostersonline.com/sages2026/node/5788" target="_blank" rel="noopener"><i class="fas fa-display"></i><span>ePoster (SAGES ePosters Online)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Poster" data-text="design of a tendon-driven crawling mechanism for improved visualization in laparoscopic surgeries l. harvey b. shreve b. killebrew a. tran r. farahi g. rible j. tan discovery day, university of tennessee, knoxville">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/crawling-laparoscope-poster.jpg" alt="Design of a Tendon-Driven Crawling Mechanism For Improved Visualization in Laparoscopic Surgeries" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Poster</span></div>
+    <h3 class="pub-title">Design of a Tendon-Driven Crawling Mechanism For Improved Visualization in Laparoscopic Surgeries</h3>
+    <p class="pub-authors">L. Harvey, B. Shreve, B. Killebrew, A. Tran, R. Farahi, <strong>G. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>Discovery Day, University of Tennessee, Knoxville</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://symposium.foragerone.com/discovery-day-2026/presentations/82500" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Abstract (Symposium by ForagerOne)</span></a><a class="btn btn-sm btn-ghost" href="https://studentsuccess.utk.edu/urf/getting-started/share/discovery-day/" target="_blank" rel="noopener"><i class="fas fa-calendar"></i><span>Discovery Day 2026 event page (UTK URF)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Poster" data-text="development of a multi-camera laparoscope for wider visualization and guided trajectory navigation in minimally invasive surgery l. harvey a. sahoo g. rible j. tan eurēca, university of tennessee, knoxville">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-image"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Poster</span></div>
+    <h3 class="pub-title">Development of a Multi-Camera Laparoscope for Wider Visualization and Guided Trajectory Navigation in Minimally Invasive Surgery</h3>
+    <p class="pub-authors">L. Harvey, A. Sahoo, <strong>G. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://symposium.foragerone.com/eureca-2026/presentations/78809" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Abstract (Symposium by ForagerOne)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Poster" data-text="development of an intelligent robotic arm system for the precision inspection of surgical tools a. sahoo k. li j. tan g. rible eurēca, university of tennessee, knoxville">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-image"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Poster</span></div>
+    <h3 class="pub-title">Development of an Intelligent Robotic Arm System for the Precision Inspection of Surgical Tools</h3>
+    <p class="pub-authors">A. Sahoo, K. Li, J. Tan, <strong>G. Rible</strong></p>
+    <p class="pub-venue"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://symposium.foragerone.com/eureca-2026/presentations/78942" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Abstract (Symposium by ForagerOne)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Poster" data-text="toward automated bimanual surgical tool inspection with vision language-action models v. guo m. a. hossain g. rible j. tan eurēca, university of tennessee, knoxville">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-image"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Poster</span></div>
+    <h3 class="pub-title">Toward Automated Bimanual Surgical Tool Inspection with Vision Language-Action Models</h3>
+    <p class="pub-authors">V. Guo, M. A. Hossain, <strong>G. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://symposium.foragerone.com/eureca-2026/presentations/78926" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Abstract (Symposium by ForagerOne)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Poster" data-text="tracking tissue during cutting and deformation in minimally invasive surgery v. prakash g. rible j. tan eurēca, university of tennessee, knoxville">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-image"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Poster</span></div>
+    <h3 class="pub-title">Tracking Tissue During Cutting and Deformation in Minimally Invasive Surgery</h3>
+    <p class="pub-authors">V. Prakash, <strong>G. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://symposium.foragerone.com/eureca-2026/presentations/78920" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Abstract (Symposium by ForagerOne)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Poster" data-text="predictive ai for optimal camera placement in laparoscopic surgery o. mcqueen m. a. hossain g. rible j. tan eurēca, university of tennessee, knoxville">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-image"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Poster</span></div>
+    <h3 class="pub-title">Predictive AI for Optimal Camera Placement in Laparoscopic Surgery</h3>
+    <p class="pub-authors">O. McQueen, M. A. Hossain, <strong>G. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>EURēCA, University of Tennessee, Knoxville</i>, 2026</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://symposium.foragerone.com/eureca-2026/presentations/79024" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Abstract (Symposium by ForagerOne)</span></a></div>
+  </div>
+</article><h2 class="year-title" data-year="2025">2025</h2><article class="pub-card reveal" data-kind="Journal" data-text="vertically oriented fiber arrays suppress splashing by restricting spreading of impacting drops g. p. s. rible s. j. raza j. t. watkins a. lin v. chakpuang a. k. dickerson physics of fluids 37 (9): 092106">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/splash-suppression.jpg" alt="Vertically oriented fiber arrays suppress splashing by restricting spreading of impacting drops" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span></div>
+    <h3 class="pub-title">Vertically oriented fiber arrays suppress splashing by restricting spreading of impacting drops</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, S. J. Raza, J. T. Watkins, A. Lin, V. Chakpuang, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Physics of Fluids 37 (9): 092106</i>, 2025</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1063/5.0286271" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/splash-suppression/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://pubs.aip.org/pof/article/37/9/092106/3361596/Vertically-oriented-fiber-arrays-suppress" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Publisher page (AIP)</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_9df03cd4d3434d5fbd7f0d83bfba29f0.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://par.nsf.gov/servlets/purl/10634950" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Accepted manuscript (PDF)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20765779" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Data/record (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/playlist?list=PLaxoeadWOB0qWujgOiicmYYh0N-iM1qBl" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Videos (YouTube playlist)</span></a><a class="btn btn-sm btn-ghost" href="https://meetings-archive.aps.org/dfd/2024/x10/12" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>APS DFD 2024 talk</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Journal" data-text="sequential drop impacts onto horizontal fiber arrays g. p. s. rible a. soto r. c. shome a. k. dickerson physics of fluids 37 (7): 072128">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/sequential-impacts.jpg" alt="Sequential drop impacts onto horizontal fiber arrays" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span><span class="badge badge-hi"><i class="fas fa-award"></i>Featured article</span></div>
+    <h3 class="pub-title">Sequential drop impacts onto horizontal fiber arrays</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, A. Soto, R. C. Shome, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Physics of Fluids 37 (7): 072128</i>, 2025</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1063/5.0281512" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/sequential-impacts/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://pubs.aip.org/pof/article/37/7/072128/3356112/Sequential-drop-impacts-onto-horizontal-fiber" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Publisher page (AIP)</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_c902c8efda20464bbe6765f314d51e78.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://par.nsf.gov/servlets/purl/10620828" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Accepted manuscript (PDF)</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/static/pdfs/sequential-impacts/supplementary.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Supplementary PDF</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.60893/figshare.pof.c.7871123" target="_blank" rel="noopener"><i class="fas fa-paperclip"></i><span>Supplementary figures (AIP Figshare)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.21203/rs.3.rs-6246510/v1" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Preprint (Research Square)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20707527" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Data/record (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/playlist?list=PLaxoeadWOB0qPAMjG2kt4fil6ploAZoFd" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Videos (YouTube playlist)</span></a><a class="btn btn-sm btn-ghost" href="https://meetings-archive.aps.org/dfd/2024/x10/10" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>APS DFD 2024 talk</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Journal" data-text="dynamic drop penetration of vertically oriented fiber arrays g. p. s. rible v. chakpuang a. d. holihan h. p. sebek h. h. osman k. r. brown w. wang a. k. dickerson physics of fluids 37 (2): 022108">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/vertical-fibers.jpg" alt="Dynamic drop penetration of vertically oriented fiber arrays" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span><span class="badge badge-hi"><i class="fas fa-award"></i>Featured article</span></div>
+    <h3 class="pub-title">Dynamic drop penetration of vertically oriented fiber arrays</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, V. Chakpuang, A. D. Holihan, H. P. Sebek, H. H. Osman, K. R. Brown, W. Wang, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Physics of Fluids 37 (2): 022108</i>, 2025</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1063/5.0246986" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/vertical-fibers/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://pubs.aip.org/pof/article/37/2/022108/3333582/Dynamic-drop-penetration-of-vertically-oriented" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Publisher page (AIP)</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_1660b8085bac4756b340cd5a8759dae1.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://par.nsf.gov/servlets/purl/10570253" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Accepted manuscript (PDF)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20649226" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Data/record (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/playlist?list=PLaxoeadWOB0oCZIeNvpSKCT-catNuo7R8" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Videos (YouTube playlist)</span></a><a class="btn btn-sm btn-ghost" href="https://meetings-archive.aps.org/dfd/2023/x03/11" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>APS DFD 2023 talk</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Journal" data-text="cross-sectional circularity promotes dynamic drop penetration of horizontal fiber arrays g. p. s. rible s. j. raza j. h. boger h. h. osman a. d. holihan b. k. elbers k. r. brown c. m. schenck b. j. reed a. k. dickerson physics of fluids 37 (12): 122110">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/cross-section-circularity.jpg" alt="Cross-sectional circularity promotes dynamic drop penetration of horizontal fiber arrays" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span></div>
+    <h3 class="pub-title">Cross-sectional circularity promotes dynamic drop penetration of horizontal fiber arrays</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, S. J. Raza, J. H. Boger, H. H. Osman, A. D. Holihan, B. K. Elbers, K. R. Brown, C. M. Schenck, B. J. Reed, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Physics of Fluids 37 (12): 122110</i>, 2025</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1063/5.0287633" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/cross-section-circularity/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_166234da311c489191813efbf31a166a.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://par.nsf.gov/servlets/purl/10653639" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Accepted manuscript (PDF)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20800486" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Record (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/playlist?list=PLaxoeadWOB0oTIzQwIoQOGKammav7NOqy" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Videos (YouTube playlist)</span></a><a class="btn btn-sm btn-ghost" href="https://meetings-archive.aps.org/dfd/2024/x10/11" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>APS DFD 2024 talk</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Dissertation" data-text="dynamics of drop impact and infiltration into fur-like structures g. p. s. rible phd dissertation, university of tennessee, knoxville">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-graduation-cap"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Dissertation</span></div>
+    <h3 class="pub-title">Dynamics of Drop Impact and Infiltration into Fur-Like Structures</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong></p>
+    <p class="pub-venue"><i>PhD dissertation, University of Tennessee, Knoxville</i>, 2025</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://trace.tennessee.edu/utk_graddiss/12760" target="_blank" rel="noopener"><i class="fas fa-building-columns"></i><span>TRACE record</span></a><a class="btn btn-sm btn-ghost" href="https://trace.tennessee.edu/bitstreams/804785a4-965f-4774-b82c-28478d01f40e/download" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Full text (PDF)</span></a></div>
+  </div>
+</article><h2 class="year-title" data-year="2024">2024</h2><article class="pub-card reveal" data-kind="Journal" data-text="dynamic drop penetration of horizontally oriented fiber arrays g. p. s. rible m. a. spinazzola iii r. e. jones iii r. u. constantin w. wang a. k. dickerson langmuir 40 (26): 13339-13354">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/horizontal-fibers-langmuir-cover.jpg" alt="Dynamic Drop Penetration of Horizontally Oriented Fiber Arrays" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span><span class="badge badge-hi"><i class="fas fa-award"></i>Front cover</span></div>
+    <h3 class="pub-title">Dynamic Drop Penetration of Horizontally Oriented Fiber Arrays</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, M. A. Spinazzola III, R. E. Jones III, R. U. Constantin, W. Wang, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Langmuir 40 (26): 13339-13354</i>, 2024</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1021/acs.langmuir.4c00371" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/fur-wetting/horizontal-fibers/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://pubs.acs.org/toc/langd5/40/26" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Issue with cover (Langmuir 40(26))</span></a><a class="btn btn-sm btn-ghost" href="https://www.dickersonlab.com/_files/ugd/fb8f64_6e492f14c1104242bcb39ea6ec1b75cd.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Author PDF</span></a><a class="btn btn-sm btn-ghost" href="https://par.nsf.gov/servlets/purl/10513977" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>Full text (PDF)</span></a><a class="btn btn-sm btn-ghost" href="https://pubs.acs.org/doi/suppl/10.1021/acs.langmuir.4c00371/suppl_file/la4c00371_si_006.pdf" target="_blank" rel="noopener"><i class="fas fa-link"></i><span>Supporting information (ACS)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20597232" target="_blank" rel="noopener"><i class="fas fa-database"></i><span>Record (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/playlist?list=PLaxoeadWOB0rSAa_1hSGdGaYPtqpKpZR9" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Videos (YouTube playlist)</span></a><a class="btn btn-sm btn-ghost" href="https://meetings-archive.aps.org/dfd/2022/z31/3" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>APS DFD 2022 talk</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Preprint" data-text="nonlinear swing-up and stabilization of inverted pendulum on a cart using energy control method based on multiple lyapunov functions, sliding mode control, and pole placement g. p. rible preprints 2024, 2024051003">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/inverted-pendulum.jpg" alt="Nonlinear Swing-Up and Stabilization of Inverted Pendulum on a Cart Using Energy Control Method Based on Multiple Lyapunov Functions, Sliding Mode Control, and Pole Placement" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Preprint</span></div>
+    <h3 class="pub-title">Nonlinear Swing-Up and Stabilization of Inverted Pendulum on a Cart Using Energy Control Method Based on Multiple Lyapunov Functions, Sliding Mode Control, and Pole Placement</h3>
+    <p class="pub-authors"><strong>G. P. Rible</strong></p>
+    <p class="pub-venue"><i>Preprints 2024, 2024051003</i>, 2024</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.20944/preprints202405.1003.v1" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/inverted-pendulum/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://www.preprints.org/manuscript/202405.1003/v1" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Preprints.org page</span></a><a class="btn btn-sm btn-ghost" href="https://www.preprints.org/frontend/manuscript/01958f58736242b038e4ed3f64899d48/download_pub" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>PDF (Preprints.org)</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.2139/ssrn.4827514" target="_blank" rel="noopener"><i class="ai ai-ssrn"></i><span>SSRN version</span></a><a class="btn btn-sm btn-ghost" href="https://github.com/generible/Inverted-Pendulum-Simulator" target="_blank" rel="noopener"><i class="fab fa-github"></i><span>Simulator code (GitHub, generible account)</span></a></div>
+  </div>
+</article><h2 class="year-title" data-year="2020">2020</h2><article class="pub-card reveal" data-kind="Journal" data-text="modeling and implementation of quadcopter autonomous flight based on alternative methods to determine propeller parameters g. p. rible n. a. arriola m. ramos advances in science, technology and engineering systems journal 5 (5): 727-741">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/quadcopter-astesj.jpg" alt="Modeling and Implementation of Quadcopter Autonomous Flight Based on Alternative Methods to Determine Propeller Parameters" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Journal</span></div>
+    <h3 class="pub-title">Modeling and Implementation of Quadcopter Autonomous Flight Based on Alternative Methods to Determine Propeller Parameters</h3>
+    <p class="pub-authors"><strong>G. P. Rible</strong>, N. A. Arriola, M. Ramos</p>
+    <p class="pub-venue"><i>Advances in Science, Technology and Engineering Systems Journal 5 (5): 727-741</i>, 2020</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.25046/aj050589" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/quadcopter-failsafe/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://www.astesj.com/v05/i05/p89/" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>Publisher page (ASTESJ, open access)</span></a><a class="btn btn-sm btn-ghost" href="https://astesj.com/publications/ASTESJ_050589.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>PDF (ASTESJ)</span></a><a class="btn btn-sm btn-ghost" href="https://arxiv.org/abs/2010.08806" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i><span>arXiv</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.31219/osf.io/cmutd" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>OSF preprint</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.6084/m9.figshare.13106888" target="_blank" rel="noopener"><i class="ai ai-figshare"></i><span>Figshare</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/quadcopter-failsafe/static/pdfs/astesj2020-quadcopter-modeling.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>PDF (project page)</span></a></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="Conference" data-text="fail-safe controller architectures for quadcopter with motor failures g. p. s. rible n. a. a. arriola m. c. ramos 6th international conference on control, automation and robotics (iccar)">
+  <div class="pub-thumb"><img class="zoomable" src="static/images/pubs/quadcopter-iccar.jpg" alt="Fail-Safe Controller Architectures for Quadcopter with Motor Failures" loading="lazy"></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Conference</span><span class="badge badge-hi"><i class="fas fa-award"></i>Best Presentation Award</span></div>
+    <h3 class="pub-title">Fail-Safe Controller Architectures for Quadcopter with Motor Failures</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, N. A. A. Arriola, M. C. Ramos</p>
+    <p class="pub-venue"><i>6th International Conference on Control, Automation and Robotics (ICCAR)</i>, 2020</p>
+    <div class="pub-links"><a class="btn btn-sm btn-ghost" href="https://doi.org/10.1109/ICCAR49639.2020.9108038" target="_blank" rel="noopener"><i class="ai ai-doi"></i><span>DOI</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/quadcopter-failsafe/" target="_blank" rel="noopener"><i class="fas fa-globe"></i><span>Project page</span></a><a class="btn btn-sm btn-ghost" href="https://ieeexplore.ieee.org/document/9108038" target="_blank" rel="noopener"><i class="fas fa-book-open"></i><span>IEEE Xplore</span></a><a class="btn btn-sm btn-ghost" href="https://arxiv.org/abs/2009.10260" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i><span>arXiv</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.31219/osf.io/kgjwt" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>OSF preprint</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.21203/rs.3.rs-107484/v1" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i><span>Research Square preprint</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.6084/m9.figshare.13107206" target="_blank" rel="noopener"><i class="ai ai-figshare"></i><span>Figshare</span></a><a class="btn btn-sm btn-ghost" href="https://doi.org/10.5281/zenodo.20885540" target="_blank" rel="noopener"><i class="fas fa-person-chalkboard"></i><span>Conference talk slides (Zenodo)</span></a><a class="btn btn-sm btn-ghost" href="https://www.youtube.com/watch?v=BTGtT9EfX3A" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><span>Conference talk video (YouTube)</span></a><a class="btn btn-sm btn-ghost" href="https://genepatrickrible.github.io/quadcopter-failsafe/static/pdfs/iccar2020-failsafe-architectures.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span>PDF (project page)</span></a><a class="btn btn-sm btn-ghost" href="https://www.iccar.org/2020.html" target="_blank" rel="noopener"><i class="fas fa-calendar"></i><span>ICCAR 2020 conference page</span></a></div>
+  </div>
+</article><h2 class="year-title" data-year="In preparation">In preparation</h2><article class="pub-card reveal" data-kind="Under review" data-text="star-grasp: safe, task-aware, and reachable grasp selection for surgical instrument handling a. hossain g. p. s. rible j. c. delong g. j. mancini j. tan s. li submitted to ieee icra 2027">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">Under review</span></div>
+    <h3 class="pub-title">STaR-Grasp: Safe, Task-Aware, and Reachable Grasp Selection for Surgical Instrument Handling</h3>
+    <p class="pub-authors">A. Hossain, <strong>G. P. S. Rible</strong>, J. C. DeLong, G. J. Mancini, J. Tan, S. Li</p>
+    <p class="pub-venue"><i>Submitted to IEEE ICRA 2027</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="flowsis: instance segmentation for surgical instrument tray inspection k. li g. p. s. rible j. c. delong g. j. mancini j. tan target: cvpr">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">FlowSIS: Instance Segmentation for Surgical Instrument Tray Inspection</h3>
+    <p class="pub-authors">K. Li, <strong>G. P. S. Rible</strong>, J. C. DeLong, G. J. Mancini, J. Tan</p>
+    <p class="pub-venue"><i>Target: CVPR</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="physics-informed design of a reconfigurable soft robotic nozzle for adaptive airflow control in laparoscopic surgery g. p. s. rible s. li j. tan target: ieee/rsj iros">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Physics-Informed Design of a Reconfigurable Soft Robotic Nozzle for Adaptive Airflow Control in Laparoscopic Surgery</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, S. Li, J. Tan</p>
+    <p class="pub-venue"><i>Target: IEEE/RSJ IROS</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="control and navigation of magnetically actuated microrobots in vascular environments: challenges, methods, and the path to clinical translation (review) g. p. s. rible j. tan target: ieee transactions on medical robotics and bionics">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Control and Navigation of Magnetically Actuated Microrobots in Vascular Environments: Challenges, Methods, and the Path to Clinical Translation (review)</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>Target: IEEE Transactions on Medical Robotics and Bionics</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="soft crawling robots for intra-abdominal imaging: from rigid mobile cameras to tissue-adaptive endoluminal robots (review) g. p. s. rible j. tan target: ieee transactions on medical robotics and bionics">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Soft Crawling Robots for Intra-Abdominal Imaging: From Rigid Mobile Cameras to Tissue-Adaptive Endoluminal Robots (review)</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>Target: IEEE Transactions on Medical Robotics and Bionics</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="robotic handling of surgical instruments outside the patient: perception, grasping, handover, and workflow automation (review) a. hossain g. p. s. rible j. tan target: ieee transactions on medical robotics and bionics">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Robotic Handling of Surgical Instruments Outside the Patient: Perception, Grasping, Handover, and Workflow Automation (review)</h3>
+    <p class="pub-authors">A. Hossain, <strong>G. P. S. Rible</strong>, J. Tan</p>
+    <p class="pub-venue"><i>Target: IEEE Transactions on Medical Robotics and Bionics</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="dynamic wetting of fiber arrays and mammalian fur: from synthetic substrates to biological pelts (review) j. h. boger g. p. s. rible a. dickerson target: advances in colloid and interface science">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Dynamic wetting of fiber arrays and mammalian fur: from synthetic substrates to biological pelts (review)</h3>
+    <p class="pub-authors">J. H. Boger, <strong>G. P. S. Rible</strong>, A. Dickerson</p>
+    <p class="pub-venue"><i>Target: Advances in Colloid and Interface Science</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="generating velocity wells for drop levitation in a vertical wind tunnel g. p. s. rible t. t. truscott a. k. dickerson target: geophysical research letters">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Generating velocity wells for drop levitation in a vertical wind tunnel</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, T. T. Truscott, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Target: Geophysical Research Letters</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="drop collisions in a vertical wind tunnel g. p. s. rible a. k. dickerson target: geophysical research letters">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">Drop collisions in a vertical wind tunnel</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Target: Geophysical Research Letters</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article><article class="pub-card reveal" data-kind="In preparation" data-text="a method of generating velocity wells using honeycomb patterns to control the motion of levitating drops g. p. s. rible a. k. dickerson target: geophysical research letters">
+  <div class="pub-thumb pub-thumb-empty"><i class="fas fa-pen-nib"></i></div>
+  <div class="pub-body">
+    <div class="pub-tags"><span class="badge badge-kind">In preparation</span></div>
+    <h3 class="pub-title">A method of generating velocity wells using honeycomb patterns to control the motion of levitating drops</h3>
+    <p class="pub-authors"><strong>G. P. S. Rible</strong>, A. K. Dickerson</p>
+    <p class="pub-venue"><i>Target: Geophysical Research Letters</i></p>
+    <div class="pub-links"></div>
+  </div>
+</article></div><p class="pub-empty" hidden>No publications match.</p></div></section></main><footer class="lab-footer">
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand"><img src="static/images/flight-lab-wing.svg" alt="" class="foot-logo"><span>FLIGHT Lab</span></div>
+      <p class="foot-tag"><b>F</b>low, <b>L</b>ocomotion, <b>I</b>ntelligence, <b>G</b>uidance, and <b>H</b>umanoid <b>T</b>echnologies</p><div class="foot-social"><a class="social" href="https://orcid.org/0000-0002-4404-3040" target="_blank" rel="noopener" aria-label="https://orcid.org/0000-0002-4404-3040"><i class="ai ai-orcid"></i></a><a class="social" href="https://www.linkedin.com/in/genepatrickrible/" target="_blank" rel="noopener" aria-label="https://www.linkedin.com/in/genepatrickrible/"><i class="fab fa-linkedin"></i></a><a class="social" href="https://github.com/genepatrickrible" target="_blank" rel="noopener" aria-label="https://github.com/genepatrickrible"><i class="fab fa-github"></i></a><a class="social" href="https://www.youtube.com/@GenePatrickSalasRible" target="_blank" rel="noopener" aria-label="https://www.youtube.com/@GenePatrickSalasRible"><i class="fas fa-link"></i></a><a class="social" href="https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/" target="_blank" rel="noopener" aria-label="https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/"><i class="fas fa-building-columns"></i></a></div></div>
+    <div><h4>Contact</h4><p>Department of Applied Engineering, Tickle College of Engineering<br>University of Tennessee, Knoxville<br>317 Ferris Hall, 1508 Middle Drive, Knoxville, TN 37996</p><p><a href="mailto:grible@utk.edu">grible@utk.edu</a></p></div>
+    <div><h4>Pages</h4><div class="foot-links"><a href="index.html">Home</a><a href="research.html">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="join.html">Join</a></div></div>
+  </div>
+  <div class="wrap foot-copy">&copy; 2026 FLIGHT Lab</div>
 </footer>
-<script src="static/js/index.js"></script>
-<script>
-document.querySelectorAll('.navbar-burger').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var t = document.getElementById(b.dataset.target);
-    b.classList.toggle('is-active'); t.classList.toggle('is-active');
-  });
-});
-</script>
+<script src="static/js/lab.js"></script>
 </body>
 </html>

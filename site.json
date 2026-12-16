@@ -22,24 +22,19 @@
   "hero_image_alt": "The THEMIS humanoid robot walking on its own in the lab, December 2026",
   "hero_links": [
     {
-      "label": "Research",
+      "label": "Explore our research",
       "url": "research.html",
       "icon": "fas fa-flask"
     },
     {
-      "label": "Publications",
-      "url": "publications.html",
-      "icon": "fas fa-book"
+      "label": "Meet the team",
+      "url": "people.html",
+      "icon": "fas fa-users"
     },
     {
       "label": "Join the lab",
       "url": "join.html",
       "icon": "fas fa-user-plus"
-    },
-    {
-      "label": "Schedule a meeting",
-      "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
-      "icon": "fas fa-calendar-check"
     }
   ],
   "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, and digital twins of patients. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
@@ -67,27 +62,34 @@
       "name": "Humanoid robotics",
       "summary": "Bringing the THEMIS humanoid robot from crates to walking, and developing real-time control for robots in contact with the world.",
       "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, and made it walk on December 11. The team now runs the manufacturer's simulation alongside the hardware and is defining student research projects on the robot.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
-      "image": "",
       "media": [
         {
-          "type": "image",
-          "src": "static/images/lab-room-before.jpg",
-          "caption": "The lab room before the robot arrived, November 9, 2026."
+          "src": "static/videos/themis-walking-free.mp4",
+          "caption": "THEMIS walking on its own in the lab, December 2026."
         },
         {
-          "type": "image",
-          "src": "static/images/themis-unboxing.jpg",
-          "caption": "Unboxing, November 23, 2026."
+          "src": "static/videos/themis-side-step.mp4",
+          "caption": "Side-stepping trial on the safety hoist, December 11, 2026."
         },
         {
-          "type": "image",
+          "src": "static/images/research/themis-gantry.jpg",
+          "caption": "THEMIS assembled and hanging in its safety gantry, December 8, 2026."
+        },
+        {
+          "src": "static/images/themis-assembly.jpg",
+          "caption": "Assembly on the lifting hoist, November 30, 2026."
+        },
+        {
           "src": "static/images/themis-parts.jpg",
           "caption": "Legs, torso, and arms laid out before assembly."
         },
         {
-          "type": "image",
-          "src": "static/images/themis-assembly.jpg",
-          "caption": "Assembly on the lifting hoist, November 30, 2026."
+          "src": "static/images/themis-unboxing.jpg",
+          "caption": "Unboxing, November 23, 2026."
+        },
+        {
+          "src": "static/images/lab-room-before.jpg",
+          "caption": "The lab room before the robot arrived, November 9, 2026."
         }
       ],
       "projects": [
@@ -101,24 +103,37 @@
           "summary": "Continuation methods for model predictive control on manifolds, with Dr. Kungurtsev (ORNL).",
           "links": []
         }
-      ]
+      ],
+      "cover": "static/images/research/themis-walk-frame.jpg"
     },
     {
       "slug": "flight-and-control",
       "name": "Flight and classical control",
       "summary": "Fail-safe control of quadcopters that lose motors, and nonlinear swing-up of an inverted pendulum.",
       "description_html": "<p>Classical control is the foundation of the lab. Dr. Rible's earlier work showed a quadcopter that keeps flying, and can still reach any position, after losing one or two motors; it won the Best Presentation Award at ICCAR 2020 and two Philippine patents. A later study combined energy control, sliding mode control, and pole placement to swing up and stabilize an inverted pendulum on a cart.</p>",
-      "image": "",
       "media": [
         {
-          "type": "video",
           "src": "static/videos/quad-teaser.mp4",
-          "caption": "Fail-safe quadcopter flight."
+          "caption": "Quadcopter flight with motor failures handled by the fail-safe controller."
         },
         {
-          "type": "video",
+          "src": "static/images/research/quad-test-stand.jpg",
+          "caption": "The quadcopter used for fail-safe flight tests, tethered on its test stand."
+        },
+        {
+          "src": "static/images/research/quad-body-frame.jpg",
+          "caption": "Body axes, rotor speeds, and attitude angles used in the flight model.",
+          "bg": "light"
+        },
+        {
           "src": "static/videos/pend-teaser.mp4",
-          "caption": "Inverted pendulum swing-up and stabilization."
+          "caption": "Swing-up and stabilization of an inverted pendulum on a cart.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/pendulum-sim.jpg",
+          "caption": "Simulated swing-up with Lyapunov-based switching control.",
+          "bg": "light"
         }
       ],
       "projects": [
@@ -144,39 +159,84 @@
             }
           ]
         }
-      ]
+      ],
+      "cover": "static/images/research/quad-test-stand.jpg"
     },
     {
       "slug": "kilimodrone",
       "name": "Kilimodrone: drones for farms in Tanzania",
       "summary": "A senior design team turning an off-the-shelf agriculture drone into a scalable system for broadcast seeding in rural Tanzania.",
       "description_html": "<p>Kilimodrone is an Interdisciplinary Senior Design (IES 437 and 438) team coached by Dr. Rible with Dr. Hao Gan. Sponsored by Jenga Tanzania, the team is integrating an off-the-shelf agriculture drone into a system that can broadcast seed over large rural fields, with simulation of seed spread, flight paths, and a loading mechanism. The team completed its preliminary design review in October 2026 and its system-level design review in December 2026, and continues to final design in April 2027.</p>",
-      "image": "",
       "media": [
         {
-          "type": "image",
           "src": "static/images/kilimodrone-logo.jpg",
           "caption": "The Kilimodrone team logo."
+        },
+        {
+          "src": "static/images/research/kili-concept-scoring.png",
+          "caption": "Concept scoring of five drone designs from the preliminary design review.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/kili-house-of-quality.jpg",
+          "caption": "Customer needs mapped to engineering specifications.",
+          "bg": "light"
         }
       ],
-      "projects": []
+      "projects": [],
+      "cover": "static/images/kilimodrone-logo.jpg"
     },
     {
       "slug": "surgical-robotics",
       "name": "Surgical and medical robotics",
       "summary": "Robots and AI for the operating room and the sterile processing department, with surgeons at the University of Tennessee Medical Center.",
       "description_html": "<p>With Dr. Jindong Tan (Biomedical Engineering) and surgeons Dr. Gregory Mancini and Dr. J. C. DeLong of the University of Tennessee Medical Center, our teams build robots that inspect and sort surgical instruments with two arms, crawling cameras that widen the surgeon's view inside the abdomen, a laparoscope cleaner that uses airflow designed with physics-informed modeling, and fluorescence imaging that maps tissue blood flow in real time.</p>",
-      "image": "",
       "media": [
         {
-          "type": "image",
-          "src": "static/images/poster-crawling-laparoscope.jpg",
-          "caption": "Discovery Day 2026 poster: a tendon-driven crawling mechanism for laparoscopic surgery."
+          "src": "static/images/research/nozzle-cfd.png",
+          "caption": "Simulated airflow from the soft nozzle in its three shapes: smoke removal, debris prevention, and lens clearing.",
+          "bg": "light"
         },
         {
-          "type": "image",
+          "src": "static/images/research/nozzle-jet-decay.png",
+          "caption": "Jet core velocity against distance from the nozzle exit for each mode.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/crawler-cad-prototype.jpg",
+          "caption": "CAD model and resin-printed prototype of the tendon-driven crawling laparoscope.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/crawler-leg-cad.png",
+          "caption": "Leg and tendon layout of the crawling laparoscope.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/suction-pads-cad.jpg",
+          "caption": "Suction pad designs for the crawler feet."
+        },
+        {
+          "src": "static/images/research/crawler-tendon-tension.png",
+          "caption": "Estimated tendon tension against motor current for two spool sizes.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/crawler-payload.jpg",
+          "caption": "Measured payload of the crawler against the 5 g sensor target.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/flowsis-stages.jpg",
+          "caption": "FlowSIS: stages of instance segmentation on a surgical instrument tray."
+        },
+        {
+          "src": "static/images/poster-crawling-laparoscope.jpg",
+          "caption": "Crawling laparoscope poster, Discovery Day 2026."
+        },
+        {
           "src": "static/images/hospital-spd-visit.jpg",
-          "caption": "Visiting the sterile processing department at the University of Tennessee Medical Center, where surgical instruments are inspected and sorted."
+          "caption": "Visiting the hospital sterile processing department."
         }
       ],
       "projects": [
@@ -207,75 +267,144 @@
           ]
         }
       ],
-      "media_after": [
-        {
-          "type": "image",
-          "src": "static/images/flowsis-stages.jpg",
-          "caption": "FlowSIS processing stages on a surgical instrument image."
-        }
-      ]
+      "cover": "static/images/research/crawler-leg-cad.png"
     },
     {
       "slug": "microrobots",
       "name": "Microrobots in blood flow",
       "summary": "Magnetically steered microrobots for removing blockages, stones, and tumors, studied as a control problem in moving fluid.",
       "description_html": "<p>A microrobot in a blood vessel is a small body in a pulsing, branching flow. We study how to steer magnetically actuated microrobots through such flows, with target uses in brain tumors, heart blockages, and gallbladder stones. The undergraduate MAG-MiNER team designed helical microrobots about 1.5 mm wide, had the first prototypes 3D printed in resin through the UT Manufacturing Core in October 2026, and designed a rotating permanent-magnet system to drive them at a fraction of the cost of electromagnetic coils. A review of control and navigation methods for these robots, written with Dr. Tan, is in preparation for IEEE Transactions on Medical Robotics and Bionics.</p>",
-      "image": "",
       "media": [
         {
-          "type": "image",
-          "src": "static/images/microrobot-helix-design.jpg",
-          "caption": "Helical microrobot design: 3.1 mm long, 360 micrometer body, 300 micrometer helix."
+          "src": "static/images/research/micro-helix-cad.png",
+          "caption": "CAD model of the helical microrobot with a penetrating tip."
         },
         {
-          "type": "image",
-          "src": "static/images/microrobot-prototypes.jpg",
-          "caption": "First resin prototypes, October 2026."
+          "src": "static/images/research/micro-prototypes.jpg",
+          "caption": "First resin-printed helical microrobot prototypes, October 2026."
         },
         {
-          "type": "image",
+          "src": "static/images/research/micro-helix-dims.png",
+          "caption": "Helix design: 3.1 mm long, with a 300 micrometer helix."
+        },
+        {
+          "src": "static/images/research/micro-actuation-rig.png",
+          "caption": "CAD of the rotating permanent magnet actuation rig.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/micro-motor-magnet.png",
+          "caption": "Motor and magnet that drive the rotating field.",
+          "bg": "light"
+        },
+        {
           "src": "static/images/microrobot-actuation-setup.jpg",
-          "caption": "Planned rotating permanent-magnet actuation setup."
+          "caption": "Actuation setup layout.",
+          "bg": "light"
         }
       ],
-      "projects": []
+      "projects": [],
+      "cover": "static/images/research/micro-helix-cad.png"
     },
     {
       "slug": "digital-twin",
       "name": "Obesity digital twin",
       "summary": "A patient-specific model that uses preoperative data to describe obesity and predict recovery after bariatric surgery.",
-      "description_html": "<p>With Dr. Mancini and Dr. Tan, we are building a digital twin of the bariatric surgery patient using federated learning, so that hospitals can train shared models without sharing patient records. Undergraduate researchers hand-code the networks, audit the clinical data, and test which predictions hold up.</p>",
-      "image": "",
+      "description_html": "<p>With Dr. Mancini and Dr. Tan, we are building a digital twin of the bariatric surgery patient. Undergraduate researchers built a framework that scores each patient in four domains (adiposity, metabolic, behavioral, and socio-environmental) from preoperative records in the national MBSAQIP registry, more than 500,000 patients from 2017, 2020, and 2024. The models then predict body mass index 30 days after surgery and group patients into phenotypes.</p><p>The long-term goal is federated learning across hospitals, so shared models can be trained without moving patient records. The students hand-code the networks, audit the clinical data, and test which predictions hold up.</p>",
       "media": [
         {
-          "type": "image",
-          "src": "static/images/digital-twin-diagram.svg",
-          "caption": "Federated learning keeps patient records at each hospital; only model updates are shared."
+          "src": "static/images/dt-umap-clusters.jpg",
+          "caption": "Patient phenotypes: clusters of bariatric surgery patients in a two-dimensional map of their domain scores.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/dt-domain-scores.jpg",
+          "caption": "The same map colored by the adiposity, metabolic, behavioral, and socio-environmental scores.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/dt-bmi-scatter.png",
+          "caption": "Predicted against measured 30-day postoperative BMI.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/dt-shap-adiposity.png",
+          "caption": "How each adiposity variable moves the adiposity score, one dot per patient.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/dt-shap-metabolic.png",
+          "caption": "How each metabolic variable moves the metabolic score.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/dt-phenotype-framework.png",
+          "caption": "The multidimensional phenotype framework, from registry data to predictions and clusters.",
+          "bg": "light"
         }
       ],
-      "projects": []
+      "projects": [],
+      "cover": "static/images/dt-umap-clusters.jpg"
     },
     {
       "slug": "fluid-dynamics",
       "name": "Fluid dynamics and bio-inspired surfaces",
       "summary": "How raindrops hit fur and fibers, and how drops behave when levitated in a vertical wind tunnel.",
       "description_html": "<p>Before starting this lab, Dr. Rible's PhD work with Dr. Andrew Dickerson studied how mammalian fur keeps animals dry and how raindrops behave in the air. He designed and built a vertical wind tunnel that levitates large drops so their shape, oscillation, and collisions can be filmed, and filmed thousands of drop impacts on fur-like fiber arrays. The work produced papers in Physical Review Fluids, Physics of Fluids, Langmuir (front cover), and Bioinspiration and Biomimetics, and continues to inform how our robots interact with air and liquid.</p>",
-      "image": "",
       "media": [
         {
-          "type": "video",
+          "src": "static/videos/fur-splash.mp4",
+          "caption": "A drop splashing on a fur-like fiber array, filmed at high speed."
+        },
+        {
+          "src": "static/images/research/fluid-impact-frames.png",
+          "caption": "High-speed frames of water drops striking 3D-printed horizontal fiber arrays.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/fluid-fiber-micrograph.jpg",
+          "caption": "Micrograph of a resin-printed vertical fiber array.",
+          "fit": "cover"
+        },
+        {
+          "src": "static/images/research/fluid-caribou-drop.png",
+          "caption": "A water drop about to strike caribou fur."
+        },
+        {
+          "src": "static/images/research/fluid-penetration-seg.jpg",
+          "caption": "Liquid inside a vertical fiber array: raw frame and segmented liquid."
+        },
+        {
+          "src": "static/images/research/fluid-wolf-fur.jpg",
+          "caption": "Guard hair and underfur of a grey wolf pelt.",
+          "bg": "light"
+        },
+        {
           "src": "static/videos/lev-floating.mp4",
-          "caption": "A drop levitated in the vertical wind tunnel."
+          "caption": "A large drop levitating in our vertical wind tunnel."
         },
         {
-          "type": "video",
+          "src": "static/images/research/fluid-lev-tracking.png",
+          "caption": "Three-dimensional path of a levitated drop tracked by two synchronized cameras.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/fluid-lev-spectra.png",
+          "caption": "Shape oscillation modes and frequency spectra of a levitated drop.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/fluid-tunnel-schematic.png",
+          "caption": "Layout of the vertical wind tunnel and its cameras.",
+          "bg": "light"
+        },
+        {
           "src": "static/videos/fur-horizontal.mp4",
-          "caption": "A drop penetrating a horizontal fiber array."
+          "caption": "Drop impact on a horizontal fiber array."
         },
         {
-          "type": "image",
           "src": "static/images/langmuir-cover.jpg",
-          "caption": "Langmuir front cover, 2024."
+          "caption": "Our front cover of Langmuir (volume 40, issue 26)."
         }
       ],
       "projects": [
@@ -301,22 +430,30 @@
             }
           ]
         }
-      ]
+      ],
+      "cover": "static/images/research/fluid-fiber-micrograph.jpg"
     },
     {
       "slug": "manufacturing",
       "name": "Manufacturing and composites",
       "summary": "Thermographic cure monitoring for vacuum infusion and robot links made from biodegradable natural-fiber composites.",
       "description_html": "<p>With Dr. Umesh Marathe of the UT-Oak Ridge Innovation Institute, we are developing thermal imaging to monitor how composite parts cure during vacuum infusion, and robot arm links made from natural-fiber composites that can be broken down at end of life. Undergraduate researcher Willow Huse works on this project with Dr. Marathe. Our teams lead the experimental setups, sensor integration, and robotic platforms.</p>",
-      "image": "",
       "media": [
         {
-          "type": "image",
+          "src": "static/images/research/mfg-root-composite-b.jpg",
+          "caption": "Epoxy composite plate reinforced with a nonwoven mat of plant roots."
+        },
+        {
+          "src": "static/images/research/mfg-root-composite-a.jpg",
+          "caption": "A second root-mat composite sample."
+        },
+        {
           "src": "static/images/composites-lab.jpg",
-          "caption": "Composites laboratory, UT-Oak Ridge Innovation Institute."
+          "caption": "Composites processing equipment at the UT-Oak Ridge Innovation Institute."
         }
       ],
-      "projects": []
+      "projects": [],
+      "cover": "static/images/research/mfg-root-composite-b.jpg"
     }
   ],
   "people_groups": [
@@ -335,7 +472,7 @@
       "group": "Principal investigator",
       "title": "Teaching Assistant Professor, Department of Applied Engineering",
       "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace.",
-      "photo": "static/images/lab-safety-award.jpg",
+      "photo": "static/images/people/gene-rible.jpg",
       "links": [
         {
           "label": "Email",
@@ -345,12 +482,37 @@
         {
           "label": "UT profile",
           "url": "https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/",
-          "icon": "fas fa-university"
+          "icon": "fas fa-building-columns"
+        },
+        {
+          "label": "ORCID",
+          "url": "https://orcid.org/0000-0002-4404-3040",
+          "icon": "ai ai-orcid"
         },
         {
           "label": "LinkedIn",
           "url": "https://www.linkedin.com/in/genepatrickrible/",
           "icon": "fab fa-linkedin"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/genepatrickrible",
+          "icon": "fab fa-github"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@GenePatrickSalasRible",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "Dissertation",
+          "url": "https://trace.tennessee.edu/utk_graddiss/12760",
+          "icon": "fas fa-graduation-cap"
+        },
+        {
+          "label": "Book a meeting",
+          "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
+          "icon": "fas fa-calendar-check"
         }
       ]
     },
@@ -360,7 +522,8 @@
       "group": "Graduate students",
       "title": "Graduate Researcher, Surgical Instrument Perception",
       "photo": "static/images/people/kevin-li.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "area": "surgical-robotics"
     },
     {
       "name": "Kazi Sifatul Islam",
@@ -378,7 +541,8 @@
       "name": "Zohrab Aliyev",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Humanoid Robotics Team (Team Leader)"
+      "title": "Undergraduate Researcher, Humanoid Robotics Team (Team Leader)",
+      "area": "humanoid-robotics"
     },
     {
       "name": "Supul Baddegama",
@@ -386,43 +550,50 @@
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Humanoid Robotics Team",
       "photo": "static/images/people/supul-baddegama.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "area": "humanoid-robotics"
     },
     {
       "name": "William Perkins",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Humanoid Robotics Team"
+      "title": "Undergraduate Researcher, Humanoid Robotics Team",
+      "area": "humanoid-robotics"
     },
     {
       "name": "Eric Popa",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner"
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
+      "area": "surgical-robotics"
     },
     {
       "name": "Michael Demattia",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner (Team Lead)"
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner (Team Lead)",
+      "area": "surgical-robotics"
     },
     {
       "name": "Halle Rogers",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner"
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
+      "area": "surgical-robotics"
     },
     {
       "name": "Benjamin Killebrew",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner"
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
+      "area": "surgical-robotics"
     },
     {
       "name": "Roxanne Farahi",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Robotic Laparoscope"
+      "title": "Undergraduate Researcher, Robotic Laparoscope",
+      "area": "surgical-robotics"
     },
     {
       "name": "Libby Harvey",
@@ -430,103 +601,120 @@
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "photo": "static/images/people/libby-harvey.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "area": "surgical-robotics"
     },
     {
       "name": "Aarav Sahoo",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Robotic Laparoscope"
+      "title": "Undergraduate Researcher, Robotic Laparoscope",
+      "area": "surgical-robotics"
     },
     {
       "name": "Ashton Tran",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Robotic Laparoscope"
+      "title": "Undergraduate Researcher, Robotic Laparoscope",
+      "area": "surgical-robotics"
     },
     {
       "name": "Tanush Jegannathan",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Robotic Laparoscope"
+      "title": "Undergraduate Researcher, Robotic Laparoscope",
+      "area": "surgical-robotics"
     },
     {
       "name": "Vincent Guo",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection"
+      "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection",
+      "area": "surgical-robotics"
     },
     {
       "name": "Claire Jeong",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Surgical Instrument Recognition"
+      "title": "Undergraduate Researcher, Surgical Instrument Recognition",
+      "area": "surgical-robotics"
     },
     {
       "name": "Prasamsha Chamlagai",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Surgical Instrument Recognition"
+      "title": "Undergraduate Researcher, Surgical Instrument Recognition",
+      "area": "surgical-robotics"
     },
     {
       "name": "Zoe Williams",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Surgical Instrument Recognition"
+      "title": "Undergraduate Researcher, Surgical Instrument Recognition",
+      "area": "surgical-robotics"
     },
     {
       "name": "Reem Alnuaimi",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Robotic Surgery"
+      "title": "Undergraduate Researcher, Robotic Surgery",
+      "area": "surgical-robotics"
     },
     {
       "name": "Karan Patmor",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Microrobot Surgery"
+      "title": "Undergraduate Researcher, Microrobot Surgery",
+      "area": "microrobots"
     },
     {
       "name": "Sreehitesh Accham",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Microrobot Surgery"
+      "title": "Undergraduate Researcher, Microrobot Surgery",
+      "area": "microrobots"
     },
     {
       "name": "Reagan Anderson",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Microrobot Surgery"
+      "title": "Undergraduate Researcher, Microrobot Surgery",
+      "area": "microrobots"
     },
     {
       "name": "Swatika Sivaramasubramaniam",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Obesity Digital Twin"
+      "title": "Undergraduate Researcher, Obesity Digital Twin",
+      "area": "digital-twin"
     },
     {
       "name": "Muhammad Irfaan Imithias Khan",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Obesity Digital Twin"
+      "title": "Undergraduate Researcher, Obesity Digital Twin",
+      "area": "digital-twin"
     },
     {
       "name": "Sanjeev Santhosh",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Obesity Digital Twin"
+      "title": "Undergraduate Researcher, Obesity Digital Twin",
+      "area": "digital-twin"
     },
     {
       "name": "Willow Huse",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Composites Manufacturing (with Dr. Marathe)"
+      "title": "Undergraduate Researcher, Composites Manufacturing (with Dr. Marathe)",
+      "area": "manufacturing"
     },
     {
       "name": "Nicholas Ashmore",
       "role": "student",
       "group": "Senior design team: Kilimodrone",
-      "title": "IES 437 and 438, Kilimodrone"
+      "title": "IES 437 and 438, Kilimodrone",
+      "area": "kilimodrone"
     },
     {
       "name": "Elisha Brabson-Hughes",
@@ -534,25 +722,29 @@
       "group": "Senior design team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
       "photo": "static/images/people/elisha-brabson-hughes.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "area": "kilimodrone"
     },
     {
       "name": "Steven Chen",
       "role": "student",
       "group": "Senior design team: Kilimodrone",
-      "title": "IES 437 and 438, Kilimodrone"
+      "title": "IES 437 and 438, Kilimodrone",
+      "area": "kilimodrone"
     },
     {
       "name": "Brennan Lee",
       "role": "student",
       "group": "Senior design team: Kilimodrone",
-      "title": "IES 437 and 438, Kilimodrone"
+      "title": "IES 437 and 438, Kilimodrone",
+      "area": "kilimodrone"
     },
     {
       "name": "Joshua Esteves Pereira",
       "role": "student",
       "group": "Senior design team: Kilimodrone",
-      "title": "IES 437 and 438, Kilimodrone"
+      "title": "IES 437 and 438, Kilimodrone",
+      "area": "kilimodrone"
     },
     {
       "name": "Jindong Tan, PhD",
@@ -560,7 +752,8 @@
       "group": "Collaborators",
       "title": "Professor, Biomedical Engineering, University of Tennessee, Knoxville",
       "bio": "Surgical and medical robotics; co-advisor of the graduate students.",
-      "photo": "static/images/people/jindong-tan.jpg"
+      "photo": "static/images/people/jindong-tan.jpg",
+      "area": "surgical-robotics"
     },
     {
       "name": "Vyacheslav Kungurtsev, PhD",
@@ -568,7 +761,8 @@
       "group": "Collaborators",
       "title": "Oak Ridge National Laboratory",
       "bio": "Optimization and real-time control for robotics.",
-      "photo": "static/images/people/vyacheslav-kungurtsev.jpg"
+      "photo": "static/images/people/vyacheslav-kungurtsev.jpg",
+      "area": "humanoid-robotics"
     },
     {
       "name": "Umesh Marathe, PhD",
@@ -576,7 +770,8 @@
       "group": "Collaborators",
       "title": "UT-Oak Ridge Innovation Institute",
       "bio": "Composites manufacturing and thermographic cure monitoring.",
-      "photo": "static/images/people/umesh-marathe.jpg"
+      "photo": "static/images/people/umesh-marathe.jpg",
+      "area": "manufacturing"
     },
     {
       "name": "Gregory J. Mancini, MD, FACS",
@@ -584,7 +779,8 @@
       "group": "Collaborators",
       "title": "University of Tennessee Medical Center",
       "bio": "Surgery; clinical partner on surgical robotics and the obesity digital twin.",
-      "photo": "static/images/people/gregory-mancini.jpg"
+      "photo": "static/images/people/gregory-mancini.jpg",
+      "area": "surgical-robotics"
     },
     {
       "name": "Jonathan C. DeLong, MD",
@@ -592,7 +788,8 @@
       "group": "Collaborators",
       "title": "University of Tennessee Medical Center",
       "bio": "Surgery; clinical partner on surgical robotics.",
-      "photo": "static/images/people/jonathan-delong.jpg"
+      "photo": "static/images/people/jonathan-delong.jpg",
+      "area": "surgical-robotics"
     },
     {
       "name": "Fei Liu, PhD",
@@ -614,7 +811,8 @@
       "name": "Di' Anthoni Billey",
       "role": "student",
       "group": "Alumni",
-      "title": "Undergraduate Researcher, Microrobot Surgery (MAG-MiNER), Fall 2026"
+      "title": "Undergraduate Researcher, Microrobot Surgery (MAG-MiNER), Fall 2026",
+      "area": "microrobots"
     }
   ],
   "bold_authors": [
@@ -635,7 +833,8 @@
         "S. Li"
       ],
       "venue": "Submitted to IEEE ICRA 2027",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -648,7 +847,8 @@
         "J. Tan"
       ],
       "venue": "Target: CVPR",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -659,7 +859,8 @@
         "J. Tan"
       ],
       "venue": "Target: IEEE/RSJ IROS",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -669,7 +870,8 @@
         "J. Tan"
       ],
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -679,7 +881,8 @@
         "J. Tan"
       ],
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -690,7 +893,8 @@
         "J. Tan"
       ],
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -701,7 +905,8 @@
         "A. Dickerson"
       ],
       "venue": "Target: Advances in Colloid and Interface Science",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -712,7 +917,8 @@
         "A. K. Dickerson"
       ],
       "venue": "Target: Geophysical Research Letters",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -722,7 +928,8 @@
         "A. K. Dickerson"
       ],
       "venue": "Target: Geophysical Research Letters",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "In preparation",
@@ -732,16 +939,17 @@
         "A. K. Dickerson"
       ],
       "venue": "Target: Geophysical Research Letters",
-      "year": "In preparation"
+      "year": "In preparation",
+      "icon": "fas fa-pen-nib"
     },
     {
       "kind": "Journal",
-      "title": "Aerodynamic levitation of nanofluid drops",
+      "title": "Shape, oscillation modes, and orientation dynamics of aerodynamically levitated nanofluid drops",
       "authors": [
         "G. P. S. Rible",
+        "S. J. Raza",
         "C. K. Traynor",
         "J. T. Watkins",
-        "S. J. Raza",
         "H. P. Sebek",
         "A. R. Bottoms",
         "T. T. Truscott",
@@ -750,7 +958,56 @@
       "venue": "Physical Review Fluids 11 (5): 053604",
       "year": 2026,
       "doi": "10.1103/s7rj-swb3",
-      "project_page": "https://genepatrickrible.github.io/levitated-drops/"
+      "project_page": "https://genepatrickrible.github.io/levitated-drops/",
+      "links": [
+        {
+          "label": "Publisher page (APS)",
+          "url": "https://journals.aps.org/prfluids/abstract/10.1103/s7rj-swb3",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "Accepted manuscript (APS)",
+          "url": "https://link.aps.org/accepted/10.1103/s7rj-swb3",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_4551effc1f514a2483417867e42bd38d.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Supplemental material (APS)",
+          "url": "https://journals.aps.org/prfluids/supplemental/10.1103/s7rj-swb3/sm.pdf",
+          "icon": "fas fa-paperclip"
+        },
+        {
+          "label": "Code (GitHub)",
+          "url": "https://github.com/genepatrickrible/Aerodynamic-levitation-of-nanofluid-drops",
+          "icon": "fab fa-github"
+        },
+        {
+          "label": "Data (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.17488370",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "APS DFD 2024 slides",
+          "url": "https://doi.org/10.5281/zenodo.20493438",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Videos (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLaxoeadWOB0pN0QxObsl6vmfSh9PKcmg2",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "APS DFD 2024 talk",
+          "url": "https://meetings-archive.aps.org/dfd/2024/j10/2",
+          "icon": "fas fa-file-lines"
+        }
+      ],
+      "thumb": "static/images/pubs/levitated-drops.jpg",
+      "featured": true
     },
     {
       "kind": "Journal",
@@ -766,7 +1023,36 @@
       "venue": "Bioinspiration and Biomimetics 21: 036008",
       "year": 2026,
       "doi": "10.1088/1748-3190/ae66c1",
-      "project_page": "https://genepatrickrible.github.io/fur-wetting/fur-pelts/"
+      "project_page": "https://genepatrickrible.github.io/fur-wetting/fur-pelts/",
+      "links": [
+        {
+          "label": "Publisher page (IOP)",
+          "url": "https://iopscience.iop.org/article/10.1088/1748-3190/ae66c1",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_e2d81489481e419ea2f86865cb1419e4.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Supplementary PDF",
+          "url": "https://genepatrickrible.github.io/fur-wetting/static/pdfs/fur-pelts/supplementary.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Data (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.19632180",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Teaser video (caribou)",
+          "url": "https://genepatrickrible.github.io/fur-wetting/static/videos/fur-pelts/caribou_teaser.mp4",
+          "icon": "fab fa-youtube"
+        }
+      ],
+      "thumb": "static/images/pubs/fur-pelts.jpg",
+      "featured": true
     },
     {
       "kind": "Conference",
@@ -781,7 +1067,7 @@
       "year": 2026,
       "links": [
         {
-          "label": "ePoster",
+          "label": "ePoster (SAGES ePosters Online)",
           "url": "https://epostersonline.com/sages2026/node/5788",
           "icon": "fas fa-display"
         }
@@ -803,11 +1089,18 @@
       "year": 2026,
       "links": [
         {
-          "label": "Abstract",
+          "label": "Abstract (Symposium by ForagerOne)",
           "url": "https://symposium.foragerone.com/discovery-day-2026/presentations/82500",
-          "icon": "fas fa-link"
+          "icon": "fas fa-file-lines"
+        },
+        {
+          "label": "Discovery Day 2026 event page (UTK URF)",
+          "url": "https://studentsuccess.utk.edu/urf/getting-started/share/discovery-day/",
+          "icon": "fas fa-calendar"
         }
-      ]
+      ],
+      "thumb": "static/images/pubs/crawling-laparoscope-poster.jpg",
+      "icon": "fas fa-image"
     },
     {
       "kind": "Poster",
@@ -822,11 +1115,12 @@
       "year": 2026,
       "links": [
         {
-          "label": "Abstract",
+          "label": "Abstract (Symposium by ForagerOne)",
           "url": "https://symposium.foragerone.com/eureca-2026/presentations/78809",
-          "icon": "fas fa-link"
+          "icon": "fas fa-file-lines"
         }
-      ]
+      ],
+      "icon": "fas fa-image"
     },
     {
       "kind": "Poster",
@@ -841,11 +1135,12 @@
       "year": 2026,
       "links": [
         {
-          "label": "Abstract",
+          "label": "Abstract (Symposium by ForagerOne)",
           "url": "https://symposium.foragerone.com/eureca-2026/presentations/78942",
-          "icon": "fas fa-link"
+          "icon": "fas fa-file-lines"
         }
-      ]
+      ],
+      "icon": "fas fa-image"
     },
     {
       "kind": "Poster",
@@ -860,11 +1155,12 @@
       "year": 2026,
       "links": [
         {
-          "label": "Abstract",
+          "label": "Abstract (Symposium by ForagerOne)",
           "url": "https://symposium.foragerone.com/eureca-2026/presentations/78926",
-          "icon": "fas fa-link"
+          "icon": "fas fa-file-lines"
         }
-      ]
+      ],
+      "icon": "fas fa-image"
     },
     {
       "kind": "Poster",
@@ -878,11 +1174,12 @@
       "year": 2026,
       "links": [
         {
-          "label": "Abstract",
+          "label": "Abstract (Symposium by ForagerOne)",
           "url": "https://symposium.foragerone.com/eureca-2026/presentations/78920",
-          "icon": "fas fa-link"
+          "icon": "fas fa-file-lines"
         }
-      ]
+      ],
+      "icon": "fas fa-image"
     },
     {
       "kind": "Poster",
@@ -897,11 +1194,12 @@
       "year": 2026,
       "links": [
         {
-          "label": "Abstract",
+          "label": "Abstract (Symposium by ForagerOne)",
           "url": "https://symposium.foragerone.com/eureca-2026/presentations/79024",
-          "icon": "fas fa-link"
+          "icon": "fas fa-file-lines"
         }
-      ]
+      ],
+      "icon": "fas fa-image"
     },
     {
       "kind": "Journal",
@@ -917,7 +1215,40 @@
       "venue": "Physics of Fluids 37 (9): 092106",
       "year": 2025,
       "doi": "10.1063/5.0286271",
-      "project_page": "https://genepatrickrible.github.io/fur-wetting/splash-suppression/"
+      "project_page": "https://genepatrickrible.github.io/fur-wetting/splash-suppression/",
+      "links": [
+        {
+          "label": "Publisher page (AIP)",
+          "url": "https://pubs.aip.org/pof/article/37/9/092106/3361596/Vertically-oriented-fiber-arrays-suppress",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_9df03cd4d3434d5fbd7f0d83bfba29f0.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Accepted manuscript (PDF)",
+          "url": "https://par.nsf.gov/servlets/purl/10634950",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Data/record (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.20765779",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Videos (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLaxoeadWOB0qWujgOiicmYYh0N-iM1qBl",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "APS DFD 2024 talk",
+          "url": "https://meetings-archive.aps.org/dfd/2024/x10/12",
+          "icon": "fas fa-file-lines"
+        }
+      ],
+      "thumb": "static/images/pubs/splash-suppression.jpg"
     },
     {
       "kind": "Journal",
@@ -928,10 +1259,62 @@
         "R. C. Shome",
         "A. K. Dickerson"
       ],
-      "venue": "Physics of Fluids 37 (7): 072128 (featured article)",
+      "venue": "Physics of Fluids 37 (7): 072128",
       "year": 2025,
       "doi": "10.1063/5.0281512",
-      "project_page": "https://genepatrickrible.github.io/fur-wetting/sequential-impacts/"
+      "project_page": "https://genepatrickrible.github.io/fur-wetting/sequential-impacts/",
+      "links": [
+        {
+          "label": "Publisher page (AIP)",
+          "url": "https://pubs.aip.org/pof/article/37/7/072128/3356112/Sequential-drop-impacts-onto-horizontal-fiber",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_c902c8efda20464bbe6765f314d51e78.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Accepted manuscript (PDF)",
+          "url": "https://par.nsf.gov/servlets/purl/10620828",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Supplementary PDF",
+          "url": "https://genepatrickrible.github.io/fur-wetting/static/pdfs/sequential-impacts/supplementary.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Supplementary figures (AIP Figshare)",
+          "url": "https://doi.org/10.60893/figshare.pof.c.7871123",
+          "icon": "fas fa-paperclip"
+        },
+        {
+          "label": "Preprint (Research Square)",
+          "url": "https://doi.org/10.21203/rs.3.rs-6246510/v1",
+          "icon": "fas fa-file-lines"
+        },
+        {
+          "label": "Data/record (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.20707527",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Videos (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLaxoeadWOB0qPAMjG2kt4fil6ploAZoFd",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "APS DFD 2024 talk",
+          "url": "https://meetings-archive.aps.org/dfd/2024/x10/10",
+          "icon": "fas fa-file-lines"
+        }
+      ],
+      "thumb": "static/images/pubs/sequential-impacts.jpg",
+      "highlights": [
+        "Featured article"
+      ],
+      "featured": true
     },
     {
       "kind": "Journal",
@@ -946,10 +1329,46 @@
         "W. Wang",
         "A. K. Dickerson"
       ],
-      "venue": "Physics of Fluids 37 (2): 022108 (featured article)",
+      "venue": "Physics of Fluids 37 (2): 022108",
       "year": 2025,
       "doi": "10.1063/5.0246986",
-      "project_page": "https://genepatrickrible.github.io/fur-wetting/vertical-fibers/"
+      "project_page": "https://genepatrickrible.github.io/fur-wetting/vertical-fibers/",
+      "links": [
+        {
+          "label": "Publisher page (AIP)",
+          "url": "https://pubs.aip.org/pof/article/37/2/022108/3333582/Dynamic-drop-penetration-of-vertically-oriented",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_1660b8085bac4756b340cd5a8759dae1.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Accepted manuscript (PDF)",
+          "url": "https://par.nsf.gov/servlets/purl/10570253",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Data/record (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.20649226",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Videos (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLaxoeadWOB0oCZIeNvpSKCT-catNuo7R8",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "APS DFD 2023 talk",
+          "url": "https://meetings-archive.aps.org/dfd/2023/x03/11",
+          "icon": "fas fa-file-lines"
+        }
+      ],
+      "thumb": "static/images/pubs/vertical-fibers.jpg",
+      "highlights": [
+        "Featured article"
+      ]
     },
     {
       "kind": "Journal",
@@ -962,10 +1381,52 @@
         "W. Wang",
         "A. K. Dickerson"
       ],
-      "venue": "Langmuir 40 (26): 13339-13354 (front cover)",
+      "venue": "Langmuir 40 (26): 13339-13354",
       "year": 2024,
       "doi": "10.1021/acs.langmuir.4c00371",
-      "project_page": "https://genepatrickrible.github.io/fur-wetting/horizontal-fibers/"
+      "project_page": "https://genepatrickrible.github.io/fur-wetting/horizontal-fibers/",
+      "links": [
+        {
+          "label": "Issue with cover (Langmuir 40(26))",
+          "url": "https://pubs.acs.org/toc/langd5/40/26",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_6e492f14c1104242bcb39ea6ec1b75cd.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Full text (PDF)",
+          "url": "https://par.nsf.gov/servlets/purl/10513977",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Supporting information (ACS)",
+          "url": "https://pubs.acs.org/doi/suppl/10.1021/acs.langmuir.4c00371/suppl_file/la4c00371_si_006.pdf",
+          "icon": "fas fa-link"
+        },
+        {
+          "label": "Record (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.20597232",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Videos (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLaxoeadWOB0rSAa_1hSGdGaYPtqpKpZR9",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "APS DFD 2022 talk",
+          "url": "https://meetings-archive.aps.org/dfd/2022/z31/3",
+          "icon": "fas fa-file-lines"
+        }
+      ],
+      "thumb": "static/images/pubs/horizontal-fibers-langmuir-cover.jpg",
+      "highlights": [
+        "Front cover"
+      ],
+      "featured": true
     },
     {
       "kind": "Preprint",
@@ -976,7 +1437,30 @@
       "venue": "Preprints 2024, 2024051003",
       "year": 2024,
       "doi": "10.20944/preprints202405.1003.v1",
-      "project_page": "https://genepatrickrible.github.io/inverted-pendulum/"
+      "project_page": "https://genepatrickrible.github.io/inverted-pendulum/",
+      "links": [
+        {
+          "label": "Preprints.org page",
+          "url": "https://www.preprints.org/manuscript/202405.1003/v1",
+          "icon": "fas fa-file-lines"
+        },
+        {
+          "label": "PDF (Preprints.org)",
+          "url": "https://www.preprints.org/frontend/manuscript/01958f58736242b038e4ed3f64899d48/download_pub",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "SSRN version",
+          "url": "https://doi.org/10.2139/ssrn.4827514",
+          "icon": "ai ai-ssrn"
+        },
+        {
+          "label": "Simulator code (GitHub, generible account)",
+          "url": "https://github.com/generible/Inverted-Pendulum-Simulator",
+          "icon": "fab fa-github"
+        }
+      ],
+      "thumb": "static/images/pubs/inverted-pendulum.jpg"
     },
     {
       "kind": "Journal",
@@ -989,7 +1473,40 @@
       "venue": "Advances in Science, Technology and Engineering Systems Journal 5 (5): 727-741",
       "year": 2020,
       "doi": "10.25046/aj050589",
-      "project_page": "https://genepatrickrible.github.io/quadcopter-failsafe/"
+      "project_page": "https://genepatrickrible.github.io/quadcopter-failsafe/",
+      "links": [
+        {
+          "label": "Publisher page (ASTESJ, open access)",
+          "url": "https://www.astesj.com/v05/i05/p89/",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "PDF (ASTESJ)",
+          "url": "https://astesj.com/publications/ASTESJ_050589.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2010.08806",
+          "icon": "ai ai-arxiv"
+        },
+        {
+          "label": "OSF preprint",
+          "url": "https://doi.org/10.31219/osf.io/cmutd",
+          "icon": "fas fa-file-lines"
+        },
+        {
+          "label": "Figshare",
+          "url": "https://doi.org/10.6084/m9.figshare.13106888",
+          "icon": "ai ai-figshare"
+        },
+        {
+          "label": "PDF (project page)",
+          "url": "https://genepatrickrible.github.io/quadcopter-failsafe/static/pdfs/astesj2020-quadcopter-modeling.pdf",
+          "icon": "fas fa-file-pdf"
+        }
+      ],
+      "thumb": "static/images/pubs/quadcopter-astesj.jpg"
     },
     {
       "kind": "Conference",
@@ -999,44 +1516,288 @@
         "N. A. A. Arriola",
         "M. C. Ramos"
       ],
-      "venue": "6th International Conference on Control, Automation and Robotics (ICCAR), Best Presentation Award",
+      "venue": "6th International Conference on Control, Automation and Robotics (ICCAR)",
       "year": 2020,
       "doi": "10.1109/ICCAR49639.2020.9108038",
-      "project_page": "https://genepatrickrible.github.io/quadcopter-failsafe/"
+      "project_page": "https://genepatrickrible.github.io/quadcopter-failsafe/",
+      "links": [
+        {
+          "label": "IEEE Xplore",
+          "url": "https://ieeexplore.ieee.org/document/9108038",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2009.10260",
+          "icon": "ai ai-arxiv"
+        },
+        {
+          "label": "OSF preprint",
+          "url": "https://doi.org/10.31219/osf.io/kgjwt",
+          "icon": "fas fa-file-lines"
+        },
+        {
+          "label": "Research Square preprint",
+          "url": "https://doi.org/10.21203/rs.3.rs-107484/v1",
+          "icon": "fas fa-file-lines"
+        },
+        {
+          "label": "Figshare",
+          "url": "https://doi.org/10.6084/m9.figshare.13107206",
+          "icon": "ai ai-figshare"
+        },
+        {
+          "label": "Conference talk slides (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.20885540",
+          "icon": "fas fa-person-chalkboard"
+        },
+        {
+          "label": "Conference talk video (YouTube)",
+          "url": "https://www.youtube.com/watch?v=BTGtT9EfX3A",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "PDF (project page)",
+          "url": "https://genepatrickrible.github.io/quadcopter-failsafe/static/pdfs/iccar2020-failsafe-architectures.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "ICCAR 2020 conference page",
+          "url": "https://www.iccar.org/2020.html",
+          "icon": "fas fa-calendar"
+        }
+      ],
+      "thumb": "static/images/pubs/quadcopter-iccar.jpg",
+      "highlights": [
+        "Best Presentation Award"
+      ],
+      "featured": true
+    },
+    {
+      "kind": "Journal",
+      "title": "Cross-sectional circularity promotes dynamic drop penetration of horizontal fiber arrays",
+      "authors": [
+        "G. P. S. Rible",
+        "S. J. Raza",
+        "J. H. Boger",
+        "H. H. Osman",
+        "A. D. Holihan",
+        "B. K. Elbers",
+        "K. R. Brown",
+        "C. M. Schenck",
+        "B. J. Reed",
+        "A. K. Dickerson"
+      ],
+      "venue": "Physics of Fluids 37 (12): 122110",
+      "year": 2025,
+      "doi": "10.1063/5.0287633",
+      "project_page": "https://genepatrickrible.github.io/fur-wetting/cross-section-circularity/",
+      "links": [
+        {
+          "label": "Author PDF",
+          "url": "https://www.dickersonlab.com/_files/ugd/fb8f64_166234da311c489191813efbf31a166a.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Accepted manuscript (PDF)",
+          "url": "https://par.nsf.gov/servlets/purl/10653639",
+          "icon": "fas fa-file-pdf"
+        },
+        {
+          "label": "Record (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.20800486",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Videos (YouTube playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLaxoeadWOB0oTIzQwIoQOGKammav7NOqy",
+          "icon": "fab fa-youtube"
+        },
+        {
+          "label": "APS DFD 2024 talk",
+          "url": "https://meetings-archive.aps.org/dfd/2024/x10/11",
+          "icon": "fas fa-file-lines"
+        }
+      ],
+      "thumb": "static/images/pubs/cross-section-circularity.jpg"
+    },
+    {
+      "kind": "Dissertation",
+      "title": "Dynamics of Drop Impact and Infiltration into Fur-Like Structures",
+      "authors": [
+        "G. P. S. Rible"
+      ],
+      "venue": "PhD dissertation, University of Tennessee, Knoxville",
+      "year": 2025,
+      "links": [
+        {
+          "label": "TRACE record",
+          "url": "https://trace.tennessee.edu/utk_graddiss/12760",
+          "icon": "fas fa-building-columns"
+        },
+        {
+          "label": "Full text (PDF)",
+          "url": "https://trace.tennessee.edu/bitstreams/804785a4-965f-4774-b82c-28478d01f40e/download",
+          "icon": "fas fa-file-pdf"
+        }
+      ],
+      "icon": "fas fa-graduation-cap"
     }
   ],
   "news": [
     {
       "date": "2026-12-14",
+      "tag": "Talk",
       "text": "Dr. Rible and Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory submitted an invited-talk abstract on real-time control of robots in contact to ISMP 2027."
     },
     {
       "date": "2026-12-11",
-      "text": "The Humanoid Robotics Team made the THEMIS humanoid robot take its first steps in our lab."
+      "tag": "Milestone",
+      "image": "static/videos/themis-first-walk.mp4",
+      "text": "The Humanoid Robotics Team made the THEMIS humanoid robot take its first steps in our lab.",
+      "links": [
+        {
+          "label": "Humanoid robotics",
+          "url": "research.html#humanoid-robotics",
+          "icon": "fas fa-robot"
+        }
+      ]
+    },
+    {
+      "date": "2026-12",
+      "tag": "Senior design",
+      "image": "static/images/kilimodrone-logo.jpg",
+      "text": "The Kilimodrone senior design team completed its system-level design review for a seeding drone for farms in Tanzania.",
+      "links": [
+        {
+          "label": "Kilimodrone",
+          "url": "research.html#kilimodrone",
+          "icon": "fas fa-helicopter"
+        }
+      ]
     },
     {
       "date": "2026-11-23",
-      "text": "The Humanoid Robotics Team set up the THEMIS humanoid robot."
+      "tag": "Milestone",
+      "image": "static/images/themis-unboxing.jpg",
+      "text": "The Humanoid Robotics Team unboxed and set up the THEMIS humanoid robot."
+    },
+    {
+      "date": "2026-10",
+      "tag": "Prototype",
+      "image": "static/images/microrobot-prototypes.jpg",
+      "text": "The MAG-MiNER team received its first resin-printed helical microrobots, about 1.5 mm wide, from the UT Manufacturing Core.",
+      "links": [
+        {
+          "label": "Microrobots",
+          "url": "research.html#microrobots",
+          "icon": "fas fa-circle-nodes"
+        }
+      ]
     },
     {
       "date": "2026-09-22",
-      "text": "Undergraduate researchers presented a crawling laparoscope mechanism at Discovery Day."
+      "tag": "Poster",
+      "image": "static/images/poster-crawling-laparoscope.jpg",
+      "text": "Undergraduate researchers presented a tendon-driven crawling laparoscope mechanism at Discovery Day.",
+      "links": [
+        {
+          "label": "Abstract",
+          "url": "https://symposium.foragerone.com/discovery-day-2026/presentations/82500",
+          "icon": "fas fa-file-lines"
+        }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "tag": "Lab",
+      "text": "Dr. Rible joined the Department of Applied Engineering at the University of Tennessee, Knoxville, as a Teaching Assistant Professor."
+    },
+    {
+      "date": "2026-05",
+      "tag": "Papers",
+      "image": "static/images/pubs/levitated-drops.jpg",
+      "text": "Papers published in Physical Review Fluids (levitated nanofluid drops) and Bioinspiration and Biomimetics (raindrops on mammalian fur).",
+      "links": [
+        {
+          "label": "Physical Review Fluids",
+          "url": "https://doi.org/10.1103/s7rj-swb3",
+          "icon": "ai ai-doi"
+        },
+        {
+          "label": "Bioinspiration and Biomimetics",
+          "url": "https://doi.org/10.1088/1748-3190/ae66c1",
+          "icon": "ai ai-doi"
+        }
+      ]
     },
     {
       "date": "2026-04",
-      "text": "Dr. Rible received the first-place Q1 Lab Safety Culture Award at the University of Tennessee, Knoxville."
+      "tag": "Award",
+      "image": "static/images/lab-safety-award.jpg",
+      "text": "Dr. Rible received the first-place Q1 Lab Safety Culture Award at the University of Tennessee, Knoxville.",
+      "links": [
+        {
+          "label": "UT Environmental Health and Safety",
+          "url": "https://ehs.utk.edu/lab-safety-culture-award-winners-6/",
+          "icon": "fas fa-shield-halved"
+        }
+      ]
     },
     {
       "date": "2026-04",
-      "text": "Papers published in Physical Review Fluids and Bioinspiration and Biomimetics."
-    },
-    {
-      "date": "2026-04",
-      "text": "Five undergraduate posters presented at EURēCA 2026."
+      "tag": "Posters",
+      "text": "Five undergraduate posters presented at EURēCA 2026, on surgical tool inspection, crawling and multi-camera laparoscopes, tissue tracking, and camera placement.",
+      "links": [
+        {
+          "label": "Tickle College story",
+          "url": "https://tickle.utk.edu/news/nearly-140-engineering-groups-present-at-eureca-2026/",
+          "icon": "fas fa-newspaper"
+        },
+        {
+          "label": "Abstracts",
+          "url": "publications.html",
+          "icon": "fas fa-book"
+        }
+      ]
     },
     {
       "date": "2026-03",
-      "text": "NeuVue Perfusion presented at the SAGES 2026 Annual Meeting in Tampa."
+      "tag": "Conference",
+      "text": "NeuVue Perfusion, geometry-corrected fluorescence mapping of tissue viability, presented at the SAGES 2026 Annual Meeting in Tampa.",
+      "links": [
+        {
+          "label": "ePoster",
+          "url": "https://epostersonline.com/sages2026/node/5788",
+          "icon": "fas fa-display"
+        }
+      ]
+    },
+    {
+      "date": "2025-12",
+      "tag": "Paper",
+      "image": "static/images/pubs/cross-section-circularity.jpg",
+      "text": "Paper in Physics of Fluids: round fibers let raindrops penetrate fur-like arrays more easily than flat ones.",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1063/5.0287633",
+          "icon": "ai ai-doi"
+        }
+      ]
+    },
+    {
+      "date": "2025-08",
+      "tag": "Degree",
+      "image": "static/images/pubs/horizontal-fibers-langmuir-cover.jpg",
+      "text": "Dr. Rible completed his PhD dissertation on drop impact and infiltration into fur-like structures.",
+      "links": [
+        {
+          "label": "Dissertation",
+          "url": "https://trace.tennessee.edu/utk_graddiss/12760",
+          "icon": "fas fa-graduation-cap"
+        }
+      ]
     }
   ],
   "join": {
@@ -1052,6 +1813,67 @@
         "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
         "icon": "fas fa-calendar-check"
       }
+    ],
+    "subtitle_html": "Build robots, run experiments, present your work, and co-author papers, starting in your first semester.",
+    "cta_title": "Want to build robots with us?",
+    "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course.",
+    "cards": [
+      {
+        "icon": "fas fa-robot",
+        "title": "Build real hardware",
+        "text": "Humanoid robots, surgical arms, crawling cameras, drones, and microrobots, from CAD to first test."
+      },
+      {
+        "icon": "fas fa-chart-line",
+        "title": "Run experiments and models",
+        "text": "High-speed video, wind tunnels, simulation, control design, and machine learning on real data."
+      },
+      {
+        "icon": "fas fa-person-chalkboard",
+        "title": "Present and publish",
+        "text": "Posters at EURēCA and Discovery Day, conference talks, and co-authored papers."
+      },
+      {
+        "icon": "fas fa-people-group",
+        "title": "Work with clinicians and scientists",
+        "text": "Projects with surgeons at UT Medical Center, Biomedical Engineering, and Oak Ridge National Laboratory."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Pick a project",
+        "text": "Browse the research areas below and note one or two that interest you."
+      },
+      {
+        "title": "Email Dr. Rible",
+        "text_html": "Send your major, year, résumé, and the project you picked to <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a>."
+      },
+      {
+        "title": "Meet and start",
+        "text": "Book a short meeting, then start as a volunteer or through a research course."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "static/images/themis-unboxing.jpg",
+        "caption": "Unboxing the THEMIS humanoid, November 2026."
+      },
+      {
+        "src": "static/images/themis-assembly.jpg",
+        "caption": "Assembling THEMIS on the lifting hoist."
+      },
+      {
+        "src": "static/videos/themis-first-walk.mp4",
+        "caption": "First steps, December 11, 2026."
+      },
+      {
+        "src": "static/images/poster-crawling-laparoscope.jpg",
+        "caption": "Crawling laparoscope poster at Discovery Day."
+      },
+      {
+        "src": "static/images/hospital-spd-visit.jpg",
+        "caption": "Visiting the hospital sterile processing department."
+      }
     ]
   },
   "contact": {
@@ -1061,10 +1883,155 @@
     "email": "grible@utk.edu"
   },
   "same_as": [
+    "https://orcid.org/0000-0002-4404-3040",
     "https://www.linkedin.com/in/genepatrickrible/",
+    "https://github.com/genepatrickrible",
+    "https://www.youtube.com/@GenePatrickSalasRible",
     "https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/"
   ],
   "google_site_verification": "sHlmNoheSMt-0QcmQ-q46bWOfqtgSV-6gQ_wR3tCkgE",
   "bing_verification": "",
-  "brand_logo": "static/images/flight-lab-wing.svg"
+  "brand_logo": "static/images/flight-lab-wing.svg",
+  "tagline_html": "<b>F</b>low, <b>L</b>ocomotion, <b>I</b>ntelligence, <b>G</b>uidance, and <b>H</b>umanoid <b>T</b>echnologies",
+  "hero_kicker": "Department of Applied Engineering, University of Tennessee, Knoxville",
+  "hero_slides": [
+    {
+      "src": "static/videos/themis-side-step.mp4",
+      "caption": "THEMIS humanoid robot, side-stepping trial, December 2026",
+      "area": "humanoid-robotics"
+    },
+    {
+      "src": "static/videos/fur-splash.mp4",
+      "caption": "A raindrop splashing on fur-like fibers, filmed at high speed",
+      "area": "fluid-dynamics"
+    },
+    {
+      "src": "static/videos/lev-floating.mp4",
+      "caption": "A raindrop-sized drop levitating in our vertical wind tunnel",
+      "area": "fluid-dynamics"
+    },
+    {
+      "src": "static/videos/quad-teaser.mp4",
+      "caption": "Quadcopter fail-safe control after motor failure",
+      "area": "flight-and-control"
+    },
+    {
+      "src": "static/videos/themis-first-walk.mp4",
+      "caption": "First steps of THEMIS in our lab, December 11, 2026",
+      "area": "humanoid-robotics"
+    },
+    {
+      "src": "static/videos/fur-horizontal.mp4",
+      "caption": "Drop impact on a horizontal fiber array",
+      "area": "fluid-dynamics"
+    }
+  ],
+  "stats": [
+    {
+      "value": 8,
+      "label": "research areas"
+    },
+    {
+      "value": 32,
+      "label": "student researchers"
+    },
+    {
+      "value": 8,
+      "label": "journal papers"
+    },
+    {
+      "value": 10,
+      "label": "papers in progress"
+    },
+    {
+      "value": 7,
+      "label": "faculty and clinical collaborators"
+    }
+  ],
+  "banners": {
+    "research": "static/videos/themis-side-step.mp4",
+    "people": "static/images/themis-unboxing.jpg",
+    "publications": "static/videos/fur-splash.mp4",
+    "news": "static/images/themis-assembled.jpg",
+    "join": "static/images/themis-assembly.jpg"
+  },
+  "research_intro_html": "Eight threads, one question: how do machines move, sense, and decide inside real flows and real bodies? Each area below has its own videos, figures, and team.",
+  "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine. Click a name for details.",
+  "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
+  "news_intro_html": "Milestones from the lab, newest first.",
+  "about_media": [
+    {
+      "src": "static/images/themis-assembled.jpg",
+      "caption": "THEMIS assembled in the lab, December 8, 2026."
+    },
+    {
+      "src": "static/images/research/micro-prototypes.jpg",
+      "caption": "First helical microrobot prototypes, October 2026."
+    },
+    {
+      "src": "static/images/dt-umap-clusters.jpg",
+      "caption": "Phenotype clusters from the obesity digital twin.",
+      "bg": "light"
+    },
+    {
+      "src": "static/images/langmuir-cover.jpg",
+      "caption": "Our Langmuir front cover on drop impact on fiber arrays."
+    },
+    {
+      "src": "static/images/poster-crawling-laparoscope.jpg",
+      "caption": "Crawling laparoscope mechanism, Discovery Day 2026."
+    }
+  ],
+  "home_results": [
+    {
+      "src": "static/videos/themis-walking-free.mp4",
+      "caption": "THEMIS walks on its own for the first time, December 2026.",
+      "area": "humanoid-robotics",
+      "fit": "contain"
+    },
+    {
+      "src": "static/videos/fur-splash.mp4",
+      "caption": "A raindrop splashing on fur-like fibers at high speed.",
+      "area": "fluid-dynamics"
+    },
+    {
+      "src": "static/videos/quad-teaser.mp4",
+      "caption": "A quadcopter keeps flying after motor failures.",
+      "area": "flight-and-control"
+    },
+    {
+      "src": "static/images/dt-umap-clusters.jpg",
+      "caption": "Phenotypes of more than 500,000 bariatric surgery patients.",
+      "area": "digital-twin",
+      "fit": "contain"
+    },
+    {
+      "src": "static/images/research/nozzle-cfd.png",
+      "caption": "Airflow from a shape-changing nozzle that keeps the laparoscope lens clear.",
+      "area": "surgical-robotics",
+      "fit": "contain"
+    },
+    {
+      "src": "static/images/research/micro-helix-cad.png",
+      "caption": "A 3 mm helical microrobot designed to swim through blood vessels.",
+      "area": "microrobots"
+    },
+    {
+      "src": "static/images/research/fluid-lev-tracking.png",
+      "caption": "3D tracking of a drop levitated in our wind tunnel.",
+      "area": "fluid-dynamics",
+      "fit": "contain"
+    },
+    {
+      "src": "static/images/research/crawler-cad-prototype.jpg",
+      "caption": "A tendon-driven crawling laparoscope, from CAD to printed prototype.",
+      "area": "surgical-robotics",
+      "fit": "contain"
+    },
+    {
+      "src": "static/images/research/mfg-root-composite-b.jpg",
+      "caption": "Composites reinforced with plant-root mats.",
+      "area": "manufacturing"
+    }
+  ]
 }

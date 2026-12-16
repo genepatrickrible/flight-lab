@@ -19,11 +19,14 @@
   <link rel="icon" type="image/png" sizes="192x192" href="https://genepatrickrible.github.io/flight-lab/static/images/favicon-192.png">
   <link rel="icon" type="image/png" sizes="48x48" href="https://genepatrickrible.github.io/flight-lab/static/images/favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="https://genepatrickrible.github.io/flight-lab/static/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
   <link rel="stylesheet" href="static/css/lab.css">
+  <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,44 +45,55 @@
     "jobTitle": "Teaching Assistant Professor, Department of Applied Engineering"
   },
   "sameAs": [
+    "https://orcid.org/0000-0002-4404-3040",
     "https://www.linkedin.com/in/genepatrickrible/",
+    "https://github.com/genepatrickrible",
+    "https://www.youtube.com/@GenePatrickSalasRible",
     "https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/"
   ]
 }
   </script>
 </head>
-<body>
-<nav class="navbar is-white lab-nav" role="navigation" aria-label="main navigation">
-  <div class="container is-max-desktop">
-    <div class="navbar-brand">
-      <a class="navbar-item lab-brand" href="index.html"><img src="static/images/flight-lab-wing.svg" alt="" class="lab-logo"><strong>FLIGHT Lab</strong></a>
-      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="labMenu">
-        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-      </a>
-    </div>
-    <div id="labMenu" class="navbar-menu"><div class="navbar-end"><a class="navbar-item" href="index.html">Home</a><a class="navbar-item" href="research.html">Research</a><a class="navbar-item" href="people.html">People</a><a class="navbar-item" href="publications.html">Publications</a><a class="navbar-item" href="news.html">News</a><a class="navbar-item is-active" href="join.html">Join</a></div></div>
+<body class="page-join">
+<header class="lab-nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="lab-brand" href="index.html"><img src="static/images/flight-lab-wing.svg" alt="" class="lab-logo"><span class="brand-text">FLIGHT Lab</span></a>
+    <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="research.html">Research</a><a class="nav-link" href="people.html">People</a><a class="nav-link" href="publications.html">Publications</a><a class="nav-link" href="news.html">News</a><a class="nav-link is-active" href="join.html">Join</a></nav>
   </div>
-</nav>
-<section class="section">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3">Join the lab</h2>
-    <div class="content"><p>We welcome undergraduate students from any engineering or science major who want to build robots and test ideas. Most students start as volunteers or through a research course, then grow into leading a project, presenting posters, and co-authoring papers.</p><p>To ask about joining, email Dr. Rible at <a href="mailto:grible@utk.edu">grible@utk.edu</a> with your major, year, résumé, and the project that interests you, or book a short meeting below.</p></div><a class="button is-dark is-rounded is-small mr-2 mb-2" href="mailto:grible@utk.edu" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-envelope"></i></span><span>Email Dr. Rible</span></a><a class="button is-dark is-rounded is-small mr-2 mb-2" href="https://calendar.app.google/YsaGA9uHTuNJpuD77" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-calendar-check"></i></span><span>Schedule a meeting</span></a>
+</header>
+<main><section class="page-banner"><img class="banner-bg" src="static/images/themis-assembly.jpg" alt=""><div class="banner-shade"></div>
+  <div class="wrap banner-inner"><h1 class="banner-title reveal">Join the lab</h1><p class="banner-sub reveal">Build robots, run experiments, present your work, and co-author papers, starting in your first semester.</p></div>
+</section>
+<section class="lab-section ">
+  <div class="wrap">
+    <div class="split"><div class="prose reveal"><p>We welcome undergraduate students from any engineering or science major who want to build robots and test ideas. Most students start as volunteers or through a research course, then grow into leading a project, presenting posters, and co-authoring papers.</p><p>To ask about joining, email Dr. Rible at <a href="mailto:grible@utk.edu">grible@utk.edu</a> with your major, year, résumé, and the project that interests you, or book a short meeting below.</p><div class="btn-row"><a class="btn" href="mailto:grible@utk.edu"><i class="fas fa-envelope"></i><span>Email Dr. Rible</span></a><a class="btn" href="https://calendar.app.google/YsaGA9uHTuNJpuD77" target="_blank" rel="noopener"><i class="fas fa-calendar-check"></i><span>Schedule a meeting</span></a></div></div><div class="reveal"><div class="slideshow " data-interval="5500"><div class="ss-stage"><figure class="slide fit-contain bg-dark is-active"><img class="ss-blur" src="static/images/themis-unboxing.jpg" alt="" aria-hidden="true" loading="lazy"><img class="zoomable" src="static/images/themis-unboxing.jpg" alt="Unboxing the THEMIS humanoid, November 2026."><figcaption>Unboxing the THEMIS humanoid, November 2026.</figcaption></figure><figure class="slide fit-contain bg-dark"><img class="ss-blur" src="static/images/themis-assembly.jpg" alt="" aria-hidden="true" loading="lazy"><img class="zoomable" src="static/images/themis-assembly.jpg" alt="Assembling THEMIS on the lifting hoist." loading="lazy"><figcaption>Assembling THEMIS on the lifting hoist.</figcaption></figure><figure class="slide fit-contain bg-dark"><video class="zoomable" muted loop playsinline preload="metadata" aria-label="First steps, December 11, 2026."><source src="static/videos/themis-first-walk.mp4" type="video/mp4"></video><figcaption>First steps, December 11, 2026.</figcaption></figure><figure class="slide fit-contain bg-dark"><img class="ss-blur" src="static/images/poster-crawling-laparoscope.jpg" alt="" aria-hidden="true" loading="lazy"><img class="zoomable" src="static/images/poster-crawling-laparoscope.jpg" alt="Crawling laparoscope poster at Discovery Day." loading="lazy"><figcaption>Crawling laparoscope poster at Discovery Day.</figcaption></figure><figure class="slide fit-contain bg-dark"><img class="ss-blur" src="static/images/hospital-spd-visit.jpg" alt="" aria-hidden="true" loading="lazy"><img class="zoomable" src="static/images/hospital-spd-visit.jpg" alt="Visiting the hospital sterile processing department." loading="lazy"><figcaption>Visiting the hospital sterile processing department.</figcaption></figure></div><button type="button" class="ss-nav ss-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button><button type="button" class="ss-nav ss-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button><div class="ss-dots"><button type="button" class="ss-dot is-active" aria-label="Slide 1"></button><button type="button" class="ss-dot" aria-label="Slide 2"></button><button type="button" class="ss-dot" aria-label="Slide 3"></button><button type="button" class="ss-dot" aria-label="Slide 4"></button><button type="button" class="ss-dot" aria-label="Slide 5"></button></div><div class="ss-progress"><span></span></div></div></div></div>
   </div>
 </section>
-<footer class="footer lab-footer">
-  <div class="container is-max-desktop has-text-centered is-size-7">
-    <p>FLIGHT Lab<br>Department of Applied Engineering, Tickle College of Engineering<br>University of Tennessee, Knoxville<br>317 Ferris Hall, 1508 Middle Drive, Knoxville, TN 37996<br><a href="mailto:grible@utk.edu">grible@utk.edu</a></p>
-    <p class="mt-3">&copy; 2026 FLIGHT Lab</p>
+<section class="lab-section sec-tint">
+  <div class="wrap"><h2 class="sec-title reveal">What you will do</h2>
+    <div class="why-grid"><div class="why reveal"><i class="fas fa-robot"></i><h3>Build real hardware</h3><p>Humanoid robots, surgical arms, crawling cameras, drones, and microrobots, from CAD to first test.</p></div><div class="why reveal"><i class="fas fa-chart-line"></i><h3>Run experiments and models</h3><p>High-speed video, wind tunnels, simulation, control design, and machine learning on real data.</p></div><div class="why reveal"><i class="fas fa-person-chalkboard"></i><h3>Present and publish</h3><p>Posters at EURēCA and Discovery Day, conference talks, and co-authored papers.</p></div><div class="why reveal"><i class="fas fa-people-group"></i><h3>Work with clinicians and scientists</h3><p>Projects with surgeons at UT Medical Center, Biomedical Engineering, and Oak Ridge National Laboratory.</p></div></div>
   </div>
+</section>
+<section class="lab-section ">
+  <div class="wrap"><h2 class="sec-title reveal">Projects open to new students</h2>
+    <div class="chips chips-wrap reveal"><a class="chip" href="research.html#humanoid-robotics">Humanoid robotics</a><a class="chip" href="research.html#flight-and-control">Flight and classical control</a><a class="chip" href="research.html#kilimodrone">Kilimodrone: drones for farms in Tanzania</a><a class="chip" href="research.html#surgical-robotics">Surgical and medical robotics</a><a class="chip" href="research.html#microrobots">Microrobots in blood flow</a><a class="chip" href="research.html#digital-twin">Obesity digital twin</a><a class="chip" href="research.html#fluid-dynamics">Fluid dynamics and bio-inspired surfaces</a><a class="chip" href="research.html#manufacturing">Manufacturing and composites</a></div>
+  </div>
+</section>
+<section class="lab-section sec-dark">
+  <div class="wrap"><h2 class="sec-title reveal">How to join</h2>
+    <ol class="steps"><li class="step reveal"><span class="step-n">1</span><div><h3>Pick a project</h3><p>Browse the research areas below and note one or two that interest you.</p></div></li><li class="step reveal"><span class="step-n">2</span><div><h3>Email Dr. Rible</h3><p>Send your major, year, résumé, and the project you picked to <a href="mailto:grible@utk.edu">grible@utk.edu</a>.</p></div></li><li class="step reveal"><span class="step-n">3</span><div><h3>Meet and start</h3><p>Book a short meeting, then start as a volunteer or through a research course.</p></div></li></ol><div class="btn-row center"><a class="btn" href="mailto:grible@utk.edu"><i class="fas fa-envelope"></i><span>Email Dr. Rible</span></a><a class="btn" href="https://calendar.app.google/YsaGA9uHTuNJpuD77" target="_blank" rel="noopener"><i class="fas fa-calendar-check"></i><span>Schedule a meeting</span></a></div>
+  </div>
+</section>
+</main><footer class="lab-footer">
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand"><img src="static/images/flight-lab-wing.svg" alt="" class="foot-logo"><span>FLIGHT Lab</span></div>
+      <p class="foot-tag"><b>F</b>low, <b>L</b>ocomotion, <b>I</b>ntelligence, <b>G</b>uidance, and <b>H</b>umanoid <b>T</b>echnologies</p><div class="foot-social"><a class="social" href="https://orcid.org/0000-0002-4404-3040" target="_blank" rel="noopener" aria-label="https://orcid.org/0000-0002-4404-3040"><i class="ai ai-orcid"></i></a><a class="social" href="https://www.linkedin.com/in/genepatrickrible/" target="_blank" rel="noopener" aria-label="https://www.linkedin.com/in/genepatrickrible/"><i class="fab fa-linkedin"></i></a><a class="social" href="https://github.com/genepatrickrible" target="_blank" rel="noopener" aria-label="https://github.com/genepatrickrible"><i class="fab fa-github"></i></a><a class="social" href="https://www.youtube.com/@GenePatrickSalasRible" target="_blank" rel="noopener" aria-label="https://www.youtube.com/@GenePatrickSalasRible"><i class="fas fa-link"></i></a><a class="social" href="https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/" target="_blank" rel="noopener" aria-label="https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/"><i class="fas fa-building-columns"></i></a></div></div>
+    <div><h4>Contact</h4><p>Department of Applied Engineering, Tickle College of Engineering<br>University of Tennessee, Knoxville<br>317 Ferris Hall, 1508 Middle Drive, Knoxville, TN 37996</p><p><a href="mailto:grible@utk.edu">grible@utk.edu</a></p></div>
+    <div><h4>Pages</h4><div class="foot-links"><a href="index.html">Home</a><a href="research.html">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="join.html">Join</a></div></div>
+  </div>
+  <div class="wrap foot-copy">&copy; 2026 FLIGHT Lab</div>
 </footer>
-<script src="static/js/index.js"></script>
-<script>
-document.querySelectorAll('.navbar-burger').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var t = document.getElementById(b.dataset.target);
-    b.classList.toggle('is-active'); t.classList.toggle('is-active');
-  });
-});
-</script>
+<script src="static/js/lab.js"></script>
 </body>
 </html>
