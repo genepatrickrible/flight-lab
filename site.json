@@ -72,6 +72,11 @@
           "caption": "Side-stepping trial on the safety hoist, December 11, 2026."
         },
         {
+          "src": "static/images/research/contact-geometry-examples.png",
+          "caption": "Why contact is hard for optimization: a complementarity set, a Lipschitz switch, and a branch whose sensitivity blows up at zero (from our manuscript with Dr. Kungurtsev, in preparation).",
+          "bg": "light"
+        },
+        {
           "src": "static/images/research/themis-gantry.jpg",
           "caption": "THEMIS assembled and hanging in its safety gantry, December 8, 2026."
         },
@@ -169,6 +174,14 @@
       "description_html": "<p>Kilimodrone is an Interdisciplinary Senior Design (IES 437 and 438) team coached by Dr. Rible with Dr. Hao Gan. Sponsored by Jenga Tanzania, the team is integrating an off-the-shelf agriculture drone into a system that can broadcast seed over large rural fields, with simulation of seed spread, flight paths, and a loading mechanism. The team completed its preliminary design review in October 2026 and its system-level design review in December 2026, and continues to final design in April 2027.</p>",
       "media": [
         {
+          "src": "static/images/research/kili-drone-field.jpg",
+          "caption": "The XAG P150 agricultural drone during full-scale testing with New Horizon, fall 2026."
+        },
+        {
+          "src": "static/images/research/kili-field-test.jpg",
+          "caption": "Team members preparing the drone for a field test."
+        },
+        {
           "src": "static/images/kilimodrone-logo.jpg",
           "caption": "The Kilimodrone team logo."
         },
@@ -184,7 +197,7 @@
         }
       ],
       "projects": [],
-      "cover": "static/images/kilimodrone-logo.jpg"
+      "cover": "static/images/research/kili-drone-field.jpg"
     },
     {
       "slug": "surgical-robotics",
@@ -488,6 +501,11 @@
           "label": "ORCID",
           "url": "https://orcid.org/0000-0002-4404-3040",
           "icon": "ai ai-orcid"
+        },
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=YSJIZBQAAAAJ",
+          "icon": "ai ai-google-scholar"
         },
         {
           "label": "LinkedIn",
@@ -1710,7 +1728,7 @@
     {
       "date": "2026-12",
       "tag": "Senior design",
-      "image": "static/images/kilimodrone-logo.jpg",
+      "image": "static/images/research/kili-drone-field.jpg",
       "text": "The Kilimodrone senior design team completed its system-level design review for a seeding drone for farms in Tanzania.",
       "links": [
         {
@@ -1927,6 +1945,7 @@
     "email": "grible@utk.edu"
   },
   "same_as": [
+    "https://scholar.google.com/citations?user=YSJIZBQAAAAJ",
     "https://orcid.org/0000-0002-4404-3040",
     "https://www.linkedin.com/in/genepatrickrible/",
     "https://github.com/genepatrickrible",
@@ -2061,12 +2080,6 @@
       "area": "microrobots"
     },
     {
-      "src": "static/images/research/fluid-lev-tracking.png",
-      "caption": "3D tracking of a drop levitated in our wind tunnel.",
-      "area": "fluid-dynamics",
-      "fit": "contain"
-    },
-    {
       "src": "static/images/research/crawler-cad-prototype.jpg",
       "caption": "A tendon-driven crawling laparoscope, from CAD to printed prototype.",
       "area": "surgical-robotics",
@@ -2076,6 +2089,11 @@
       "src": "static/images/research/mfg-root-composite-b.jpg",
       "caption": "Composites reinforced with plant-root mats.",
       "area": "manufacturing"
+    },
+    {
+      "src": "static/images/research/kili-drone-field.jpg",
+      "caption": "A seeding drone for farms in Tanzania, in full-scale field testing.",
+      "area": "kilimodrone"
     }
   ]
 }
