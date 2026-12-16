@@ -529,7 +529,9 @@
       "name": "Kazi Sifatul Islam",
       "role": "student",
       "group": "Graduate students",
-      "title": "Graduate Researcher"
+      "title": "Graduate Researcher",
+      "photo": "static/images/people/kazi-sifatul-islam.jpg",
+      "photo_ok": true
     },
     {
       "name": "Mehmed Said San",
@@ -679,7 +681,9 @@
       "role": "student",
       "group": "Undergraduate researchers",
       "title": "Undergraduate Researcher, Microrobot Surgery",
-      "area": "microrobots"
+      "area": "microrobots",
+      "photo": "static/images/people/reagan-anderson.jpg",
+      "photo_ok": true
     },
     {
       "name": "Swatika Sivaramasubramaniam",
