@@ -1,0 +1,20 @@
+/* Lab-site additions on top of the research-page-builder index.css. */
+.lab-nav { border-bottom: 1px solid #eee; }
+.lab-brand { font-size: 1.1rem; }
+.person-card { height: 100%; }
+.lab-photo { margin: 0 auto 0.75rem auto; }
+.lab-photo img { object-fit: cover; width: 128px; height: 128px; }
+.lab-news { list-style: none; margin-left: 0; }
+.lab-news li { margin-bottom: 0.5rem; }
+.lab-projects { margin-left: 1.25rem; list-style: disc; }
+.lab-projects li { margin-bottom: 0.5rem; }
+.pub-entry { border-left: 3px solid #ddd; padding-left: 0.75rem; }
+.lab-footer { padding: 2rem 1.5rem; }
+.lab-media .column { min-width: 220px; }
+.lab-media video, .lab-media img { width: 100%; border-radius: 6px; background: #000; }
+.lab-hero-video { max-width: 300px; margin: 1.25rem auto 0 auto; }
+.lab-hero-video video { width: 100%; border-radius: 8px; }
+.result-block { margin-bottom: 3rem; }
+.lab-media .column:only-child { max-width: 460px; margin: 0 auto; }
+.lab-media .column:only-child:has(img[src$=".svg"]), .lab-media .column:only-child:has(img[src*="stages"]) { max-width: 100%; }
+.lab-logo { height: 28px; width: auto; margin-right: 8px; max-height: none !important; }
