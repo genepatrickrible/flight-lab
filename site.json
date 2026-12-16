@@ -244,7 +244,7 @@
       "slug": "digital-twin",
       "name": "Obesity digital twin",
       "summary": "A patient-specific model that uses preoperative data to describe obesity and predict recovery after bariatric surgery.",
-      "description_html": "<p>With Dr. Mancini, Dr. Tan, and collaborators Dr. Danielle Ostendorf, Dr. Jared McGuirt, and Dr. Chad Wagoner, we are building a digital twin of the bariatric surgery patient using federated learning, so that hospitals can train shared models without sharing patient records. Undergraduate researchers hand-code the networks, audit the clinical data, and test which predictions hold up.</p>",
+      "description_html": "<p>With Dr. Mancini and Dr. Tan, we are building a digital twin of the bariatric surgery patient using federated learning, so that hospitals can train shared models without sharing patient records. Undergraduate researchers hand-code the networks, audit the clinical data, and test which predictions hold up.</p>",
       "image": "",
       "media": [
         {
@@ -609,38 +609,6 @@
       "title": "University of Florida",
       "bio": "Robotics; co-author on surgical instrument handling and the laparoscope cleaner.",
       "photo": "static/images/people/shuai-li.jpg"
-    },
-    {
-      "name": "Jackeline Goenaga, PhD",
-      "role": "collaborator",
-      "group": "Collaborators",
-      "title": "Center for Transportation Research, University of Tennessee, Knoxville",
-      "bio": "Connected and automated vehicles; concept paper on a humanoid robot that directs traffic.",
-      "photo": "static/images/people/jackeline-goenaga.jpg"
-    },
-    {
-      "name": "Danielle Ostendorf, PhD",
-      "role": "collaborator",
-      "group": "Collaborators",
-      "title": "University of Tennessee, Knoxville",
-      "bio": "Obesity research; obesity digital twin.",
-      "photo": "static/images/people/danielle-ostendorf.jpg"
-    },
-    {
-      "name": "Jared McGuirt, PhD",
-      "role": "collaborator",
-      "group": "Collaborators",
-      "title": "University of Tennessee, Knoxville",
-      "bio": "Public health nutrition; obesity digital twin.",
-      "photo": "static/images/people/jared-mcguirt.jpg"
-    },
-    {
-      "name": "Chad Wagoner, PhD",
-      "role": "collaborator",
-      "group": "Collaborators",
-      "title": "University of Tennessee, Knoxville",
-      "bio": "Exercise science; obesity digital twin.",
-      "photo": "static/images/people/chad-wagoner.jpg"
     },
     {
       "name": "Di' Anthoni Billey",
