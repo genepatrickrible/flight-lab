@@ -40,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's long-term horizon is space. Exploring other worlds has been Dr. Rible's passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -174,7 +174,7 @@
       "slug": "space-and-extreme-environments",
       "name": "Space and extreme-environment robotics",
       "summary": "Spacecraft control and robots that keep working on unknown terrain, in water, or in thin air, on Earth and on other worlds.",
-      "description_html": "<p>Robots sent to other planets, moons, and asteroids face the problems our lab studies on Earth: unknown terrain, atmospheres thin or thick, liquid surfaces, and no one nearby to repair a failure. Space has been Dr. Rible's interest since second grade, and this direction builds on his work in fault-tolerant flight control, nonlinear control, and the interaction of fluids with structures.</p><p>The first goal is close to home: autonomous air, sea, and land vehicles for search, rescue, and humanitarian work in disasters, where conditions are too dangerous for human rescuers. A robot sent into a collapsed building, a wildfire, a flood, or a storm must keep working when the place damages it: it may lose a motor, hit debris, or fly through rain and gusts. The same design questions, keeping a damaged vehicle under control and knowing how air and water load it, carry over to vehicles that explore bodies with unknown ground, water, or air.</p><p>Dr. Rible teaches spacecraft attitude dynamics, from reaction wheels to gimbal lock, in ME/AE 533 Dynamics, taught in Knoxville and to the UT Space Institute; serves on the dissertation committee of an aerospace engineering PhD candidate who studies how the outer solar system evolved; and has mentored students at the AIAA Region II Student Conference at Kennedy Space Center and at the NSBP and NSHP Joint Conference at NASA Johnson Space Center (2024).</p>",
+      "description_html": "<p>Robots sent to other planets, moons, and asteroids face the problems our lab studies on Earth: unknown terrain, atmospheres thin or thick, liquid surfaces, and no one nearby to repair a failure. Space exploration has been Dr. Rible's passion since he was eight, in second grade, and this direction builds on his work in fault-tolerant flight control, nonlinear control, and the interaction of fluids with structures.</p><p>The first goal is close to home: autonomous air, sea, and land vehicles for search, rescue, and humanitarian work in disasters, where conditions are too dangerous for human rescuers. A robot sent into a collapsed building, a wildfire, a flood, or a storm must keep working when the place damages it: it may lose a motor, hit debris, or fly through rain and gusts. The same design questions, keeping a damaged vehicle under control and knowing how air and water load it, carry over to vehicles that explore bodies with unknown ground, water, or air.</p><p>Dr. Rible teaches spacecraft attitude dynamics, from reaction wheels to gimbal lock, in ME/AE 533 Dynamics, taught in Knoxville and to the UT Space Institute; serves on the dissertation committee of an aerospace engineering PhD candidate who studies how the outer solar system evolved; and has mentored students at the AIAA Region II Student Conference at Kennedy Space Center and at the NSBP and NSHP Joint Conference at NASA Johnson Space Center (2024).</p>",
       "projects": [
         {
           "name": "Flight that survives failures",
@@ -234,7 +234,8 @@
           "caption": "A drop levitated in moving air in our vertical wind tunnel."
         }
       ],
-      "cover": "static/images/research/spacecraft-reaction-wheel.jpg"
+      "cover": "static/images/research/spacecraft-reaction-wheel.jpg",
+      "kicker": "A lifelong passion"
     },
     {
       "slug": "kilimodrone",
@@ -553,7 +554,7 @@
       "role": "pi",
       "group": "Principal investigator",
       "title": "Teaching Assistant Professor, Department of Applied Engineering",
-      "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace.",
+      "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace. Space exploration has been his passion since he was eight, in second grade, and his long-term aim is spacecraft and robots that explore planets, moons, and other bodies with unknown terrain, water, or air.",
       "photo": "static/images/people/gene-rible.jpg",
       "links": [
         {
