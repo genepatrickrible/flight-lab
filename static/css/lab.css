@@ -406,3 +406,9 @@ main { min-height: 60vh; }
 /* Project cards: buttons sit on one line at the bottom of every card in a row */
 .proj { display: flex; flex-direction: column; }
 .proj > .pub-links { margin-top: auto; padding-top: .5rem; }
+/* Chip rows wrap instead of cutting off the last chip (desktop); phones keep one scrollable row */
+.chip-bar .chips, .pub-tools .chips { flex-wrap: wrap; overflow: visible; }
+.chip-bar .chips { justify-content: center; }
+@media (max-width: 760px) { .chip-bar .chips, .pub-tools .chips { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; } }
+/* Keep the lab name on one line in the navbar at tablet widths */
+.lab-brand, .brand-text { white-space: nowrap; flex-shrink: 0; }
