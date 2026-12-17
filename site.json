@@ -1036,6 +1036,120 @@
       "area": "surgical-robotics",
       "photo": "static/images/people/md-alamgir-hossain.jpg",
       "photo_ok": true
+    },
+    {
+      "name": "Brayden Shreve",
+      "role": "student",
+      "group": "Undergraduate Researchers",
+      "title": "Undergraduate Researcher, Robotic Laparoscope",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Atreyu Skyers",
+      "role": "student",
+      "group": "Undergraduate Researchers",
+      "title": "Undergraduate Researcher, Robotic Laparoscope and Surgical Instrument Segmentation",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Chandra Raskoti",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Graduate Researcher (MS, Computer Science), Robotic Surgery and Manipulator Robots, Fall 2025",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Cormac Gill",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Surgery, Fall 2025",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Reagan Nelson",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Laparoscope, Spring 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Mallory Lannie",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner, Spring 2026",
+      "area": "surgical-robotics",
+      "photo": "static/images/people/mallory-lannie.jpg",
+      "photo_ok": true
+    },
+    {
+      "name": "Andrew Culpepper",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner, Spring 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Braidin Ivey",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Laparoscope, Summer 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Carter Sierawski",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner, Summer 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Joshua Carrel",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Obesity Digital Twin, Summer 2026",
+      "area": "digital-twin"
+    },
+    {
+      "name": "Mithun Titus Maria Ruban Raj",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection, Summer 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Dhruv Patel",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner, Summer to Fall 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Gabriel Padilla",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection, Summer to Fall 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Brandon Aldridge",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Laparoscope, Fall 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Mikayla Ussery",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner, Fall 2026",
+      "area": "surgical-robotics"
+    },
+    {
+      "name": "Gavin Hurst",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Humanoid Robotics, Fall 2026",
+      "area": "humanoid-robotics"
     }
   ],
   "bold_authors": [
