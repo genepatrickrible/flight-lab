@@ -401,3 +401,5 @@ main { min-height: 60vh; }
 .foot-name { display: inline-block; color: #fff; font-family: var(--display, inherit); font-size: 1.05rem; font-weight: 700; letter-spacing: .01em; margin-bottom: .2rem; }
 .foot-name-link { text-decoration: none; }
 .foot-name-link:hover .foot-name { color: var(--shine, #e8ecf1); text-decoration: underline; text-underline-offset: 3px; }
+/* "as of <date>" after the CV panel title, same quiet style as .banner-hint */
+.cv-asof { font-size: .82em; font-weight: 300; font-style: italic; letter-spacing: .04em; color: var(--slate, #6b7280); margin-left: .35rem; }
