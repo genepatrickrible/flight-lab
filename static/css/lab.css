@@ -412,3 +412,7 @@ main { min-height: 60vh; }
 @media (max-width: 760px) { .chip-bar .chips, .pub-tools .chips { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; } }
 /* Keep the lab name on one line in the navbar at tablet widths */
 .lab-brand, .brand-text { white-space: nowrap; flex-shrink: 0; }
+/* Search box: never shrink below its placeholder */
+.search { flex: 0 0 auto; min-width: 340px; }
+.search input { min-width: 0; }
+@media (max-width: 680px) { .search { min-width: 0; width: 100%; flex: 1 1 100%; } }
