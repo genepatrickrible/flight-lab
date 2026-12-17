@@ -809,7 +809,9 @@
       "role": "student",
       "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Surgical Instrument Recognition",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/claire-jeong.jpg",
+      "photo_ok": true
     },
     {
       "name": "Prasamsha Chamlagai",
