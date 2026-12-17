@@ -125,6 +125,10 @@
           "caption": "Quadcopter flight with motor failures handled by the fail-safe controller."
         },
         {
+          "src": "static/videos/quad-motor-failure-test.mp4",
+          "caption": "Flight test with a failed motor: the fail-safe controller keeps the quadcopter in the air."
+        },
+        {
           "src": "static/images/research/quad-test-stand.jpg",
           "caption": "The quadcopter used for fail-safe flight tests, tethered on its test stand."
         },
@@ -285,8 +289,16 @@
           "caption": "Real-time instrument detection: the model labels each surgical instrument in about 40 ms per frame."
         },
         {
+          "src": "static/videos/flowsis-stages-pan.mp4",
+          "caption": "FlowSIS stages on a tray image: each instrument is found, cropped, and given its own mask."
+        },
+        {
           "src": "static/images/research/instrument-tray.jpg",
           "caption": "A real instrument tray from sterile processing, the kind of clutter the inspection robot has to sort."
+        },
+        {
+          "src": "static/videos/crawler-box-test.mp4",
+          "caption": "Early bench test of the crawling laparoscope prototype inside a box model of the abdomen."
         },
         {
           "src": "static/images/research/nozzle-cfd.png",
@@ -462,9 +474,21 @@
           "caption": "High-speed video of a drop striking a single thin fiber; the fiber bends and rings after impact."
         },
         {
+          "src": "static/videos/drop-vertical-fibers-tracking.mp4",
+          "caption": "A drop entering a vertical fiber array, with its penetration depth tracked over time."
+        },
+        {
+          "src": "static/videos/drop-horizontal-fibers.mp4",
+          "caption": "A drop passing through stacked horizontal fibers."
+        },
+        {
           "src": "static/images/research/fluid-fiber-micrograph.jpg",
           "caption": "Micrograph of a resin-printed vertical fiber array.",
           "fit": "cover"
+        },
+        {
+          "src": "static/videos/drop-on-fur.mp4",
+          "caption": "A raindrop-sized drop striking a mammal pelt."
         },
         {
           "src": "static/images/research/fluid-caribou-drop.png",
@@ -1049,7 +1073,7 @@
       "venue": "Target: CVPR",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/pubs/flowsis-crop.jpg"
+      "thumb": "static/videos/flowsis-stages-pan.mp4"
     },
     {
       "kind": "In preparation",
@@ -1086,7 +1110,7 @@
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/research/crawler-leg-cad.png"
+      "thumb": "static/videos/crawler-box-test.mp4"
     },
     {
       "kind": "In preparation",
@@ -1125,7 +1149,7 @@
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/research/wind-tunnel-cfd-velocity.jpg"
+      "thumb": "static/videos/tunnel-flow-trajectories.mp4"
     },
     {
       "kind": "In preparation",
@@ -1137,7 +1161,7 @@
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/poster-lev-floating.jpg"
+      "thumb": "static/videos/lev-floating.mp4"
     },
     {
       "kind": "In preparation",
@@ -1215,7 +1239,7 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "thumb": "static/images/pubs/levitated-drops.jpg",
+      "thumb": "static/videos/drop-shape-tracking.mp4",
       "featured": true
     },
     {
@@ -1260,7 +1284,7 @@
           "icon": "fab fa-youtube"
         }
       ],
-      "thumb": "static/images/pubs/fur-pelts.jpg",
+      "thumb": "static/videos/drop-on-fur.mp4",
       "featured": true
     },
     {
@@ -1468,7 +1492,7 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "thumb": "static/images/pubs/splash-suppression.jpg"
+      "thumb": "static/videos/fur-splash.mp4"
     },
     {
       "kind": "Journal",
@@ -1530,7 +1554,7 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "thumb": "static/images/pubs/sequential-impacts.jpg",
+      "thumb": "static/videos/fur-horizontal.mp4",
       "highlights": [
         "Featured article"
       ],
@@ -1585,7 +1609,7 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "thumb": "static/images/pubs/vertical-fibers.jpg",
+      "thumb": "static/videos/drop-vertical-fibers-tracking.mp4",
       "highlights": [
         "Featured article"
       ]
@@ -1642,7 +1666,7 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "thumb": "static/images/pubs/horizontal-fibers-langmuir-cover.jpg",
+      "thumb": "static/videos/drop-horizontal-fibers.mp4",
       "highlights": [
         "Front cover"
       ],
@@ -1680,7 +1704,7 @@
           "icon": "fab fa-github"
         }
       ],
-      "thumb": "static/images/pubs/inverted-pendulum.jpg"
+      "thumb": "static/videos/pend-teaser.mp4"
     },
     {
       "kind": "Journal",
@@ -1726,7 +1750,7 @@
           "icon": "fas fa-file-pdf"
         }
       ],
-      "thumb": "static/images/pubs/quadcopter-astesj.jpg"
+      "thumb": "static/videos/quad-teaser.mp4"
     },
     {
       "kind": "Conference",
@@ -1787,7 +1811,7 @@
           "icon": "fas fa-calendar"
         }
       ],
-      "thumb": "static/images/pubs/quadcopter-iccar.jpg",
+      "thumb": "static/videos/quad-motor-failure-test.mp4",
       "highlights": [
         "Best Presentation Award"
       ],
@@ -1862,7 +1886,7 @@
         }
       ],
       "icon": "fas fa-graduation-cap",
-      "thumb": "static/images/research/fluid-caribou-drop.png"
+      "thumb": "static/videos/drop-fiber-impact.mp4"
     }
   ],
   "news": [
@@ -2368,7 +2392,7 @@
       "area": "microrobots"
     },
     {
-      "src": "static/images/research/crawler-cad-prototype.jpg",
+      "src": "static/videos/crawler-box-test.mp4",
       "caption": "A tendon-driven crawling laparoscope, from CAD to printed prototype.",
       "area": "surgical-robotics",
       "fit": "contain"
