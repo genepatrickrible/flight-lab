@@ -397,3 +397,5 @@ main { min-height: 60vh; }
 .chip-special i { font-size: .7rem; }
 .area-special { background: linear-gradient(180deg, var(--mist), #fff); border: 1px dashed #c9ced6; border-radius: var(--radius); padding: 2.2rem clamp(1rem, 2.5vw, 2rem); }
 @media (max-width: 760px) { .tile-wide { aspect-ratio: 4 / 3.2; } }
+/* Footer contact: PI name on the first line */
+.foot-name { display: inline-block; color: #fff; font-family: var(--display, inherit); font-size: 1.05rem; font-weight: 700; letter-spacing: .01em; margin-bottom: .2rem; }

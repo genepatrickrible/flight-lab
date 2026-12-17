@@ -2025,7 +2025,7 @@
     ],
     "subtitle_html": "Build robots, run experiments, present your work, and co-author papers, starting in your first semester.",
     "cta_title": "Want to build robots with us?",
-    "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course. The course is a 3-credit research elective that counts toward your degree, about 10 hours a week on a schedule you set. Volunteers can start any time with the hours they can give, then take the course the next semester.",
+    "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course. The course is a 3-credit research elective that counts toward your degree, about 10 hours a week on a schedule you set. Volunteers can start any time with the hours they can give, then take the course the next semester. Students who do more than the minimum can earn authorship on the lab's papers, present at EURēCA, Discovery Day, and conferences, and get help applying for fellowships, scholarships, and awards. When a student's work is strong, Dr. Rible may also apply for funding to pay them.",
     "cards": [
       {
         "icon": "fas fa-robot",
@@ -2194,7 +2194,8 @@
     "department": "Department of Applied Engineering, Tickle College of Engineering",
     "institution": "University of Tennessee, Knoxville",
     "address": "317 Ferris Hall, 1508 Middle Drive, Knoxville, TN 37996",
-    "email": "grible@utk.edu"
+    "email": "grible@utk.edu",
+    "name": "Gene Patrick Rible, PhD"
   },
   "same_as": [
     "https://scholar.google.com/citations?user=YSJIZBQAAAAJ",
