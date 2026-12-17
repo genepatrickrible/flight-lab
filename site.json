@@ -216,10 +216,6 @@
       ],
       "media": [
         {
-          "src": "static/videos/quad-teaser.mp4",
-          "caption": "A quadcopter that keeps flying after motor failures."
-        },
-        {
           "src": "static/images/research/spacecraft-reaction-wheel.jpg",
           "caption": "Turning a spacecraft with a reaction wheel: momentum exchange with no external torque, from ME/AE 533 Dynamics.",
           "bg": "light"
@@ -230,12 +226,16 @@
           "bg": "light"
         },
         {
+          "src": "static/videos/lev-floating.mp4",
+          "caption": "A drop levitated in moving air in our vertical wind tunnel."
+        },
+        {
           "src": "static/videos/themis-walking-free.mp4",
           "caption": "THEMIS walking on its own, a step toward legged robots on unknown ground."
         },
         {
-          "src": "static/videos/lev-floating.mp4",
-          "caption": "A drop levitated in moving air in our vertical wind tunnel."
+          "src": "static/videos/quad-teaser.mp4",
+          "caption": "A quadcopter that keeps flying after motor failures."
         }
       ],
       "cover": "static/images/research/spacecraft-reaction-wheel.jpg",
