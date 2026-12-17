@@ -370,3 +370,10 @@ main { min-height: 60vh; }
 .cv-card ul { margin: 0; padding-left: 1.1rem; list-style: disc; }
 .cv-card li { font-size: .9rem; margin-bottom: .35rem; color: var(--steel); }
 .cv-wrap .btn-row { padding: 0 1.3rem 1.3rem; margin-top: 0; }
+/* Join cards with media */
+.why.has-media { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.why.has-media .why-body { padding: 1.2rem 1.4rem 1.5rem; }
+.why-ss.slideshow { border-radius: 0; box-shadow: none; aspect-ratio: 4 / 3; }
+.why-ss .ss-dots { top: auto; bottom: .7rem; right: .8rem; }
+.why-ss .slide figcaption { display: none; }
+.why-ss .ss-nav { width: 34px; height: 34px; }

@@ -976,7 +976,8 @@
       ],
       "venue": "Submitted to IEEE ICRA 2027",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/showcase-utmc-booth.jpg"
     },
     {
       "kind": "In preparation",
@@ -990,7 +991,8 @@
       ],
       "venue": "Target: CVPR",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/pubs/flowsis-crop.jpg"
     },
     {
       "kind": "In preparation",
@@ -1002,7 +1004,8 @@
       ],
       "venue": "Target: IEEE/RSJ IROS",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/research/nozzle-cfd.png"
     },
     {
       "kind": "In preparation",
@@ -1013,7 +1016,8 @@
       ],
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/research/micro-helix-cad.png"
     },
     {
       "kind": "In preparation",
@@ -1024,7 +1028,8 @@
       ],
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/research/crawler-leg-cad.png"
     },
     {
       "kind": "In preparation",
@@ -1036,7 +1041,8 @@
       ],
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/showcase-utmc-booth.jpg"
     },
     {
       "kind": "In preparation",
@@ -1048,7 +1054,8 @@
       ],
       "venue": "Target: Advances in Colloid and Interface Science",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/research/fluid-wolf-fur.jpg"
     },
     {
       "kind": "In preparation",
@@ -1060,7 +1067,8 @@
       ],
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/research/wind-tunnel-cfd-velocity.jpg"
     },
     {
       "kind": "In preparation",
@@ -1071,7 +1079,8 @@
       ],
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/poster-lev-floating.jpg"
     },
     {
       "kind": "In preparation",
@@ -1082,7 +1091,8 @@
       ],
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
-      "icon": "fas fa-pen-nib"
+      "icon": "fas fa-pen-nib",
+      "thumb": "static/images/research/fluid-wind-tunnel.jpg"
     },
     {
       "kind": "Journal",
@@ -1283,7 +1293,8 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "icon": "fas fa-image"
+      "icon": "fas fa-image",
+      "thumb": "static/images/eureca26-robotic-arm.jpg"
     },
     {
       "kind": "Poster",
@@ -1303,7 +1314,8 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "icon": "fas fa-image"
+      "icon": "fas fa-image",
+      "thumb": "static/images/poster-bimanual-vla.jpg"
     },
     {
       "kind": "Poster",
@@ -1322,7 +1334,8 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "icon": "fas fa-image"
+      "icon": "fas fa-image",
+      "thumb": "static/images/eureca26-tissue-tracking.jpg"
     },
     {
       "kind": "Poster",
@@ -1785,7 +1798,8 @@
           "icon": "fas fa-file-pdf"
         }
       ],
-      "icon": "fas fa-graduation-cap"
+      "icon": "fas fa-graduation-cap",
+      "thumb": "static/images/research/fluid-caribou-drop.png"
     }
   ],
   "news": [
@@ -1977,22 +1991,127 @@
       {
         "icon": "fas fa-robot",
         "title": "Build real hardware",
-        "text": "Humanoid robots, surgical arms, crawling cameras, drones, and microrobots, from CAD to first test."
+        "text": "Humanoid robots, surgical arms, crawling cameras, drones, and microrobots, from CAD to first test.",
+        "media": [
+          {
+            "src": "static/videos/themis-walking-free.mp4",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/themis-assembly.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/research/crawler-cad-prototype.jpg",
+            "fit": "contain",
+            "bg": "light"
+          },
+          {
+            "src": "static/images/research/kili-drone-field.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/research/micro-prototypes.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/showcase-utmc-booth.jpg",
+            "fit": "cover"
+          }
+        ]
       },
       {
         "icon": "fas fa-chart-line",
         "title": "Run experiments and models",
-        "text": "High-speed video, wind tunnels, simulation, control design, and machine learning on real data."
+        "text": "High-speed video, wind tunnels, simulation, control design, and machine learning on real data.",
+        "media": [
+          {
+            "src": "static/videos/fur-splash.mp4",
+            "fit": "cover"
+          },
+          {
+            "src": "static/videos/lev-floating.mp4",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/research/fluid-impact-frames.png",
+            "fit": "contain",
+            "bg": "light"
+          },
+          {
+            "src": "static/images/research/nozzle-cfd.png",
+            "fit": "contain",
+            "bg": "light"
+          },
+          {
+            "src": "static/images/dt-umap-clusters.jpg",
+            "fit": "contain",
+            "bg": "light"
+          },
+          {
+            "src": "static/videos/quad-teaser.mp4",
+            "fit": "cover"
+          }
+        ]
       },
       {
         "icon": "fas fa-person-chalkboard",
         "title": "Present and publish",
-        "text": "Posters at EURēCA and Discovery Day, conference talks, and co-authored papers."
+        "text": "Posters at EURēCA and Discovery Day, conference talks, and co-authored papers.",
+        "media": [
+          {
+            "src": "static/images/eureca26-group.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/eureca26-robotic-arm.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/eureca26-vla.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/eureca26-tissue-tracking.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/poster-crawling-laparoscope.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/langmuir-cover.jpg",
+            "fit": "contain"
+          }
+        ]
       },
       {
         "icon": "fas fa-people-group",
         "title": "Work with clinicians and scientists",
-        "text": "Projects with surgeons at UT Medical Center, Biomedical Engineering, and Oak Ridge National Laboratory."
+        "text": "Projects with surgeons at UT Medical Center, Biomedical Engineering, and Oak Ridge National Laboratory.",
+        "media": [
+          {
+            "src": "static/images/hospital-spd-visit.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/showcase-utmc-team.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/showcase-utmc-booth.jpg",
+            "fit": "cover"
+          },
+          {
+            "src": "static/images/flowsis-stages.jpg",
+            "fit": "contain"
+          },
+          {
+            "src": "static/images/research/contact-geometry-examples.png",
+            "fit": "contain",
+            "bg": "light"
+          }
+        ]
       }
     ],
     "steps": [
@@ -2333,30 +2452,39 @@
       "presenters": [
         "Libby Harvey",
         "Aarav Sahoo",
-        "Kevin Li",
-        "Vincent Guo",
         "Varrun Prakash",
-        "O. McQueen"
+        "Vincent Guo",
+        "Ophelia McQueen"
       ],
       "mentors": [
         "Dr. Gene Rible",
         "Dr. Jindong Tan"
       ],
-      "text": "Five undergraduate posters: a multi-camera laparoscope, a robotic arm for surgical tool inspection, bimanual tool inspection with vision-language-action models, tissue tracking during cutting, and AI for camera placement in laparoscopic surgery.",
+      "text": "Five posters, with Aarav Sahoo on two: a multi-camera laparoscope, a robotic arm for surgical tool inspection, bimanual tool inspection with vision-language-action models, tissue tracking during cutting, and AI for camera placement in laparoscopic surgery.",
       "media": [
         {
-          "src": "static/images/poster-multicamera-laparoscope.jpg",
-          "caption": "Multi-camera laparoscope poster, EURēCA 2026.",
-          "bg": "light"
+          "src": "static/images/eureca26-group.jpg",
+          "caption": "Our EURēCA 2026 presenters, April 7, 2026."
         },
         {
-          "src": "static/images/poster-camera-placement-ai.jpg",
-          "caption": "Predictive AI for camera placement poster, EURēCA 2026.",
-          "bg": "light"
+          "src": "static/images/eureca26-multicamera.jpg",
+          "caption": "Libby Harvey and Aarav Sahoo with the multi-camera laparoscope poster."
         },
         {
-          "src": "static/images/flowsis-stages.jpg",
-          "caption": "Segmentation stages from the surgical tool inspection work."
+          "src": "static/images/eureca26-robotic-arm.jpg",
+          "caption": "Aarav Sahoo with the robotic arm inspection poster."
+        },
+        {
+          "src": "static/images/eureca26-tissue-tracking.jpg",
+          "caption": "Varrun Prakash with the tissue tracking poster."
+        },
+        {
+          "src": "static/images/eureca26-vla.jpg",
+          "caption": "Vincent Guo with the bimanual tool inspection poster."
+        },
+        {
+          "src": "static/images/eureca26-camera-ai.jpg",
+          "caption": "Ophelia McQueen with the camera placement poster."
         }
       ],
       "links": [
