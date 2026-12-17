@@ -2929,5 +2929,80 @@
   "pi_cv_asof": "Dec. 17, 2026",
   "keep_case": [
     "generible"
-  ]
+  ],
+  "partner": {
+    "title": "Partner with the Lab",
+    "subtitle_html": "For collaborators, funding agencies, foundations, investors, companies, hospitals, and media.",
+    "text_html": "<p>The FLIGHT Lab turns questions about flight, flow, robots, and medicine into hardware that works and papers that last. We look for partners who want to build something real with us: a grant proposal, an invention, a startup, a clinical trial of a new tool, or a story worth telling. If your work touches robotics, aerospace, fluid dynamics, manufacturing, or medical technology, we would like to hear from you.</p>",
+    "cards_title": "Ways to Work Together",
+    "cards": [
+      {
+        "title": "Grant Proposals",
+        "icon": "fas fa-file-signature",
+        "text_html": "Joint proposals to federal agencies, national laboratories, and foundations, with the lab as lead or partner. We write, budget, and deliver on time."
+      },
+      {
+        "title": "Research Collaborations",
+        "icon": "fas fa-people-arrows",
+        "text_html": "Shared projects with faculty, national laboratory scientists, and clinicians, from first experiment to co-authored paper."
+      },
+      {
+        "title": "Patents and Inventions",
+        "icon": "fas fa-lightbulb",
+        "text_html": "Co-development and licensing of the lab's inventions. Dr. Rible holds two sole patents, and the lab filed an invention disclosure in December 2025."
+      },
+      {
+        "title": "Startups and Investors",
+        "icon": "fas fa-rocket",
+        "text_html": "Taking lab technology to market: prototypes, proof-of-concept testing, and founding teams for spin-off companies."
+      },
+      {
+        "title": "Industry and Clinical Partners",
+        "icon": "fas fa-industry",
+        "text_html": "Sponsored research, testing on your problem with our hardware, and work with hospitals on tools surgeons and sterile-processing teams will use."
+      },
+      {
+        "title": "Publications and Publicity",
+        "icon": "fas fa-bullhorn",
+        "text_html": "Co-authored papers, invited talks, and media coverage of the work and of the students behind it."
+      }
+    ],
+    "offers_title": "What the Lab Brings",
+    "offers_html": "<ul><li>Hardware that runs: the THEMIS humanoid robot, robot arms for surgical instrument handling, crawling laparoscope prototypes, quadcopters, and a vertical wind tunnel built in the lab.</li><li>Depth across fields: nonlinear and fail-safe control, robotics and AI, fluid dynamics, composites manufacturing, and medical devices.</li><li>A published record, including a <i>Langmuir</i> front cover and featured articles in <i>Physics of Fluids</i>.</li><li>Working ties with Oak Ridge National Laboratory, the University of Tennessee Medical Center, and faculty across the Tickle College of Engineering.</li><li>A team of more than thirty undergraduate and graduate researchers who build, test, and present their work.</li></ul>",
+    "steps_title": "Start a Conversation",
+    "steps": [
+      {
+        "title": "Tell Us Your Idea",
+        "text_html": "Send a short note on what you have in mind: a call for proposals, a problem, an invention, or a story.",
+        "url": "mailto:grible@utk.edu"
+      },
+      {
+        "title": "Meet",
+        "text_html": "Book a short meeting to see whether our work and yours fit.",
+        "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77"
+      },
+      {
+        "title": "Plan Together",
+        "text_html": "We agree on scope, roles, and timeline, then start writing, building, or testing.",
+        "url": "research.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "Email Dr. Rible",
+        "url": "mailto:grible@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Schedule a Meeting",
+        "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
+        "icon": "fas fa-calendar-check"
+      },
+      {
+        "label": "CV",
+        "url": "static/files/Rible-CV.pdf",
+        "icon": "fas fa-file-pdf"
+      }
+    ]
+  }
 }

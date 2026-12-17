@@ -429,3 +429,7 @@ main { min-height: 60vh; }
 section[id], article[id] { scroll-margin-top: 80px; }
 /* A tile count that divides by 3 but not 4 (e.g. 9) uses three even columns, so no tile sits alone */
 @media (min-width: 900px) { .tiles.tiles-3 { grid-template-columns: repeat(3, 1fr); } }
+/* Bulleted lists inside prose blocks (Bulma resets list style) */
+.prose ul { list-style: disc; padding-left: 1.4rem; margin: .4rem 0 1rem; max-width: 900px; }
+.prose li { margin: .45rem 0; line-height: 1.6; }
+.partner-intro { max-width: 900px; font-size: 1.08rem; }
