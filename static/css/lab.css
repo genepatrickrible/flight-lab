@@ -383,6 +383,4 @@ main { min-height: 60vh; }
 .pc-name { color: #fff; font-weight: 700; font-size: .98rem; font-family: 'Space Grotesk', sans-serif; }
 .pop-collab a:hover .pc-name { text-decoration: underline; }
 /* Small usage hint in a page banner */
-.banner-hint { display: inline-flex; align-items: center; gap: .5rem; margin-top: .9rem; padding: .3rem .85rem; border-radius: 999px;
-  border: 1px solid rgba(195,201,209,.45); background: rgba(255,255,255,.08); color: var(--silver); font-size: .85rem; font-style: italic; letter-spacing: .02em; }
-.banner-hint i { font-style: normal; font-size: .8rem; }
+.banner-hint { display: block; margin-top: .55rem; font-size: .86rem; font-weight: 300; font-style: italic; letter-spacing: .04em; color: #a9b8c9; }
