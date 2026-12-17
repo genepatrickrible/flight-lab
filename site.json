@@ -753,7 +753,9 @@
       "role": "student",
       "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/roxanne-farahi.jpg",
+      "photo_ok": true
     },
     {
       "name": "Libby Harvey",
