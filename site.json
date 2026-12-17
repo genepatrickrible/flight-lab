@@ -62,7 +62,7 @@
   "research_areas": [
     {
       "slug": "humanoid-robotics",
-      "name": "Humanoid robotics",
+      "name": "Humanoid Robotics",
       "summary": "Bringing the THEMIS humanoid robot from crates to walking, and developing real-time control for robots in contact with the world.",
       "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, and made it walk on December 11. The team now runs the manufacturer's simulation alongside the hardware and is defining student research projects on the robot.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
       "media": [
@@ -102,12 +102,12 @@
       ],
       "projects": [
         {
-          "name": "THEMIS bring-up",
+          "name": "THEMIS Bring-Up",
           "summary": "The Humanoid Robotics Team's assembly, power and network setup, calibration, safety procedures, and first walking.",
           "links": []
         },
         {
-          "name": "Contact-rich real-time control",
+          "name": "Contact-Rich Real-Time Control",
           "summary": "Continuation methods for model predictive control on manifolds, with Dr. Kungurtsev (ORNL).",
           "links": []
         }
@@ -116,7 +116,7 @@
     },
     {
       "slug": "flight-and-control",
-      "name": "Flight and classical control",
+      "name": "Flight and Classical Control",
       "summary": "Fail-safe control of quadcopters that lose motors, and nonlinear swing-up of an inverted pendulum.",
       "description_html": "<p>Classical control is the foundation of the lab. Dr. Rible's earlier work showed a quadcopter that keeps flying, and can still reach any position, after losing one or two motors; it won the Best Presentation Award at ICCAR 2020 and two Philippine patents. A later study combined energy control, sliding mode control, and pole placement to swing up and stabilize an inverted pendulum on a cart.</p>",
       "media": [
@@ -146,7 +146,7 @@
       ],
       "projects": [
         {
-          "name": "Quadcopter fail-safe control",
+          "name": "Quadcopter Fail-Safe Control",
           "summary": "Paper, patents, and videos.",
           "links": [
             {
@@ -157,7 +157,7 @@
           ]
         },
         {
-          "name": "Inverted pendulum",
+          "name": "Inverted Pendulum",
           "summary": "Preprint and simulations.",
           "links": [
             {
@@ -172,12 +172,12 @@
     },
     {
       "slug": "space-and-extreme-environments",
-      "name": "Space and extreme-environment robotics",
+      "name": "Space and Extreme-Environment Robotics",
       "summary": "Spacecraft control and robots that keep working on unknown terrain, in water, or in thin air, on Earth and on other worlds.",
       "description_html": "<p>Robots sent to other planets, moons, and asteroids face the problems our lab studies on Earth: unknown terrain, atmospheres thin or thick, liquid surfaces, and no one nearby to repair a failure. Space exploration has been Dr. Rible's passion since he was eight, in second grade, and this direction builds on his work in fault-tolerant flight control, nonlinear control, and the interaction of fluids with structures.</p><p>The first goal is close to home: autonomous air, sea, and land vehicles for search, rescue, and humanitarian work in disasters, where conditions are too dangerous for human rescuers. A robot sent into a collapsed building, a wildfire, a flood, or a storm must keep working when the place damages it: it may lose a motor, hit debris, or fly through rain and gusts. The same design questions, keeping a damaged vehicle under control and knowing how air and water load it, carry over to vehicles that explore bodies with unknown ground, water, or air.</p><p>Dr. Rible teaches spacecraft attitude dynamics, from reaction wheels to gimbal lock, in ME/AE 533 Dynamics, taught in Knoxville and to the UT Space Institute; serves on the dissertation committee of an aerospace engineering PhD candidate who studies how the outer solar system evolved; and has mentored students at the AIAA Region II Student Conference at Kennedy Space Center and at the NSBP and NSHP Joint Conference at NASA Johnson Space Center (2024).</p>",
       "projects": [
         {
-          "name": "Flight that survives failures",
+          "name": "Flight That Survives Failures",
           "summary": "Controllers that keep a quadcopter flying, returning, and landing after one or two of its four motors fail, protected by two patents, the basis for robots that cannot be repaired in the field.",
           "links": [
             {
@@ -188,7 +188,7 @@
           ]
         },
         {
-          "name": "Walking on unknown ground",
+          "name": "Walking on Unknown Ground",
           "summary": "Real-time control for robots in contact with terrain they have not seen, with Dr. Kungurtsev of Oak Ridge National Laboratory.",
           "links": [
             {
@@ -199,7 +199,7 @@
           ]
         },
         {
-          "name": "Drops, air, and water",
+          "name": "Drops, Air, and Water",
           "summary": "How liquid behaves in moving air and on surfaces, measured in our vertical wind tunnel, for vehicles that fly through rain or land on wet ground.",
           "links": [
             {
@@ -239,7 +239,7 @@
     },
     {
       "slug": "kilimodrone",
-      "name": "Kilimodrone: drones for farms in Tanzania",
+      "name": "Kilimodrone: Drones for Farms in Tanzania",
       "summary": "A senior design team turning an off-the-shelf agriculture drone into a scalable system for broadcast seeding in rural Tanzania.",
       "description_html": "<p>Kilimodrone is an Interdisciplinary Senior Design (IES 437 and 438) team coached by Dr. Rible with Dr. Hao Gan. Sponsored by Jenga Tanzania, the team is integrating an off-the-shelf agriculture drone into a system that can broadcast seed over large rural fields, with simulation of seed spread, flight paths, and a loading mechanism. The team completed its preliminary design review in October 2026 and its system-level design review in December 2026, and continues to final design in April 2027.</p>",
       "media": [
@@ -271,7 +271,7 @@
     },
     {
       "slug": "surgical-robotics",
-      "name": "Surgical and medical robotics",
+      "name": "Surgical and Medical Robotics",
       "summary": "Robots and AI for the operating room and the sterile processing department, with surgeons at the University of Tennessee Medical Center.",
       "description_html": "<p>With Dr. Jindong Tan (Biomedical Engineering) and surgeons Dr. Gregory Mancini and Dr. J. C. DeLong of the University of Tennessee Medical Center, our teams build robots that inspect and sort surgical instruments with two arms, crawling cameras that widen the surgeon's view inside the abdomen, a laparoscope cleaner that uses airflow designed with physics-informed modeling, and fluorescence imaging that maps tissue blood flow in real time.</p>",
       "media": [
@@ -324,17 +324,17 @@
       ],
       "projects": [
         {
-          "name": "Autonomous surgical tool inspection",
+          "name": "Autonomous Surgical Tool Inspection",
           "summary": "Bimanual manipulation with vision and vision-language-action models, and FlowSIS, an instance-segmentation method for surgical instrument trays; an invention disclosure was filed in December 2025.",
           "links": []
         },
         {
-          "name": "Crawling robotic laparoscopes",
+          "name": "Crawling Robotic Laparoscopes",
           "summary": "Tendon-driven and soft crawling robots for wider views in minimally invasive surgery.",
           "links": []
         },
         {
-          "name": "Autonomous laparoscope cleaner",
+          "name": "Autonomous Laparoscope Cleaner",
           "summary": "A reconfigurable soft nozzle that clears the camera lens with controlled airflow.",
           "links": []
         },
@@ -354,7 +354,7 @@
     },
     {
       "slug": "microrobots",
-      "name": "Microrobots in blood flow",
+      "name": "Microrobots in Blood Flow",
       "summary": "Magnetically steered microrobots for removing blockages, stones, and tumors, studied as a control problem in moving fluid.",
       "description_html": "<p>A microrobot in a blood vessel is a small body in a pulsing, branching flow. We study how to steer magnetically actuated microrobots through such flows, with target uses in brain tumors, heart blockages, and gallbladder stones. The undergraduate MAG-MiNER team designed helical microrobots about 1.5 mm wide, had the first prototypes 3D printed in resin through the UT Manufacturing Core in October 2026, and designed a rotating permanent-magnet system to drive them at a fraction of the cost of electromagnetic coils. A review of control and navigation methods for these robots, written with Dr. Tan, is in preparation for IEEE Transactions on Medical Robotics and Bionics.</p>",
       "media": [
@@ -391,7 +391,7 @@
     },
     {
       "slug": "digital-twin",
-      "name": "Obesity digital twin",
+      "name": "Obesity Digital Twin",
       "summary": "A patient-specific model that uses preoperative data to describe obesity and predict recovery after bariatric surgery.",
       "description_html": "<p>With Dr. Mancini and Dr. Tan, we are building a digital twin of the bariatric surgery patient. Undergraduate researchers built a framework that scores each patient in four domains (adiposity, metabolic, behavioral, and socio-environmental) from preoperative records in the national MBSAQIP registry, more than 500,000 patients from 2017, 2020, and 2024. The models then predict body mass index 30 days after surgery and group patients into phenotypes.</p><p>The long-term goal is federated learning across hospitals, so shared models can be trained without moving patient records. The students hand-code the networks, audit the clinical data, and test which predictions hold up.</p>",
       "media": [
@@ -431,7 +431,7 @@
     },
     {
       "slug": "fluid-dynamics",
-      "name": "Fluid dynamics and bio-inspired surfaces",
+      "name": "Fluid Dynamics and Bio-Inspired Surfaces",
       "summary": "How raindrops hit fur and fibers, and how drops behave when levitated in a vertical wind tunnel.",
       "description_html": "<p>Before starting this lab, Dr. Rible's PhD work with Dr. Andrew Dickerson studied how mammalian fur keeps animals dry and how raindrops behave in the air. He designed and built a vertical wind tunnel that levitates large drops so their shape, oscillation, and collisions can be filmed, and filmed thousands of drop impacts on fur-like fiber arrays. The work produced papers in Physical Review Fluids, Physics of Fluids, Langmuir (front cover), and Bioinspiration and Biomimetics, and continues to inform how our robots interact with air and liquid.</p>",
       "media": [
@@ -492,7 +492,7 @@
       ],
       "projects": [
         {
-          "name": "Drop impact on fibers and fur",
+          "name": "Drop Impact on Fibers and Fur",
           "summary": "Five papers and a project site.",
           "links": [
             {
@@ -503,7 +503,7 @@
           ]
         },
         {
-          "name": "Levitated drops",
+          "name": "Levitated Drops",
           "summary": "Shape, oscillation modes, and orientation of levitated nanofluid drops.",
           "links": [
             {
@@ -518,7 +518,7 @@
     },
     {
       "slug": "manufacturing",
-      "name": "Manufacturing and composites",
+      "name": "Manufacturing and Composites",
       "summary": "Thermographic cure monitoring for vacuum infusion and robot links made from biodegradable natural-fiber composites.",
       "description_html": "<p>With Dr. Umesh Marathe of the UT-Oak Ridge Innovation Institute, we are developing thermal imaging to monitor how composite parts cure during vacuum infusion, and robot arm links made from natural-fiber composites that can be broken down at end of life. Undergraduate researcher Willow Huse works on this project with Dr. Marathe. Our teams lead the experimental setups, sensor integration, and robotic platforms.</p>",
       "media": [
@@ -540,10 +540,10 @@
     }
   ],
   "people_groups": [
-    "Principal investigator",
-    "Graduate students",
-    "Undergraduate researchers",
-    "Senior design team: Kilimodrone",
+    "Principal Investigator",
+    "Graduate Students",
+    "Undergraduate Researchers",
+    "Senior Design Team: Kilimodrone",
     "Collaborators",
     "Alumni"
   ],
@@ -552,7 +552,7 @@
     {
       "name": "Gene Patrick S. Rible, PhD",
       "role": "pi",
-      "group": "Principal investigator",
+      "group": "Principal Investigator",
       "title": "Teaching Assistant Professor, Department of Applied Engineering",
       "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace. Space exploration has been his passion since he was eight, in second grade, and his long-term aim is spacecraft and robots that explore planets, moons, and other bodies with unknown terrain, water, or air.",
       "photo": "static/images/people/gene-rible.jpg",
@@ -612,7 +612,7 @@
     {
       "name": "Kevin Li",
       "role": "student",
-      "group": "Graduate students",
+      "group": "Graduate Students",
       "title": "Graduate Researcher, Surgical Instrument Perception",
       "photo": "static/images/people/kevin-li.jpg",
       "photo_ok": true,
@@ -621,7 +621,7 @@
     {
       "name": "Kazi Sifatul Islam",
       "role": "student",
-      "group": "Graduate students",
+      "group": "Graduate Students",
       "title": "Graduate Researcher",
       "photo": "static/images/people/kazi-sifatul-islam.jpg",
       "photo_ok": true
@@ -629,7 +629,7 @@
     {
       "name": "Mehmed Said San",
       "role": "student",
-      "group": "Graduate students",
+      "group": "Graduate Students",
       "title": "Graduate Researcher",
       "photo": "static/images/people/mehmed-said-san.jpg",
       "photo_ok": true
@@ -637,7 +637,7 @@
     {
       "name": "Zohrab Aliyev",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Humanoid Robotics Team",
       "area": "humanoid-robotics",
       "lead": "Team Leader"
@@ -645,7 +645,7 @@
     {
       "name": "Supul Baddegama",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Humanoid Robotics Team",
       "photo": "static/images/people/supul-baddegama.jpg",
       "photo_ok": true,
@@ -654,7 +654,7 @@
     {
       "name": "William Perkins",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Humanoid Robotics Team",
       "area": "humanoid-robotics",
       "photo": "static/images/people/william-perkins.jpg",
@@ -663,7 +663,7 @@
     {
       "name": "Eric Popa",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
       "area": "surgical-robotics",
       "photo": "static/images/people/eric-popa.jpg",
@@ -672,7 +672,7 @@
     {
       "name": "Michael Demattia",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
       "area": "surgical-robotics",
       "photo": "static/images/people/michael-demattia.jpg",
@@ -682,7 +682,7 @@
     {
       "name": "Halle Rogers",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
       "area": "surgical-robotics",
       "photo": "static/images/people/halle-rogers.jpg",
@@ -691,7 +691,7 @@
     {
       "name": "Benjamin Killebrew",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
       "area": "surgical-robotics",
       "photo": "static/images/people/benjamin-killebrew.jpg",
@@ -700,14 +700,14 @@
     {
       "name": "Roxanne Farahi",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "area": "surgical-robotics"
     },
     {
       "name": "Libby Harvey",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "photo": "static/images/people/libby-harvey.jpg",
       "photo_ok": true,
@@ -717,7 +717,7 @@
     {
       "name": "Aarav Sahoo",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "area": "surgical-robotics",
       "photo": "static/images/people/aarav-sahoo.jpg",
@@ -726,7 +726,7 @@
     {
       "name": "Ashton Tran",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "area": "surgical-robotics",
       "photo": "static/images/people/ashton-tran.jpg",
@@ -735,7 +735,7 @@
     {
       "name": "Tanush Jegannathan",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "area": "surgical-robotics",
       "photo": "static/images/people/tanush-jegannathan.jpg",
@@ -744,7 +744,7 @@
     {
       "name": "Vincent Guo",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection",
       "area": "surgical-robotics",
       "photo": "static/images/people/vincent-guo.jpg",
@@ -754,21 +754,21 @@
     {
       "name": "Claire Jeong",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Surgical Instrument Recognition",
       "area": "surgical-robotics"
     },
     {
       "name": "Prasamsha Chamlagai",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Surgical Instrument Recognition",
       "area": "surgical-robotics"
     },
     {
       "name": "Zoe Williams",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Surgical Instrument Recognition",
       "area": "surgical-robotics",
       "photo": "static/images/people/zoe-williams.jpg",
@@ -777,14 +777,14 @@
     {
       "name": "Reem Alnuaimi",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Robotic Surgery",
       "area": "surgical-robotics"
     },
     {
       "name": "Karan Patmor",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Microrobot Surgery",
       "area": "microrobots",
       "photo": "static/images/people/karan-patmor.jpg",
@@ -794,7 +794,7 @@
     {
       "name": "Sreehitesh Accham",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Microrobot Surgery",
       "area": "microrobots",
       "photo": "static/images/people/sreehitesh-accham.jpg",
@@ -803,7 +803,7 @@
     {
       "name": "Reagan Anderson",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Microrobot Surgery",
       "area": "microrobots",
       "photo": "static/images/people/reagan-anderson.jpg",
@@ -812,7 +812,7 @@
     {
       "name": "Swatika Sivaramasubramaniam",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Obesity Digital Twin",
       "area": "digital-twin",
       "photo": "static/images/people/swatika-sivaramasubramaniam.jpg",
@@ -822,14 +822,14 @@
     {
       "name": "Muhammad Irfaan Imithias Khan",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Obesity Digital Twin",
       "area": "digital-twin"
     },
     {
       "name": "Sanjeev Santhosh",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Obesity Digital Twin",
       "area": "digital-twin",
       "photo": "static/images/people/sanjeev-santhosh.jpg",
@@ -838,7 +838,7 @@
     {
       "name": "Willow Huse",
       "role": "student",
-      "group": "Undergraduate researchers",
+      "group": "Undergraduate Researchers",
       "title": "Undergraduate Researcher, Composites Manufacturing",
       "area": "manufacturing",
       "collaborator": {
@@ -849,7 +849,7 @@
     {
       "name": "Nicholas Ashmore",
       "role": "student",
-      "group": "Senior design team: Kilimodrone",
+      "group": "Senior Design Team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
       "area": "kilimodrone",
       "photo": "static/images/people/nicholas-ashmore.jpg",
@@ -858,7 +858,7 @@
     {
       "name": "Elisha Brabson-Hughes",
       "role": "student",
-      "group": "Senior design team: Kilimodrone",
+      "group": "Senior Design Team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
       "photo": "static/images/people/elisha-brabson-hughes.jpg",
       "photo_ok": true,
@@ -867,7 +867,7 @@
     {
       "name": "Steven Chen",
       "role": "student",
-      "group": "Senior design team: Kilimodrone",
+      "group": "Senior Design Team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
       "area": "kilimodrone",
       "photo": "static/images/people/steven-chen.jpg",
@@ -876,7 +876,7 @@
     {
       "name": "Brennan Lee",
       "role": "student",
-      "group": "Senior design team: Kilimodrone",
+      "group": "Senior Design Team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
       "area": "kilimodrone",
       "photo": "static/images/people/brennan-lee.jpg",
@@ -885,7 +885,7 @@
     {
       "name": "Joshua Esteves Pereira",
       "role": "student",
-      "group": "Senior design team: Kilimodrone",
+      "group": "Senior Design Team: Kilimodrone",
       "title": "IES 437 and 438, Kilimodrone",
       "area": "kilimodrone",
       "photo": "static/images/people/joshua-esteves-pereira.jpg",
@@ -2019,7 +2019,7 @@
     "cards": [
       {
         "icon": "fas fa-robot",
-        "title": "Build real hardware",
+        "title": "Build Real Hardware",
         "text": "Humanoid robots, surgical arms, crawling cameras, drones, and microrobots, from CAD to first test.",
         "media": [
           {
@@ -2051,7 +2051,7 @@
       },
       {
         "icon": "fas fa-chart-line",
-        "title": "Run experiments and models",
+        "title": "Run Experiments and Models",
         "text": "High-speed video, wind tunnels, simulation, control design, and machine learning on real data.",
         "media": [
           {
@@ -2085,7 +2085,7 @@
       },
       {
         "icon": "fas fa-person-chalkboard",
-        "title": "Present and publish",
+        "title": "Present and Publish",
         "text": "Posters at EURēCA and Discovery Day, conference talks, and co-authored papers.",
         "media": [
           {
@@ -2116,7 +2116,7 @@
       },
       {
         "icon": "fas fa-people-group",
-        "title": "Work with clinicians and scientists",
+        "title": "Work with Clinicians and Scientists",
         "text": "Projects with surgeons at UT Medical Center, Biomedical Engineering, and Oak Ridge National Laboratory.",
         "media": [
           {
@@ -2145,7 +2145,7 @@
     ],
     "steps": [
       {
-        "title": "Pick a project",
+        "title": "Pick a Project",
         "text": "Browse the research areas below and note one or two that interest you."
       },
       {
@@ -2153,7 +2153,7 @@
         "text_html": "Send your major, year, résumé, and the project you picked to <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a>."
       },
       {
-        "title": "Meet and start",
+        "title": "Meet and Start",
         "text": "Book a short meeting, then start as a volunteer or through a research course."
       }
     ],
@@ -2382,7 +2382,7 @@
   "showcase_intro_html": "Our students take their work to symposia, design reviews, hospital showcases, and conferences. These are the moments we are proud of.",
   "showcase": [
     {
-      "title": "Kilimodrone system-level design review",
+      "title": "Kilimodrone System-Level Design Review",
       "date": "2026-12",
       "place": "Interdisciplinary Senior Design, University of Tennessee, Knoxville",
       "presenters": [
@@ -2558,7 +2558,7 @@
       ]
     },
     {
-      "title": "Honors and awards",
+      "title": "Honors and Awards",
       "icon": "fas fa-award",
       "items_html": [
         "First place, Q1 Lab Safety Culture Award, UT Knoxville, 2026",
@@ -2571,7 +2571,7 @@
       ]
     },
     {
-      "title": "Patents and invention disclosures",
+      "title": "Patents and Invention Disclosures",
       "icon": "fas fa-lightbulb",
       "items_html": [
         "Two Philippine patents, sole inventor: quadcopter control by a trinity of rotors and by a pair of opposing rotors (2020)",
@@ -2601,7 +2601,7 @@
       ]
     },
     {
-      "title": "Research support and talks",
+      "title": "Research Support and Talks",
       "icon": "fas fa-microphone",
       "items_html": [
         "Graduate research on NSF awards 1825801 (fur wetting), 2201828 (vertical wind tunnel), and 2409450 (pine needle wetting)",
