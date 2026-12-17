@@ -705,7 +705,8 @@
       "title": "Undergraduate Researcher, Robotic Laparoscope",
       "photo": "static/images/people/libby-harvey.jpg",
       "photo_ok": true,
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "lead": "Team Leader"
     },
     {
       "name": "Aarav Sahoo",
@@ -741,7 +742,8 @@
       "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection",
       "area": "surgical-robotics",
       "photo": "static/images/people/vincent-guo.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "lead": "Team Leader"
     },
     {
       "name": "Claire Jeong",
@@ -780,7 +782,8 @@
       "title": "Undergraduate Researcher, Microrobot Surgery",
       "area": "microrobots",
       "photo": "static/images/people/karan-patmor.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "lead": "Team Leader"
     },
     {
       "name": "Sreehitesh Accham",
@@ -807,7 +810,8 @@
       "title": "Undergraduate Researcher, Obesity Digital Twin",
       "area": "digital-twin",
       "photo": "static/images/people/swatika-sivaramasubramaniam.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "lead": "Team Leader"
     },
     {
       "name": "Muhammad Irfaan Imithias Khan",
@@ -2287,7 +2291,8 @@
       "date": "2026-09-09",
       "place": "Knoxville Convention Center",
       "presenters": [
-        "Graduate researchers in Dr. Tan's lab"
+        "Kevin Li",
+        "Prasamsha Chamlagai"
       ],
       "mentors": [
         "Dr. Gene Rible",
@@ -2295,6 +2300,10 @@
       ],
       "text": "At the booth of The Institute for Surgical Innovation, led by Dr. Jonathan DeLong and Dr. Gregory Mancini, our team demonstrated a robot arm on a linear rail that inspects and sorts surgical instruments on a marked tray, with videos and a simulation of the work.",
       "media": [
+        {
+          "src": "static/images/showcase-utmc-team.jpg",
+          "caption": "Kevin Li and Dr. Rible at the booth, September 9, 2026."
+        },
         {
           "src": "static/images/showcase-utmc-booth.jpg",
           "caption": "The surgical tool inspection demonstration at booth 13."
