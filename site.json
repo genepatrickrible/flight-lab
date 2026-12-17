@@ -1253,7 +1253,8 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "icon": "fas fa-image"
+      "icon": "fas fa-image",
+      "thumb": "static/images/poster-multicamera-laparoscope.jpg"
     },
     {
       "kind": "Poster",
@@ -1332,7 +1333,8 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "icon": "fas fa-image"
+      "icon": "fas fa-image",
+      "thumb": "static/images/poster-camera-placement-ai.jpg"
     },
     {
       "kind": "Journal",
@@ -2329,12 +2331,18 @@
       "text": "Five undergraduate posters: a multi-camera laparoscope, a robotic arm for surgical tool inspection, bimanual tool inspection with vision-language-action models, tissue tracking during cutting, and AI for camera placement in laparoscopic surgery.",
       "media": [
         {
-          "src": "static/images/flowsis-stages.jpg",
-          "caption": "Segmentation stages from the surgical tool inspection work."
+          "src": "static/images/poster-multicamera-laparoscope.jpg",
+          "caption": "Multi-camera laparoscope poster, EURēCA 2026.",
+          "bg": "light"
         },
         {
-          "src": "static/images/hospital-spd-visit.jpg",
-          "caption": "The team visiting the hospital sterile processing department."
+          "src": "static/images/poster-camera-placement-ai.jpg",
+          "caption": "Predictive AI for camera placement poster, EURēCA 2026.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/flowsis-stages.jpg",
+          "caption": "Segmentation stages from the surgical tool inspection work."
         }
       ],
       "links": [
