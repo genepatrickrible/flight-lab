@@ -416,3 +416,7 @@ main { min-height: 60vh; }
 .search { flex: 0 0 auto; min-width: 340px; }
 .search input { min-width: 0; }
 @media (max-width: 680px) { .search { min-width: 0; width: 100%; flex: 1 1 100%; } }
+/* Featured publication cards: videos fill the frame like images (no gray band) */
+.fp-img video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fp-img.fit-contain-white, .pub-thumb.fit-contain-white { background: #fff; }
+.fp-img.fit-contain-white img, .fp-img.fit-contain-white video, .pub-thumb.fit-contain-white img, .pub-thumb.fit-contain-white video { object-fit: contain; }

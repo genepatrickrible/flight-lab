@@ -1258,7 +1258,7 @@
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/videos/crawler-box-test.mp4"
+      "thumb": "static/videos/crawler-box-test-43.mp4"
     },
     {
       "kind": "In preparation",
@@ -1297,7 +1297,7 @@
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/videos/tunnel-flow-trajectories.mp4"
+      "thumb": "static/videos/tunnel-flow-trajectories-43.mp4"
     },
     {
       "kind": "In preparation",
@@ -1309,7 +1309,7 @@
       "venue": "Target: Geophysical Research Letters",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/videos/lev-floating.mp4"
+      "thumb": "static/videos/lev-floating-43.mp4"
     },
     {
       "kind": "In preparation",
@@ -1432,7 +1432,7 @@
           "icon": "fab fa-youtube"
         }
       ],
-      "thumb": "static/videos/drop-on-fur.mp4",
+      "thumb": "static/videos/drop-on-fur-43.mp4",
       "featured": true
     },
     {
@@ -1814,7 +1814,7 @@
           "icon": "fas fa-file-lines"
         }
       ],
-      "thumb": "static/videos/drop-horizontal-fibers.mp4",
+      "thumb": "static/videos/drop-horizontal-fibers-43.mp4",
       "highlights": [
         "Front cover"
       ],
@@ -1852,7 +1852,7 @@
           "icon": "fab fa-github"
         }
       ],
-      "thumb": "static/videos/pend-teaser.mp4"
+      "thumb": "static/videos/pend-teaser-43.mp4"
     },
     {
       "kind": "Journal",
