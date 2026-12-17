@@ -2350,5 +2350,79 @@
         }
       ]
     }
+  ],
+  "pi_cv": [
+    {
+      "title": "Education",
+      "icon": "fas fa-graduation-cap",
+      "items_html": [
+        "PhD, Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville, 2025",
+        "MS, Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville, 2024",
+        "BS, Electronics and Communications Engineering, magna cum laude, University of the Philippines Diliman, 2019"
+      ]
+    },
+    {
+      "title": "Appointments",
+      "icon": "fas fa-briefcase",
+      "items_html": [
+        "Teaching Assistant Professor, Department of Applied Engineering, UT Knoxville, 2026 to present",
+        "Research Technician, Robotics Lab of Dr. Jindong Tan, Biomedical Engineering, UT Knoxville, 2025 to 2026",
+        "Adjunct Faculty, Engineering, Pellissippi State Community College, 2025 to 2026",
+        "Graduate Research Assistant, Fluids and Structures Lab of Dr. Andrew Dickerson, UT Knoxville, 2021 to 2025",
+        "Design Engineering Co-op, BSH Home Appliances, 2023"
+      ]
+    },
+    {
+      "title": "Honors and awards",
+      "icon": "fas fa-award",
+      "items_html": [
+        "First place, Q1 Lab Safety Culture Award, UT Knoxville, 2026",
+        "Award for Excellence in Service, Graduate Student Senate, UT Knoxville, 2025",
+        "One-Time Fellowship Award, Tickle College of Engineering, 2023",
+        "Academic Support Award for Research, Graduate Student Senate, UT Knoxville, 2022",
+        "Best Presentation Award, ICCAR 2020",
+        "Samsung Research Excellence Award, 2019",
+        "Phi Kappa Phi (2023); Tau Beta Pi (2025), Vice President of the Great Smoky Mountains Alumni Chapter"
+      ]
+    },
+    {
+      "title": "Patents and invention disclosures",
+      "icon": "fas fa-lightbulb",
+      "items_html": [
+        "Two Philippine patents, sole inventor: quadcopter control by a trinity of rotors and by a pair of opposing rotors (2020)",
+        "US patent application US20250271193A1, co-inventor, appliance with a clear ice maker and ice press (BSH, 2025)",
+        "UT Research Foundation disclosures: vertical wind tunnel for levitating large raindrops (2026), dual-arm robotic platform for inspecting and sorting surgical tools (2025), airflow shaping in a vertical wind tunnel (2025)"
+      ]
+    },
+    {
+      "title": "Teaching",
+      "icon": "fas fa-chalkboard-user",
+      "items_html": [
+        "ME/AE 533 Dynamics (graduate), including spacecraft attitude dynamics",
+        "APPE 201 Computer Aided Design and Processes; APPE 303 Signal Processing and Electrical Systems; APPE 305 Applied Manufacturing Controls",
+        "ME 405/505 Mechatronics (Spring 2027)",
+        "Faculty coach, IES 437 and 438 Interdisciplinary Senior Design (Team Kilimodrone)",
+        "Co-instructor, BME/AE/ME 494 and 495 undergraduate research"
+      ]
+    },
+    {
+      "title": "Service",
+      "icon": "fas fa-hands-helping",
+      "items_html": [
+        "Reviewer: IEEE ICRA, ISA Transactions, Physics of Fluids",
+        "PhD committees in Aerospace Engineering, Mechanical Engineering, and Energy Science and Engineering",
+        "Undergraduate Curriculum Committee, Department of Applied Engineering",
+        "Lead Judge, Southern Appalachian Science and Engineering Fair, 2026; Moderator, Tennessee Science Bowl, 2026"
+      ]
+    },
+    {
+      "title": "Research support and talks",
+      "icon": "fas fa-microphone",
+      "items_html": [
+        "Graduate research on NSF awards 1825801 (fur wetting), 2201828 (vertical wind tunnel), and 2409450 (pine needle wetting)",
+        "Five talks at the APS Division of Fluid Dynamics meetings, 2022 to 2024",
+        "Invited-talk abstract, International Symposium on Mathematical Programming (ISMP 2027), with Dr. Vyacheslav Kungurtsev"
+      ]
+    }
   ]
 }
