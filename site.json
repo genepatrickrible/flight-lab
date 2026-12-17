@@ -1222,8 +1222,14 @@
           "label": "ePoster (SAGES ePosters Online)",
           "url": "https://epostersonline.com/sages2026/node/5788",
           "icon": "fas fa-display"
+        },
+        {
+          "label": "Full ePoster (image)",
+          "url": "static/images/pubs/neuvue-eposter.jpg",
+          "icon": "fas fa-image"
         }
-      ]
+      ],
+      "thumb": "static/images/pubs/neuvue-results.jpg"
     },
     {
       "kind": "Poster",
