@@ -2010,7 +2010,7 @@
     }
   ],
   "join": {
-    "text_html": "<p>We welcome undergraduate students from any engineering or science major who want to build robots and test ideas. Most students start as volunteers or through a research course, then grow into leading a project, presenting posters, and co-authoring papers.</p><p>To ask about joining, email Dr. Rible at <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a> with your major, year, résumé, and the project that interests you, or book a short meeting below.</p>",
+    "text_html": "<p>We welcome undergraduate students from any engineering or science major who want to build robots and test ideas. Most students start as volunteers or through a research course, then grow into leading a project, presenting posters, and co-authoring papers.</p><p><strong>Research course.</strong> Each semester the lab opens BME, ME, and AE 494 and 495, a 3-credit research elective that counts toward your degree. The minimum is 10 hours a week in fall and spring and 18 in summer, since the summer term is shorter, with 2 hours off for each official UT holiday in the week. The hours are flexible: nights, weekends, holidays, and related work at home, such as reading up on a method or looking for competitions, all count. You log your hours on a Lab Time sheet and share a weekly plan. Students who meet the weekly minimum are on track for an A.</p><p><strong>Volunteering.</strong> You can start now with whatever hours you can give, then take the course the next semester. Volunteering gets you trained early and makes it easy to take over the experiments from the students finishing this semester.</p><p>Students who do more than the minimum can earn authorship on the lab's papers, present at EURēCA, Discovery Day, and conferences, and get help applying for fellowships, scholarships, and awards. When a student's work is strong, Dr. Rible may also apply for funding to pay them.</p><p>To ask about joining, email Dr. Rible at <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a> with your major, year, résumé, and the project that interests you, or book a short meeting below.</p>",
     "links": [
       {
         "label": "Email Dr. Rible",
@@ -2025,7 +2025,7 @@
     ],
     "subtitle_html": "Build robots, run experiments, present your work, and co-author papers, starting in your first semester.",
     "cta_title": "Want to build robots with us?",
-    "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course.",
+    "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course. The course is a 3-credit research elective that counts toward your degree, about 10 hours a week on a schedule you set. Volunteers can start any time with the hours they can give, then take the course the next semester.",
     "cards": [
       {
         "icon": "fas fa-robot",
