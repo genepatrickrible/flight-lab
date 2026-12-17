@@ -40,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's long-term horizon is space. Exploring other worlds has been Dr. Rible's passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -118,7 +118,7 @@
       "slug": "flight-and-control",
       "name": "Flight and Classical Control",
       "summary": "Fail-safe control of quadcopters that lose motors, and nonlinear swing-up of an inverted pendulum.",
-      "description_html": "<p>Classical control is the foundation of the lab. Dr. Rible's earlier work showed a quadcopter that keeps flying, and can still reach any position, after losing one or two motors; it won the Best Presentation Award at ICCAR 2020 and two Philippine patents. A later study combined energy control, sliding mode control, and pole placement to swing up and stabilize an inverted pendulum on a cart.</p>",
+      "description_html": "<p>Flight is where it started: Dr. Rible's dream since he was a kid was to fly and soar in the wind. Classical control is the foundation of the lab. Dr. Rible's earlier work showed a quadcopter that keeps flying, and can still reach any position, after losing one or two motors; it won the Best Presentation Award at ICCAR 2020 and two Philippine patents. A later study combined energy control, sliding mode control, and pole placement to swing up and stabilize an inverted pendulum on a cart.</p>",
       "media": [
         {
           "src": "static/videos/quad-teaser.mp4",
@@ -554,7 +554,7 @@
       "role": "pi",
       "group": "Principal Investigator",
       "title": "Teaching Assistant Professor, Department of Applied Engineering",
-      "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace. Space exploration has been his passion since he was eight, in second grade, and his long-term aim is spacecraft and robots that explore planets, moons, and other bodies with unknown terrain, water, or air.",
+      "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace. Since he was a kid, he has dreamed of flying and soaring in the wind, and space exploration has been his passion since he was eight, in second grade; his long-term aim is spacecraft and robots that explore planets, moons, and other bodies with unknown terrain, water, or air.",
       "photo": "static/images/people/gene-rible.jpg",
       "links": [
         {
@@ -977,6 +977,15 @@
       "title": "Undergraduate Researcher, Robotic Surgery (tissue tracking), Spring 2026",
       "area": "surgical-robotics",
       "photo": "static/images/people/varrun-prakash.jpg",
+      "photo_ok": true
+    },
+    {
+      "name": "Md Alamgir Hossain",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Graduate Researcher (MS, Computer Science), Manipulator Robots, Fall 2025 to Summer 2026",
+      "area": "surgical-robotics",
+      "photo": "static/images/people/md-alamgir-hossain.jpg",
       "photo_ok": true
     }
   ],
@@ -2376,7 +2385,9 @@
     "V. Prakash",
     "O. McQueen",
     "K. Li",
-    "R. E. Jones III"
+    "R. E. Jones III",
+    "M. A. Hossain",
+    "A. Hossain"
   ],
   "mentee_legend_html": "Student mentees are shown in <span class=\"mentee\">blue</span>; Dr. Rible in bold.",
   "showcase_intro_html": "Our students take their work to symposia, design reviews, hospital showcases, and conferences. These are the moments we are proud of.",
