@@ -377,3 +377,8 @@ main { min-height: 60vh; }
 .why-ss .ss-dots { top: auto; bottom: .7rem; right: .8rem; }
 .why-ss .slide figcaption { display: none; }
 .why-ss .ss-nav { width: 34px; height: 34px; }
+/* Collaborator line in the people popover */
+.pop-collab { display: flex; flex-direction: column; gap: .15rem; margin: .1rem 0 .6rem; padding: .5rem .7rem; border-left: 3px solid var(--silver); background: rgba(255,255,255,.06); border-radius: 0 8px 8px 0; }
+.pc-label { font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--silver); }
+.pc-name { color: #fff; font-weight: 700; font-size: .98rem; font-family: 'Space Grotesk', sans-serif; }
+.pop-collab a:hover .pc-name { text-decoration: underline; }

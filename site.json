@@ -838,8 +838,12 @@
       "name": "Willow Huse",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Composites Manufacturing (with Dr. Marathe)",
-      "area": "manufacturing"
+      "title": "Undergraduate Researcher, Composites Manufacturing",
+      "area": "manufacturing",
+      "collaborator": {
+        "name": "Dr. Umesh Marathe",
+        "anchor": "umesh-marathe-phd"
+      }
     },
     {
       "name": "Nicholas Ashmore",
