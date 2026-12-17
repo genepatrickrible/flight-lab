@@ -62,9 +62,9 @@
   "research_areas": [
     {
       "slug": "humanoid-robotics",
-      "name": "Humanoid Robotics",
-      "summary": "Bringing the THEMIS humanoid robot from crates to walking, and developing real-time control for robots in contact with the world.",
-      "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, and made it walk on December 11. The team now runs the manufacturer's simulation alongside the hardware and is defining student research projects on the robot.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
+      "name": "Humanoid and Legged Robotics",
+      "summary": "Humanoid and legged robots with two, three, four, or more legs, from bringing the THEMIS humanoid to walking to real-time control for robots in contact with the world.",
+      "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, and made it walk on December 11. The team now runs the manufacturer's simulation alongside the hardware and is defining student research projects on the robot.</p><p>Two legs are one case of a wider question. The lab's legged-robot work covers machines with two, three, four, six, or more legs, from humanoids to quadruped robot dogs and multi-legged walkers, and how each keeps its balance and footing on uneven, soft, or slippery ground.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
       "media": [
         {
           "src": "static/videos/themis-walking-free.mp4",
@@ -104,6 +104,11 @@
         {
           "name": "THEMIS Bring-Up",
           "summary": "The Humanoid Robotics Team's assembly, power and network setup, calibration, safety procedures, and first walking.",
+          "links": []
+        },
+        {
+          "name": "Legged Robots with Any Number of Legs",
+          "summary": "Gaits, balance, and contact control for robots with two, three, four, or more legs, including quadruped robot dogs.",
           "links": []
         },
         {
@@ -2546,7 +2551,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Humanoid robots, flight and spacecraft control, bio-inspired flight, swimming, and swarms, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
+  "research_intro_html": "Humanoid and legged robots, flight and spacecraft control, bio-inspired flight, swimming, and swarms, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine.<span class=\"banner-hint\">Click a name for details.</span>",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",
