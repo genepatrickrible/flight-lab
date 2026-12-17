@@ -277,6 +277,18 @@
       "description_html": "<p>With Dr. Jindong Tan (Biomedical Engineering) and surgeons Dr. Gregory Mancini and Dr. J. C. DeLong of the University of Tennessee Medical Center, our teams build robots that inspect and sort surgical instruments with two arms, crawling cameras that widen the surgeon's view inside the abdomen, a laparoscope cleaner that uses airflow designed with physics-informed modeling, and fluorescence imaging that maps tissue blood flow in real time.</p>",
       "media": [
         {
+          "src": "static/videos/instrument-grasp-detection.mp4",
+          "caption": "Simulated instrument tray: the vision system finds each instrument and its grasp points before the robot arm picks it."
+        },
+        {
+          "src": "static/videos/instrument-detection.mp4",
+          "caption": "Real-time instrument detection: the model labels each surgical instrument in about 40 ms per frame."
+        },
+        {
+          "src": "static/images/research/instrument-tray.jpg",
+          "caption": "A real instrument tray from sterile processing, the kind of clutter the inspection robot has to sort."
+        },
+        {
           "src": "static/images/research/nozzle-cfd.png",
           "caption": "Simulated airflow from the soft nozzle in its three shapes: smoke removal, debris prevention, and lens clearing.",
           "bg": "light"
@@ -446,6 +458,10 @@
           "bg": "light"
         },
         {
+          "src": "static/videos/drop-fiber-impact.mp4",
+          "caption": "High-speed video of a drop striking a single thin fiber; the fiber bends and rings after impact."
+        },
+        {
           "src": "static/images/research/fluid-fiber-micrograph.jpg",
           "caption": "Micrograph of a resin-printed vertical fiber array.",
           "fit": "cover"
@@ -468,6 +484,10 @@
           "caption": "A large drop levitating in our vertical wind tunnel."
         },
         {
+          "src": "static/videos/drop-shape-tracking.mp4",
+          "caption": "A large drop held in the vertical wind tunnel, with its outline and long axis tracked frame by frame."
+        },
+        {
           "src": "static/images/research/fluid-lev-tracking.png",
           "caption": "Three-dimensional path of a levitated drop tracked by two synchronized cameras.",
           "bg": "light"
@@ -481,6 +501,10 @@
           "src": "static/images/research/fluid-tunnel-schematic.png",
           "caption": "Layout of the vertical wind tunnel and its cameras.",
           "bg": "light"
+        },
+        {
+          "src": "static/videos/tunnel-flow-trajectories.mp4",
+          "caption": "Simulated flow through the vertical wind tunnel, colored by velocity."
         },
         {
           "src": "static/videos/fur-horizontal.mp4",
@@ -1010,7 +1034,7 @@
       "venue": "Submitted to IEEE ICRA 2027",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/showcase-utmc-booth.jpg"
+      "thumb": "static/videos/arm-instrument-pick-sim.mp4"
     },
     {
       "kind": "In preparation",
@@ -1075,7 +1099,7 @@
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/showcase-utmc-booth.jpg"
+      "thumb": "static/videos/arm-instrument-pick-real.mp4"
     },
     {
       "kind": "In preparation",
