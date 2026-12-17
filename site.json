@@ -40,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -76,7 +76,7 @@
         },
         {
           "src": "static/images/research/contact-geometry-examples.png",
-          "caption": "Why contact is hard for optimization: a complementarity set, a Lipschitz switch, and a branch whose sensitivity blows up at zero (from our manuscript with Dr. Kungurtsev, in preparation).",
+          "caption": "Contact geometry in optimization: a complementarity set, a Lipschitz switch, and a branch whose sensitivity blows up at zero (from our manuscript with Dr. Kungurtsev, in preparation).",
           "bg": "light"
         },
         {
@@ -118,7 +118,7 @@
       "slug": "flight-and-control",
       "name": "Flight and Classical Control",
       "summary": "Fail-safe control of quadcopters that lose motors, and nonlinear swing-up of an inverted pendulum.",
-      "description_html": "<p>Flight is where it started: Dr. Rible's dream since he was a kid was to fly and soar in the wind. Classical control is the foundation of the lab. Dr. Rible's earlier work showed a quadcopter that keeps flying, and can still reach any position, after losing one or two motors; it won the Best Presentation Award at ICCAR 2020 and two Philippine patents. A later study combined energy control, sliding mode control, and pole placement to swing up and stabilize an inverted pendulum on a cart.</p>",
+      "description_html": "<p>Dr. Rible's dream since he was a kid was to fly and soar in the wind. Classical control is the foundation of the lab. Dr. Rible's earlier work showed a quadcopter that keeps flying, and can still reach any position, after losing one or two motors; it won the Best Presentation Award at ICCAR 2020 and two Philippine patents. A later study combined energy control, sliding mode control, and pole placement to swing up and stabilize an inverted pendulum on a cart.</p>",
       "media": [
         {
           "src": "static/videos/quad-teaser.mp4",
@@ -174,7 +174,7 @@
       "slug": "space-and-extreme-environments",
       "name": "Space and Extreme-Environment Robotics",
       "summary": "Spacecraft control and robots that keep working on unknown terrain, in water, or in thin air, on Earth and on other worlds.",
-      "description_html": "<p>Robots sent to other planets, moons, and asteroids face the problems our lab studies on Earth: unknown terrain, atmospheres thin or thick, liquid surfaces, and no one nearby to repair a failure. Space exploration has been Dr. Rible's passion since he was eight, in second grade, and this direction builds on his work in fault-tolerant flight control, nonlinear control, and the interaction of fluids with structures.</p><p>The first goal is close to home: autonomous air, sea, and land vehicles for search, rescue, and humanitarian work in disasters, where conditions are too dangerous for human rescuers. A robot sent into a collapsed building, a wildfire, a flood, or a storm must keep working when the place damages it: it may lose a motor, hit debris, or fly through rain and gusts. The same design questions, keeping a damaged vehicle under control and knowing how air and water load it, carry over to vehicles that explore bodies with unknown ground, water, or air.</p><p>Dr. Rible teaches spacecraft attitude dynamics, from reaction wheels to gimbal lock, in ME/AE 533 Dynamics, taught in Knoxville and to the UT Space Institute; serves on the dissertation committee of an aerospace engineering PhD candidate who studies how the outer solar system evolved; and has mentored students at the AIAA Region II Student Conference at Kennedy Space Center and at the NSBP and NSHP Joint Conference at NASA Johnson Space Center (2024).</p>",
+      "description_html": "<p>Robots sent to other planets, moons, and asteroids face the problems our lab studies on Earth: unknown terrain, atmospheres thin or thick, liquid surfaces, and no one nearby to repair a failure. Space exploration has been Dr. Rible's passion since he was eight, in second grade, and this direction builds on his work in fault-tolerant flight control, nonlinear control, and the interaction of fluids with structures.</p><p>The first goal is autonomous air, sea, and land vehicles for search, rescue, and humanitarian work in disasters, where conditions are too dangerous for human rescuers. A robot sent into a collapsed building, a wildfire, a flood, or a storm must keep working when the place damages it: it may lose a motor, hit debris, or fly through rain and gusts. The same design questions, keeping a damaged vehicle under control and knowing how air and water load it, carry over to vehicles that explore bodies with unknown ground, water, or air.</p><p>Dr. Rible teaches spacecraft attitude dynamics, from reaction wheels to gimbal lock, in ME/AE 533 Dynamics, taught in Knoxville and to the UT Space Institute; serves on the dissertation committee of an aerospace engineering PhD candidate who studies how the outer solar system evolved; and has mentored students at the AIAA Region II Student Conference at Kennedy Space Center and at the NSBP and NSHP Joint Conference at NASA Johnson Space Center (2024).</p>",
       "projects": [
         {
           "name": "Flight That Survives Failures",
@@ -235,7 +235,7 @@
         }
       ],
       "cover": "static/images/research/spacecraft-reaction-wheel.jpg",
-      "kicker": "A lifelong passion"
+      "kicker": "Spacecraft Control, Planetary Robotics"
     },
     {
       "slug": "kilimodrone",
@@ -2023,7 +2023,7 @@
       }
     ],
     "subtitle_html": "Build robots, run experiments, present your work, and co-author papers, starting in your first semester.",
-    "cta_title": "Want to build robots with us?",
+    "cta_title": "Undergraduate Research Positions",
     "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course.",
     "cards": [
       {
@@ -2270,7 +2270,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Nine threads, one question: how do machines move, sense, and decide inside real flows and real bodies? Each area below has its own videos, figures, and team.",
+  "research_intro_html": "Nine research areas, each with its own videos, figures, and team.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine. Click a name for details.",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",
@@ -2390,7 +2390,7 @@
     "A. Hossain"
   ],
   "mentee_legend_html": "Student mentees are shown in <span class=\"mentee\">blue</span>; Dr. Rible in bold.",
-  "showcase_intro_html": "Our students take their work to symposia, design reviews, hospital showcases, and conferences. These are the moments we are proud of.",
+  "showcase_intro_html": "Student presentations at symposia, design reviews, hospital showcases, and conferences.",
   "showcase": [
     {
       "title": "Kilimodrone System-Level Design Review",
@@ -2627,5 +2627,9 @@
       "url": "static/files/Rible-CV.pdf",
       "icon": "fas fa-file-pdf"
     }
-  ]
+  ],
+  "areas_kicker": "Robotics, Control, Fluid Dynamics, Medical Technology",
+  "results_kicker": "Experimental Video, Simulation Plots, Prototype Hardware",
+  "pubs_kicker": "Peer-Reviewed Journal and Conference Papers",
+  "news_kicker": "Milestones, Papers, Awards, Presentations"
 }
