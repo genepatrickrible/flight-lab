@@ -267,7 +267,8 @@
         }
       ],
       "projects": [],
-      "cover": "static/images/research/kili-drone-field.jpg"
+      "cover": "static/images/research/kili-drone-field.jpg",
+      "special": "Senior Design Project"
     },
     {
       "slug": "surgical-robotics",
@@ -2242,7 +2243,7 @@
   ],
   "stats": [
     {
-      "value": 9,
+      "value": 8,
       "label": "research areas"
     },
     {
@@ -2270,7 +2271,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Humanoid robots, flight and spacecraft control, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites.",
+  "research_intro_html": "Humanoid robots, flight and spacecraft control, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine.<span class=\"banner-hint\">Click a name for details.</span>",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",

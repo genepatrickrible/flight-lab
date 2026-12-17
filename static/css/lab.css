@@ -384,3 +384,16 @@ main { min-height: 60vh; }
 .pop-collab a:hover .pc-name { text-decoration: underline; }
 /* Small usage hint in a page banner */
 .banner-hint { display: block; margin-top: .55rem; font-size: .86rem; font-weight: 300; font-style: italic; letter-spacing: .04em; color: #a9b8c9; }
+/* Special (non-core) research item, e.g. a senior design project */
+.special-sep { display: flex; align-items: center; gap: 1rem; margin: 2.2rem 0 1.2rem; color: var(--silver); font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.special-sep::before, .special-sep::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(195,201,209,.5), transparent); }
+.special-sep-light { color: var(--slate); margin-top: 3rem; }
+.special-sep-light::before, .special-sep-light::after { background: linear-gradient(90deg, transparent, #c9ced6, transparent); }
+.tiles-special { grid-template-columns: 1fr; }
+.tile-wide { aspect-ratio: 16 / 5.2; }
+.tile-wide .tile-text { max-width: 640px; }
+.tile-badge { position: absolute; top: .9rem; left: 1rem; z-index: 2; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--shine); padding: .25rem .7rem; border-radius: 999px; }
+.chip-special { border-style: dashed; }
+.chip-special i { font-size: .7rem; }
+.area-special { background: linear-gradient(180deg, var(--mist), #fff); border: 1px dashed #c9ced6; border-radius: var(--radius); padding: 2.2rem clamp(1rem, 2.5vw, 2rem); }
+@media (max-width: 760px) { .tile-wide { aspect-ratio: 4 / 3.2; } }
