@@ -403,3 +403,6 @@ main { min-height: 60vh; }
 .foot-name-link:hover .foot-name { color: var(--shine, #e8ecf1); text-decoration: underline; text-underline-offset: 3px; }
 /* "as of <date>" after the CV panel title, same quiet style as .banner-hint */
 .cv-asof { font-size: .82em; font-weight: 300; font-style: italic; letter-spacing: .04em; color: var(--slate, #6b7280); margin-left: .35rem; }
+/* Project cards: buttons sit on one line at the bottom of every card in a row */
+.proj { display: flex; flex-direction: column; }
+.proj > .pub-links { margin-top: auto; padding-top: .5rem; }
