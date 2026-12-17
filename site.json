@@ -3,7 +3,7 @@
   "short_name": "FLIGHT Lab",
   "canonical_url": "https://genepatrickrible.github.io/flight-lab/",
   "tagline": "Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies",
-  "description": "The FLIGHT Lab (Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies), led by Dr. Gene Rible in the Department of Applied Engineering at the University of Tennessee, Knoxville: humanoid robotics, flight and classical control, surgical and medical robotics, microrobots in blood flow, physics-informed modeling, digital twins, and the fluid dynamics of drops and fibers.",
+  "description": "The FLIGHT Lab (Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies), led by Dr. Gene Rible in the Department of Applied Engineering at the University of Tennessee, Knoxville: humanoid robotics, flight and classical control, surgical and medical robotics, microrobots in blood flow, physics-informed modeling, spacecraft control and robots for planetary exploration, digital twins, and the fluid dynamics of drops and fibers.",
   "keywords": [
     "humanoid robotics",
     "surgical robotics",
@@ -13,7 +13,10 @@
     "control theory",
     "physics-informed AI",
     "digital twin",
-    "University of Tennessee"
+    "University of Tennessee",
+    "spacecraft control",
+    "planetary exploration robots",
+    "search and rescue robots"
   ],
   "favicon": true,
   "og_image": "static/images/themis-assembled.jpg",
@@ -37,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, and digital twins of patients. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -166,6 +169,72 @@
         }
       ],
       "cover": "static/images/research/quad-test-stand.jpg"
+    },
+    {
+      "slug": "space-and-extreme-environments",
+      "name": "Space and extreme-environment robotics",
+      "summary": "Spacecraft control and robots that keep working on unknown terrain, in water, or in thin air, on Earth and on other worlds.",
+      "description_html": "<p>Robots sent to other planets, moons, and asteroids face the problems our lab studies on Earth: unknown terrain, atmospheres thin or thick, liquid surfaces, and no one nearby to repair a failure. Space has been Dr. Rible's interest since second grade, and this thread builds on his work in fault-tolerant flight control, nonlinear control, and the interaction of fluids with structures.</p><p>The aim is autonomous air, sea, land, and space vehicles that keep working when parts fail and conditions are unknown: first for search, rescue, and humanitarian work in disasters where conditions are too dangerous for human rescuers, then for exploring bodies with unknown ground, water, or air. Dr. Rible teaches spacecraft attitude dynamics, from reaction wheels to gimbal lock, in ME/AE 533 Dynamics, and serves on the dissertation committee of an aerospace engineering PhD candidate who studies how the outer solar system evolved.</p>",
+      "projects": [
+        {
+          "name": "Flight that survives failures",
+          "summary": "Controllers that keep a vehicle flying and on course after losing motors, the basis for robots that cannot be repaired in the field.",
+          "links": [
+            {
+              "label": "Flight and control",
+              "url": "research.html#flight-and-control",
+              "icon": "fas fa-plane"
+            }
+          ]
+        },
+        {
+          "name": "Walking on unknown ground",
+          "summary": "Real-time control for robots in contact with terrain they have not seen, with Dr. Kungurtsev of Oak Ridge National Laboratory.",
+          "links": [
+            {
+              "label": "Humanoid robotics",
+              "url": "research.html#humanoid-robotics",
+              "icon": "fas fa-person-walking"
+            }
+          ]
+        },
+        {
+          "name": "Drops, air, and water",
+          "summary": "How liquid behaves in moving air and on surfaces, measured in our vertical wind tunnel, for vehicles that fly through rain or land on wet ground.",
+          "links": [
+            {
+              "label": "Fluid dynamics",
+              "url": "research.html#fluid-dynamics",
+              "icon": "fas fa-droplet"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "src": "static/videos/quad-teaser.mp4",
+          "caption": "A quadcopter that keeps flying after motor failures."
+        },
+        {
+          "src": "static/images/research/spacecraft-reaction-wheel.jpg",
+          "caption": "Turning a spacecraft with a reaction wheel: momentum exchange with no external torque, from ME/AE 533 Dynamics.",
+          "bg": "light"
+        },
+        {
+          "src": "static/images/research/attitude-gimbal-lock.jpg",
+          "caption": "Gimbal lock in a simulated tumble: Euler angle rates spike while the body turns at a constant 1 rad/s.",
+          "bg": "light"
+        },
+        {
+          "src": "static/videos/themis-walking-free.mp4",
+          "caption": "THEMIS walking on its own, a step toward legged robots on unknown ground."
+        },
+        {
+          "src": "static/videos/lev-floating.mp4",
+          "caption": "A drop levitated in moving air in our vertical wind tunnel."
+        }
+      ],
+      "cover": "static/images/research/spacecraft-reaction-wheel.jpg"
     },
     {
       "slug": "kilimodrone",
@@ -2005,7 +2074,7 @@
   ],
   "stats": [
     {
-      "value": 8,
+      "value": 9,
       "label": "research areas"
     },
     {
@@ -2033,7 +2102,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Eight threads, one question: how do machines move, sense, and decide inside real flows and real bodies? Each area below has its own videos, figures, and team.",
+  "research_intro_html": "Nine threads, one question: how do machines move, sense, and decide inside real flows and real bodies? Each area below has its own videos, figures, and team.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine. Click a name for details.",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",
