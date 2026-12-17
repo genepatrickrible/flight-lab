@@ -119,9 +119,79 @@
           "name": "Contact-Rich Real-Time Control",
           "summary": "Continuation methods for model predictive control on manifolds, with Dr. Kungurtsev (ORNL).",
           "links": []
+        },
+        {
+          "name": "Testing Robotic Care Aids",
+          "summary": "A humanoid that plays the patient, paired with a digital twin of the patient's condition, as a test bed for robots that help care for older adults. An idea with Dr. Kungurtsev (ORNL).",
+          "links": []
         }
       ],
       "cover": "static/images/research/themis-walk-frame.jpg"
+    },
+    {
+      "slug": "field-robotics",
+      "name": "Robots for Construction, Manufacturing, and Transportation",
+      "kicker": "Field Robots, Safe Motion, Inspection, Highway Testbeds",
+      "summary": "Humanoid, legged, and arm robots that take heavy and dangerous work off people on construction sites, factory floors, and highways.",
+      "description_html": "<p>Construction sites, factories, and highways are full of heavy, repetitive, and dangerous work. The lab's goal is robots, from the THEMIS humanoid and legged robots to robot arms, that take on that work and keep people out of harm's way.</p><p><strong>Seeing what is hidden.</strong> A humanoid scanning a part in 3D will often find its view blocked. Like a person, it has to reach in, move the part or whatever is in the way, and look again. The same active perception lets a robot inspect parts on a factory floor or check a structure on a job site.</p><p><strong>Moving safely around moving things.</strong> People, vehicles, and machines on a site are always moving. We treat each nearby body like a magnetic pole that repels the robot, with a push that depends not only on where the body is but also on how fast and in which direction it is moving, so the robot slows, steers, or stops before contact. The same idea brings fast motions, such as a swinging arm or a walking stride, to a safe stop. Robots that work next to people at full speed is a goal we have explored with Dr. Caleb Ju of Industrial and Systems Engineering.</p><p><strong>Carrying loads over rough ground.</strong> Construction workers carry heavy loads across gravel, mud, slopes, and uneven floors. We study how humanoid and legged robots can walk while carrying a load on surfaces of different roughness, unevenness, and incline, so robots can take the heaviest manual labor off people.</p><p><strong>Transportation.</strong> With Dr. Jackeline Goenaga of the Center for Transportation Research, we are planning a scaled highway testbed: robotic vehicles on a loop with on- and off-ramps, road grade, and vehicle-to-vehicle communication, for testing connected and automated vehicle controls before they reach real roads. We are also exploring a humanoid robot as a flagger in highway work zones, which keeps workers out of traffic and asks how drivers respond to a robot.</p><p><strong>Smart manufacturing.</strong> A planned smart manufacturing and digital twin cell with industrial and SCARA robot arms, a conveyor and PLC line, and a 3D scanning and vision station would tie these ideas to production work, alongside our composites manufacturing research with Dr. Umesh Marathe. We are also in conversation with the College of Architecture + Design's Future of Construction Initiative.</p>",
+      "media": [
+        {
+          "src": "static/videos/themis-side-step.mp4",
+          "caption": "THEMIS stepping sideways, a first move toward walking with loads on uneven ground."
+        },
+        {
+          "src": "static/videos/robot-dogs-pappe-snappe.mp4",
+          "caption": "Quadruped robot dogs outside the engineering building."
+        },
+        {
+          "src": "static/videos/arm-instrument-pick-real.mp4",
+          "caption": "A robot arm finding and picking parts on a cluttered table, the same skills a factory or job site needs."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Active 3D Scanning and Inspection",
+          "summary": "Robots that move a part or an obstacle to see what is hidden, then scan again.",
+          "links": []
+        },
+        {
+          "name": "Velocity-Aware Safety Fields",
+          "summary": "Repulsive fields that use each obstacle's position and velocity, so robots slow, steer, or stop before contact.",
+          "links": []
+        },
+        {
+          "name": "Load Carrying on Rough Ground",
+          "summary": "Humanoid and legged robots walking with loads over rough, uneven, and sloped surfaces.",
+          "links": [
+            {
+              "label": "Humanoid and Legged Robotics",
+              "url": "#humanoid-robotics",
+              "icon": "fas fa-person-walking"
+            }
+          ]
+        },
+        {
+          "name": "Scaled Highway Testbed",
+          "summary": "Robotic vehicles on a scaled highway loop for testing connected and automated vehicle controls, with the Center for Transportation Research.",
+          "links": []
+        },
+        {
+          "name": "Robot Flaggers in Work Zones",
+          "summary": "A humanoid robot that directs traffic in highway work zones, keeping workers out of harm's way.",
+          "links": []
+        },
+        {
+          "name": "Smart Manufacturing Cell",
+          "summary": "Industrial arms, conveyors, PLCs, and 3D vision in one digital twin cell for production research and teaching.",
+          "links": [
+            {
+              "label": "Manufacturing",
+              "url": "#manufacturing",
+              "icon": "fas fa-industry"
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "flight-and-control",
@@ -2532,7 +2602,7 @@
   ],
   "stats": [
     {
-      "value": 9,
+      "value": 10,
       "label": "research areas"
     },
     {
@@ -2560,7 +2630,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Humanoid and legged robots, flight and spacecraft control, bio-inspired flight, swimming, and swarms, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
+  "research_intro_html": "Humanoid and legged robots, robots for construction, manufacturing, and transportation, flight and spacecraft control, bio-inspired flight, swimming, and swarms, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine.<span class=\"banner-hint\">Click a name for details.</span>",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",
