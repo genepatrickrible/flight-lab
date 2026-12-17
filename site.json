@@ -75,6 +75,10 @@
           "caption": "Side-stepping trial on the safety hoist, December 11, 2026."
         },
         {
+          "src": "static/videos/robot-dogs-pappe-snappe.mp4",
+          "caption": "Pappe and Snappe, the Department of Applied Engineering's two quadruped robot dogs, walking outside the engineering building."
+        },
+        {
           "src": "static/images/research/contact-geometry-examples.png",
           "caption": "Why contact is hard for optimization: a complementarity set, a Lipschitz switch, and a branch whose sensitivity blows up at zero (from our manuscript with Dr. Kungurtsev, in preparation).",
           "bg": "light"
