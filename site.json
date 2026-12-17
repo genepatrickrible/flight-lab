@@ -1176,7 +1176,9 @@
       "role": "student",
       "group": "Alumni",
       "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner, Spring 2026",
-      "area": "surgical-robotics"
+      "area": "surgical-robotics",
+      "photo": "static/images/people/andrew-culpepper.jpg",
+      "photo_ok": true
     },
     {
       "name": "Braidin Ivey",
