@@ -2933,23 +2933,23 @@
   "partner": {
     "title": "Partner with the Lab",
     "subtitle_html": "For collaborators, funding agencies, foundations, investors, companies, hospitals, and media.",
-    "text_html": "<p>The FLIGHT Lab turns questions about flight, flow, robots, and medicine into hardware that works and papers that last. We look for partners who want to build something real with us: a grant proposal, an invention, a startup, a clinical trial of a new tool, or a story worth telling. If your work touches robotics, aerospace, fluid dynamics, manufacturing, or medical technology, we would like to hear from you.</p>",
+    "text_html": "<p>The FLIGHT Lab turns questions about flight, flow, robots, and medicine into hardware that works and papers that last. We are building partnerships for visibility, support, and shared work: grant proposals, inventions, startups, sponsored projects, and stories worth telling, so that our graduate and undergraduate researchers have the funding and opportunities to grow.</p><p>If your work touches robotics, aerospace, fluid dynamics, manufacturing, or medical technology, we would like to hear from you.</p>",
     "cards_title": "Ways to Work Together",
     "cards": [
       {
         "title": "Grant Proposals",
         "icon": "fas fa-file-signature",
-        "text_html": "Joint proposals to federal agencies, national laboratories, and foundations, with the lab as lead or partner. We write, budget, and deliver on time."
+        "text_html": "Joint proposals to federal agencies, national laboratories, and foundations, with the lab as lead or partner. We currently write proposals with Oak Ridge National Laboratory, the UT–Oak Ridge Innovation Institute, and UT colleagues in engineering and medicine."
       },
       {
         "title": "Research Collaborations",
         "icon": "fas fa-people-arrows",
-        "text_html": "Shared projects with faculty, national laboratory scientists, and clinicians, from first experiment to co-authored paper."
+        "text_html": "Shared projects with faculty, national laboratory scientists, and clinicians, from first experiment to co-authored paper and invited talk."
       },
       {
         "title": "Patents and Inventions",
         "icon": "fas fa-lightbulb",
-        "text_html": "Co-development and licensing of the lab's inventions. Dr. Rible holds two sole patents, and the lab filed an invention disclosure in December 2025."
+        "text_html": "Co-development and licensing of lab inventions. Dr. Rible holds two sole patents in robotics and is an inventor on invention disclosures for the lab's vertical wind tunnel, which the UT Research Foundation is evaluating."
       },
       {
         "title": "Startups and Investors",
@@ -2957,9 +2957,34 @@
         "text_html": "Taking lab technology to market: prototypes, proof-of-concept testing, and founding teams for spin-off companies."
       },
       {
-        "title": "Industry and Clinical Partners",
+        "title": "Sponsored Projects and Testing",
         "icon": "fas fa-industry",
-        "text_html": "Sponsored research, testing on your problem with our hardware, and work with hospitals on tools surgeons and sterile-processing teams will use."
+        "text_html": "Sponsored research on your problem, tested on our hardware: robot arms, the THEMIS humanoid, machine vision, high-speed imaging, and the vertical wind tunnel."
+      },
+      {
+        "title": "Senior Design Sponsorship",
+        "icon": "fas fa-diagram-project",
+        "text_html": "Sponsor a two-semester senior design project where a student team solves a real problem for your company and delivers a prototype. Our Kilimodrone team, for example, is building a seeding drone for Jenga Tanzania."
+      },
+      {
+        "title": "Internships and Co-ops",
+        "icon": "fas fa-user-graduate",
+        "text_html": "Host Applied Engineering juniors and seniors as interns or co-op students, or hire them after graduation."
+      },
+      {
+        "title": "Equipment and Facility Visits",
+        "icon": "fas fa-gears",
+        "text_html": "Donate equipment or lab kits, host faculty and students at your facility, or bring your engineers to ours."
+      },
+      {
+        "title": "Teaching and Workforce Training",
+        "icon": "fas fa-chalkboard-user",
+        "text_html": "Guest lectures in our courses, and short courses and certifications in AI, robotics, and manufacturing for your staff."
+      },
+      {
+        "title": "Hospitals and Clinicians",
+        "icon": "fas fa-hospital",
+        "text_html": "Tools that surgeons and sterile-processing teams will use, built and tested with our partners at the University of Tennessee Medical Center."
       },
       {
         "title": "Publications and Publicity",
@@ -3002,6 +3027,42 @@
         "label": "CV",
         "url": "static/files/Rible-CV.pdf",
         "icon": "fas fa-file-pdf"
+      }
+    ],
+    "top_links": [
+      {
+        "label": "Email Dr. Rible",
+        "url": "mailto:grible@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Schedule a Meeting",
+        "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
+        "icon": "fas fa-calendar-check"
+      },
+      {
+        "label": "Download CV",
+        "url": "static/files/Rible-CV.pdf",
+        "icon": "fas fa-file-pdf"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/genepatrickrible",
+        "icon": "fab fa-linkedin"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Current Collaborators and Connections",
+        "id": "connections",
+        "cls": "",
+        "html": "<h3 class=\"mini\">National laboratory and institutes</h3><ul><li>Oak Ridge National Laboratory: real-time control of robots in contact with their surroundings, with Dr. Vyacheslav Kungurtsev.</li><li>UT–Oak Ridge Innovation Institute: AI-enabled composites manufacturing and natural fiber robot links, with Dr. Umesh Marathe.</li></ul><h3 class=\"mini\">Medicine</h3><ul><li>University of Tennessee Medical Center: surgical robotics and instrument inspection with Dr. Jonathan C. DeLong and Dr. Gregory J. Mancini.</li><li>Biomedical Engineering and Electrical Engineering and Computer Science: surgical robotics and AI with Dr. Jindong Tan, Dr. Shuai Li, and Dr. Fei Liu.</li></ul><h3 class=\"mini\">Across campus</h3><ul><li>Center for Transportation Research: connected and automated vehicles.</li><li>Industrial and Systems Engineering, Civil Engineering, Nuclear Engineering, and the College of Architecture + Design's Future of Construction Initiative.</li></ul><h3 class=\"mini\">Industry</h3><ul><li>Machine vision and inspection companies, including Cognex through its University Partnership Program, and Keyence.</li><li>Regional manufacturers that host faculty visits and student internships.</li></ul>"
+      },
+      {
+        "title": "Our Department's Industry Network",
+        "id": "department",
+        "cls": "sec-tint",
+        "html": "<p>The lab is part of the Department of Applied Engineering in the Tickle College of Engineering, which trains engineers for industry through hands-on work, two-semester senior design projects with company sponsors, internships, and co-ops. The department's Board of Advisors includes leaders from A.O. Smith, CFD Research, DENSO, HPE, IACMI, JTEKT, KPMG, Oak Ridge National Laboratory, Protomet, SL-Tennessee, Torch Technologies, Volkswagen, and Y-12.</p><p>Partners can also reach the college's shared facilities: Innovation South, a 40,000 square foot high bay built for work side by side with industry; the Institute for Advanced Materials and Manufacturing; the Kao Innovation and Collaboration Studio; TN-MADE; and the wind tunnels of the UT Space Institute.</p><p><a class=\"btn btn-sm\" href=\"https://tickle.utk.edu/applied/people/board-of-advisors/\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-users\"></i><span>AppE Board of Advisors</span></a> <a class=\"btn btn-sm\" href=\"https://tickle.utk.edu/applied/academics/senior-design/\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-diagram-project\"></i><span>Senior Design</span></a> <a class=\"btn btn-sm\" href=\"https://tickle.utk.edu/partnerships/corporate/\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-handshake\"></i><span>Tickle College Corporate Partnerships</span></a></p>"
       }
     ]
   }
