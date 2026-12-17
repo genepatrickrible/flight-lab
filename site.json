@@ -2352,15 +2352,18 @@
     "steps": [
       {
         "title": "Pick a Project",
-        "text": "Browse the research areas above and note one or two that interest you."
+        "text": "Browse the research areas above and note one or two that interest you.",
+        "url": "#open-projects"
       },
       {
         "title": "Email Dr. Rible",
-        "text_html": "Send your major, year, résumé, and the project you picked to <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a>."
+        "text_html": "Send your major, year, résumé, and the project you picked to <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a>.",
+        "url": "mailto:grible@utk.edu"
       },
       {
         "title": "Meet and Start",
-        "text": "Book a short meeting, then start as a volunteer or through a research course."
+        "text": "Book a short meeting, then start as a volunteer or through a research course.",
+        "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77"
       }
     ],
     "gallery": [
