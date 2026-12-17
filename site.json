@@ -175,6 +175,67 @@
       "cover": "static/images/research/quad-test-stand.jpg"
     },
     {
+      "slug": "bio-inspired-flight",
+      "name": "Bio-Inspired Flight, Swimming, and Swarms",
+      "kicker": "Flapping, Gliding, Formations, Storm-Proof Flight",
+      "summary": "Machines that fly and swim like birds, insects, and fish, alone or in flocks and schools, without runways and through rough weather.",
+      "description_html": "<p>Birds, insects, and fish move through wind and water that would ground or sink most machines. A hummingbird hovers and darts, an eagle soars and glides on rising air, a dragonfly flies with four independent wings, and a pigeon finds its way home. A flock, a beehive, or a school of fish moves as one. None of them needs a runway or an airport. Dr. Rible's goal is flying and swimming machines that borrow these modes: flapping, hovering, gliding, soaring, and diving, and swimming the way penguins and whales do, even up to the winged dragons of film.</p><p>These animals also handle what modern airplanes avoid: strong nonlinear dynamics, unsteady flow, and instability. The lab works toward controllers that keep a vehicle flying through heavy rain, gusts, turbulence, storms, tornadoes, and hurricanes, building on Dr. Rible's fail-safe quadcopter control and on his fluid dynamics work on rain, drops, and flow in the lab's vertical wind tunnel.</p><p>Groups add another layer. Flocks, swarms, and schools save energy by riding each other's wakes and the gradients of wind and water currents. The lab's interests here are formation flight and swimming, the fluid dynamics and efficiency of group motion, and how a swarm communicates, plans, decides, and stays in control as a team.</p>",
+      "media": [
+        {
+          "src": "static/videos/tunnel-flow-trajectories.mp4",
+          "caption": "Simulated airflow in the lab's vertical wind tunnel, the test bed for flow around wings, drops, and small vehicles.",
+          "bg": "light"
+        },
+        {
+          "src": "static/videos/quad-motor-failure-test.mp4",
+          "caption": "A quadcopter that keeps flying after a motor fails, the starting point for control that survives what a vehicle cannot avoid."
+        },
+        {
+          "src": "static/videos/drop-fiber-impact.mp4",
+          "caption": "Rain at high speed: a drop striking a fiber, the physics behind flying through heavy rain."
+        },
+        {
+          "src": "static/videos/lev-floating.mp4",
+          "caption": "A drop held in rising air in the vertical wind tunnel."
+        }
+      ],
+      "projects": [
+        {
+          "name": "Airport-Free Flight",
+          "summary": "Vehicles that take off, hover, and land anywhere, using flapping, gliding, and soaring modes modeled on hummingbirds, dragonflies, eagles, and pigeons.",
+          "links": [
+            {
+              "label": "Flight and Control",
+              "url": "#flight-and-control",
+              "icon": "fas fa-plane"
+            }
+          ]
+        },
+        {
+          "name": "Flight Through Storms",
+          "summary": "Control that keeps flying through heavy rain, gusts, turbulence, and severe storms, grounded in measured rain and gust physics.",
+          "links": [
+            {
+              "label": "Fluid Dynamics",
+              "url": "#fluid-dynamics",
+              "icon": "fas fa-droplet"
+            }
+          ]
+        },
+        {
+          "name": "Flocks, Swarms, and Schools",
+          "summary": "Formation flight and swimming that use wind and current gradients to save energy, with swarm communication, planning, decision making, and control.",
+          "links": []
+        },
+        {
+          "name": "Bio-Inspired Swimming",
+          "summary": "Robots that swim like penguins, whales, and schools of fish, using the same flow physics as flight.",
+          "links": []
+        }
+      ],
+      "cover": "static/images/research/bio-flight-cover.jpg"
+    },
+    {
       "slug": "space-and-extreme-environments",
       "name": "Space and Extreme-Environment Robotics",
       "summary": "Spacecraft control and robots that keep working on unknown terrain, in water, or in thin air, on Earth and on other worlds.",
@@ -2444,7 +2505,7 @@
   ],
   "stats": [
     {
-      "value": 8,
+      "value": 9,
       "label": "research areas"
     },
     {
@@ -2472,7 +2533,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Humanoid robots, flight and spacecraft control, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
+  "research_intro_html": "Humanoid robots, flight and spacecraft control, bio-inspired flight, swimming, and swarms, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites, plus a senior design project on farm drones.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine.<span class=\"banner-hint\">Click a name for details.</span>",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",

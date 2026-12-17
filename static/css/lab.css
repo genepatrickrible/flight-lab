@@ -427,3 +427,5 @@ main { min-height: 60vh; }
 .step.step-link p a { position: relative; z-index: 2; }
 /* In-page jumps land below the fixed navbar */
 section[id], article[id] { scroll-margin-top: 80px; }
+/* A tile count that divides by 3 but not 4 (e.g. 9) uses three even columns, so no tile sits alone */
+@media (min-width: 900px) { .tiles.tiles-3 { grid-template-columns: repeat(3, 1fr); } }
