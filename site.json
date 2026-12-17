@@ -562,6 +562,11 @@
           "icon": "fas fa-envelope"
         },
         {
+          "label": "CV",
+          "url": "static/files/Rible-CV.pdf",
+          "icon": "fas fa-file-pdf"
+        },
+        {
           "label": "UT profile",
           "url": "https://tickle.utk.edu/applied/faculty/gene-patrick-s-rible/",
           "icon": "fas fa-building-columns"
@@ -2440,6 +2445,13 @@
         "Five talks at the APS Division of Fluid Dynamics meetings, 2022 to 2024",
         "Invited-talk abstract, International Symposium on Mathematical Programming (ISMP 2027), with Dr. Vyacheslav Kungurtsev"
       ]
+    }
+  ],
+  "pi_cv_links": [
+    {
+      "label": "Download full CV (PDF)",
+      "url": "static/files/Rible-CV.pdf",
+      "icon": "fas fa-file-pdf"
     }
   ]
 }
