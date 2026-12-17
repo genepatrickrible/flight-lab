@@ -412,7 +412,7 @@
       "slug": "kilimodrone",
       "name": "Kilimodrone: Drones for Farms in Tanzania",
       "summary": "A senior design team turning an off-the-shelf agriculture drone into a scalable system for broadcast seeding in rural Tanzania.",
-      "description_html": "<p>Kilimodrone is an Interdisciplinary Senior Design (IES 437 and 438) team coached by Dr. Rible with Dr. Hao Gan. Sponsored by Jenga Tanzania, the team is integrating an off-the-shelf agriculture drone into a system that can broadcast seed over large rural fields, with simulation of seed spread, flight paths, and a loading mechanism. The team completed its preliminary design review in October 2026 and its system-level design review in December 2026, and continues to final design in April 2027.</p>",
+      "description_html": "<p>Kilimodrone is an Interdisciplinary Senior Design (IES 437 and 438) team. Its co-technical coaches are Dr. Rible and Dr. Hao Gan, and its business coach is Floyd Ostrowski. Sponsored by Jenga Tanzania, the team is integrating an off-the-shelf agriculture drone into a system that can broadcast seed over large rural fields, with simulation of seed spread, flight paths, and a loading mechanism. The team completed its preliminary design review in October 2026 and its system-level design review in December 2026, and continues to final design in April 2027.</p>",
       "media": [
         {
           "src": "static/images/research/kili-drone-field.jpg",
@@ -823,7 +823,11 @@
           "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
           "icon": "fas fa-calendar-check"
         }
-      ]
+      ],
+      "also_areas": [
+        "kilimodrone"
+      ],
+      "coach": "Co-Technical Coach"
     },
     {
       "name": "Kevin Li",
@@ -1068,6 +1072,33 @@
         "anchor": "umesh-marathe-phd"
       },
       "photo": "static/images/people/willow-huse.jpg",
+      "photo_ok": true
+    },
+    {
+      "name": "Hao Gan, PhD",
+      "role": "faculty",
+      "group": "Senior Design Team: Kilimodrone",
+      "title": "Co-Technical Coach. Associate Professor, Biosystems Engineering and Soil Science",
+      "coach": "Co-Technical Coach",
+      "area": "kilimodrone",
+      "photo": "static/images/people/hao-gan.jpg",
+      "photo_ok": true,
+      "links": [
+        {
+          "label": "Faculty Profile",
+          "url": "https://faculty.utk.edu/Hao.Gan/about",
+          "icon": "fas fa-building-columns"
+        }
+      ]
+    },
+    {
+      "name": "Floyd Ostrowski",
+      "role": "faculty",
+      "group": "Senior Design Team: Kilimodrone",
+      "title": "Business Coach",
+      "coach": "Business Coach",
+      "area": "kilimodrone",
+      "photo": "static/images/people/floyd-ostrowski.jpg",
       "photo_ok": true
     },
     {
@@ -2779,8 +2810,8 @@
         "Joshua Esteves Pereira"
       ],
       "mentors": [
-        "Dr. Gene Rible",
-        "Dr. Hao Gan"
+        "Dr. Gene Rible and Dr. Hao Gan (co-technical)",
+        "Floyd Ostrowski (business)"
       ],
       "text": "The Kilimodrone team presented its system-level design for a seeding and fertilizing drone for Jenga Tanzania Agriculture: a flight simulation that predicts run efficiency, a truck-mounted loading mechanism, and full-scale tests of an XAG P150 drone with New Horizon.",
       "media": [
@@ -2799,7 +2830,8 @@
           "url": "research.html#kilimodrone",
           "icon": "fas fa-helicopter"
         }
-      ]
+      ],
+      "mentors_label": "Coaches"
     },
     {
       "title": "Discovery Day 2026",
