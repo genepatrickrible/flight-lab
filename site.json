@@ -563,8 +563,9 @@
       "name": "Zohrab Aliyev",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Humanoid Robotics Team (Team Leader)",
-      "area": "humanoid-robotics"
+      "title": "Undergraduate Researcher, Humanoid Robotics Team",
+      "area": "humanoid-robotics",
+      "lead": "Team Leader"
     },
     {
       "name": "Supul Baddegama",
@@ -597,10 +598,11 @@
       "name": "Michael Demattia",
       "role": "student",
       "group": "Undergraduate researchers",
-      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner (Team Lead)",
+      "title": "Undergraduate Researcher, Autonomous Laparoscope Cleaner",
       "area": "surgical-robotics",
       "photo": "static/images/people/michael-demattia.jpg",
-      "photo_ok": true
+      "photo_ok": true,
+      "lead": "Team Leader"
     },
     {
       "name": "Halle Rogers",
@@ -1708,6 +1710,18 @@
   ],
   "news": [
     {
+      "date": "2026-12-16",
+      "tag": "Conference",
+      "text": "Two ePosters on robotic sorting of surgical instruments were accepted to the SAGES 2027 Annual Meeting.",
+      "links": [
+        {
+          "label": "Surgical robotics",
+          "url": "research.html#surgical-robotics",
+          "icon": "fas fa-user-doctor"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "tag": "Talk",
       "text": "Dr. Rible and Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory submitted an invited-talk abstract on real-time control of robots in contact to ISMP 2027."
@@ -2016,7 +2030,8 @@
     "people": "static/images/themis-unboxing.jpg",
     "publications": "static/videos/fur-splash.mp4",
     "news": "static/images/themis-assembled.jpg",
-    "join": "static/images/themis-assembly.jpg"
+    "join": "static/images/themis-assembly.jpg",
+    "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
   "research_intro_html": "Eight threads, one question: how do machines move, sense, and decide inside real flows and real bodies? Each area below has its own videos, figures, and team.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine. Click a name for details.",
@@ -2094,6 +2109,177 @@
       "src": "static/images/research/kili-drone-field.jpg",
       "caption": "A seeding drone for farms in Tanzania, in full-scale field testing.",
       "area": "kilimodrone"
+    }
+  ],
+  "mentees": [
+    "A. D. Holihan",
+    "A. Lin",
+    "A. R. Bottoms",
+    "A. Sahoo",
+    "A. Soto",
+    "A. Tran",
+    "B. J. Reed",
+    "B. K. Elbers",
+    "B. Killebrew",
+    "B. Shreve",
+    "C. K. Traynor",
+    "C. L. Thomas",
+    "C. M. Schenck",
+    "D. J. Dooley",
+    "H. H. Osman",
+    "H. P. Sebek",
+    "J. H. Boger",
+    "J. M. Wylie",
+    "J. T. Watkins",
+    "K. R. Brown",
+    "L. Harvey",
+    "M. A. Spinazzola III",
+    "R. C. Shome",
+    "R. Farahi",
+    "R. U. Constantin",
+    "S. J. Raza",
+    "V. Chakpuang",
+    "V. Guo",
+    "V. Prakash",
+    "O. McQueen",
+    "K. Li"
+  ],
+  "mentee_legend_html": "Student mentees are shown in <span class=\"mentee\">blue</span>; Dr. Rible in bold.",
+  "showcase_intro_html": "Our students take their work to symposia, design reviews, hospital showcases, and conferences. These are the moments we are proud of.",
+  "showcase": [
+    {
+      "title": "Kilimodrone system-level design review",
+      "date": "2026-12",
+      "place": "Interdisciplinary Senior Design, University of Tennessee, Knoxville",
+      "presenters": [
+        "Nicholas Ashmore",
+        "Brennan Lee",
+        "Steven Chen",
+        "Elisha Brabson-Hughes",
+        "Joshua Esteves Pereira"
+      ],
+      "mentors": [
+        "Dr. Gene Rible",
+        "Dr. Hao Gan"
+      ],
+      "text": "The Kilimodrone team presented its system-level design for a seeding and fertilizing drone for Jenga Tanzania Agriculture: a flight simulation that predicts run efficiency, a truck-mounted loading mechanism, and full-scale tests of an XAG P150 drone with New Horizon.",
+      "media": [
+        {
+          "src": "static/images/research/kili-drone-field.jpg",
+          "caption": "The XAG P150 drone during full-scale testing."
+        },
+        {
+          "src": "static/images/research/kili-field-test.jpg",
+          "caption": "Preparing for a field test."
+        }
+      ],
+      "links": [
+        {
+          "label": "Kilimodrone research",
+          "url": "research.html#kilimodrone",
+          "icon": "fas fa-helicopter"
+        }
+      ]
+    },
+    {
+      "title": "Discovery Day 2026",
+      "date": "2026-09-22",
+      "place": "University of Tennessee, Knoxville",
+      "presenters": [
+        "Libby Harvey",
+        "B. Shreve",
+        "Benjamin Killebrew",
+        "Ashton Tran",
+        "Roxanne Farahi"
+      ],
+      "mentors": [
+        "Dr. Gene Rible",
+        "Dr. Jindong Tan"
+      ],
+      "text": "Undergraduate researchers presented a tendon-driven crawling mechanism that moves a camera across the abdominal wall for a wider view in laparoscopic surgery.",
+      "media": [
+        {
+          "src": "static/images/poster-crawling-laparoscope.jpg",
+          "caption": "The crawling laparoscope poster."
+        }
+      ],
+      "links": [
+        {
+          "label": "Abstract",
+          "url": "https://symposium.foragerone.com/discovery-day-2026/presentations/82500",
+          "icon": "fas fa-file-lines"
+        }
+      ]
+    },
+    {
+      "title": "UT Medical Center Research Showcase",
+      "date": "2026-09-09",
+      "place": "Knoxville Convention Center",
+      "presenters": [
+        "Graduate researchers in Dr. Tan's lab"
+      ],
+      "mentors": [
+        "Dr. Gene Rible",
+        "Dr. Jindong Tan"
+      ],
+      "text": "At the booth of The Institute for Surgical Innovation, led by Dr. Jonathan DeLong and Dr. Gregory Mancini, our team demonstrated a robot arm on a linear rail that inspects and sorts surgical instruments on a marked tray, with videos and a simulation of the work.",
+      "media": [
+        {
+          "src": "static/images/showcase-utmc-booth.jpg",
+          "caption": "The surgical tool inspection demonstration at booth 13."
+        },
+        {
+          "src": "static/images/showcase-utmc-entrance.jpg",
+          "caption": "The Research Showcase, Ballroom E."
+        }
+      ],
+      "links": [
+        {
+          "label": "Surgical robotics",
+          "url": "research.html#surgical-robotics",
+          "icon": "fas fa-user-doctor"
+        }
+      ]
+    },
+    {
+      "title": "EURēCA 2026",
+      "date": "2026-04",
+      "place": "University of Tennessee, Knoxville",
+      "presenters": [
+        "Libby Harvey",
+        "Aarav Sahoo",
+        "Kevin Li",
+        "Vincent Guo",
+        "Varrun Prakash",
+        "O. McQueen"
+      ],
+      "mentors": [
+        "Dr. Gene Rible",
+        "Dr. Jindong Tan"
+      ],
+      "text": "Five undergraduate posters: a multi-camera laparoscope, a robotic arm for surgical tool inspection, bimanual tool inspection with vision-language-action models, tissue tracking during cutting, and AI for camera placement in laparoscopic surgery.",
+      "media": [
+        {
+          "src": "static/images/flowsis-stages.jpg",
+          "caption": "Segmentation stages from the surgical tool inspection work."
+        },
+        {
+          "src": "static/images/hospital-spd-visit.jpg",
+          "caption": "The team visiting the hospital sterile processing department."
+        }
+      ],
+      "links": [
+        {
+          "label": "Tickle College story",
+          "url": "https://tickle.utk.edu/news/nearly-140-engineering-groups-present-at-eureca-2026/",
+          "icon": "fas fa-newspaper"
+        },
+        {
+          "label": "Abstracts",
+          "url": "publications.html",
+          "icon": "fas fa-book"
+        }
+      ]
     }
   ]
 }
