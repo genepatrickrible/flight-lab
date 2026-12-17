@@ -40,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -76,7 +76,7 @@
         },
         {
           "src": "static/images/research/contact-geometry-examples.png",
-          "caption": "Contact geometry in optimization: a complementarity set, a Lipschitz switch, and a branch whose sensitivity blows up at zero (from our manuscript with Dr. Kungurtsev, in preparation).",
+          "caption": "Why contact is hard for optimization: a complementarity set, a Lipschitz switch, and a branch whose sensitivity blows up at zero (from our manuscript with Dr. Kungurtsev, in preparation).",
           "bg": "light"
         },
         {
@@ -2023,7 +2023,7 @@
       }
     ],
     "subtitle_html": "Build robots, run experiments, present your work, and co-author papers, starting in your first semester.",
-    "cta_title": "Undergraduate Research Positions",
+    "cta_title": "Want to build robots with us?",
     "cta_text_html": "Undergraduates from any engineering or science major are welcome. Most start as volunteers or through a research course.",
     "cards": [
       {
@@ -2270,7 +2270,7 @@
     "join": "static/images/themis-assembly.jpg",
     "showcase": "static/images/poster-crawling-laparoscope.jpg"
   },
-  "research_intro_html": "Nine research areas, each with its own videos, figures, and team.",
+  "research_intro_html": "Humanoid robots, flight and spacecraft control, surgical robots and microrobots, a patient digital twin, the fluid dynamics of drops and fibers, and composites.",
   "people_intro_html": "Graduate and undergraduate researchers, a senior design team, and collaborators across engineering and medicine. Click a name for details.",
   "publications_intro_html": "Journal papers, conference papers, posters, and work in progress, with every PDF, dataset, video, and code link we can share.",
   "news_intro_html": "Milestones from the lab, newest first.",
