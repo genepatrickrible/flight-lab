@@ -2281,6 +2281,11 @@
     {
       "src": "static/images/poster-crawling-laparoscope.jpg",
       "caption": "Crawling laparoscope mechanism, Discovery Day 2026."
+    },
+    {
+      "src": "static/images/lab-one-slide.jpg",
+      "caption": "Team members, spring 2026.",
+      "bg": "light"
     }
   ],
   "home_results": [
