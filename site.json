@@ -955,6 +955,24 @@
       "area": "microrobots",
       "photo": "static/images/people/di-anthoni-billey.jpg",
       "photo_ok": true
+    },
+    {
+      "name": "Ophelia McQueen",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Laparoscope (camera placement AI), Fall 2025 to Spring 2026",
+      "area": "surgical-robotics",
+      "photo": "static/images/people/ophelia-mcqueen.jpg",
+      "photo_ok": true
+    },
+    {
+      "name": "Varrun Prakash",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Robotic Surgery (tissue tracking), Spring 2026",
+      "area": "surgical-robotics",
+      "photo": "static/images/people/varrun-prakash.jpg",
+      "photo_ok": true
     }
   ],
   "bold_authors": [
