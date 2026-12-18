@@ -40,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>The lab's other half is medicine. Dr. Tan's research in biomedical engineering covers medical and surgical robotics, human-robot interaction, wearable sensors, control, and mechatronics, from body sensor networks that track the heart and daily activity to a swimming microrobot for drug delivery. He helped build the University of Tennessee's Department of Biomedical Engineering around medical and technology innovation that improves human health, and that work anchors the lab's surgical robots, microrobots for blood vessels, and digital twins of patients.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -2480,8 +2480,13 @@
     "text_html": "<p>We welcome undergraduate students from any engineering or science major who want to build robots and test ideas. Most students start as volunteers or through a research course, then grow into leading a project, presenting posters, and co-authoring papers.</p><p><strong>Research course.</strong> Each semester the lab opens BME, ME, and AE 494 and 495, a 3-credit research elective that counts toward your degree. The minimum is 10 hours a week in fall and spring and 18 in summer, since the summer term is shorter, with 2 hours off for each official UT holiday in the week. The hours are flexible: nights, weekends, holidays, and related work at home, such as reading up on a method or looking for competitions, all count. You log your hours on a Lab Time sheet and share a weekly plan. Students who meet the weekly minimum are on track for an A.</p><p><strong>Volunteering.</strong> You can start now with whatever hours you can give, then take the course the next semester. Volunteering gets you trained early and makes it easy to take over the experiments from the students finishing this semester.</p><p>Students who do more than the minimum can earn authorship on the lab's papers, present at EURēCA, Discovery Day, and conferences, and get help applying for fellowships, scholarships, and awards. When a student's work is strong, Dr. Rible, Dr. Tan, and their collaborators and wider network may also apply for funding to pay them.</p><p>To ask about joining, email Dr. Rible at <a href=\"mailto:grible@utk.edu\">grible@utk.edu</a> and Dr. Tan at <a href=\"mailto:tan@utk.edu\">tan@utk.edu</a> with your major, year, résumé, and the project that interests you, or book a short meeting below.</p>",
     "links": [
       {
-        "label": "Email Dr. Rible and Dr. Tan",
-        "url": "mailto:grible@utk.edu,tan@utk.edu",
+        "label": "Email Dr. Rible",
+        "url": "mailto:grible@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Email Dr. Tan",
+        "url": "mailto:tan@utk.edu",
         "icon": "fas fa-envelope"
       },
       {
@@ -2658,6 +2663,28 @@
         "src": "static/images/hospital-spd-visit.jpg",
         "caption": "Visiting the hospital sterile processing department."
       }
+    ],
+    "cta_links": [
+      {
+        "label": "How to Join",
+        "url": "join.html",
+        "icon": "fas fa-user-plus"
+      },
+      {
+        "label": "Email Dr. Rible",
+        "url": "mailto:grible@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Email Dr. Tan",
+        "url": "mailto:tan@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Schedule a meeting",
+        "url": "https://calendar.app.google/YsaGA9uHTuNJpuD77",
+        "icon": "fas fa-calendar-check"
+      }
     ]
   },
   "contact": {
@@ -2689,7 +2716,6 @@
   "bing_verification": "",
   "brand_logo": "static/images/flight-lab-wing.svg",
   "tagline_html": "<b>F</b>low, <b>L</b>ocomotion, <b>I</b>ntelligence, <b>G</b>uidance, and <b>H</b>umanoid <b>T</b>echnologies",
-  "hero_kicker": "Department of Applied Engineering, University of Tennessee, Knoxville",
   "hero_slides": [
     {
       "src": "static/videos/themis-side-step.mp4",
@@ -3221,8 +3247,13 @@
     ],
     "links": [
       {
-        "label": "Email Dr. Rible and Dr. Tan",
-        "url": "mailto:grible@utk.edu,tan@utk.edu",
+        "label": "Email Dr. Rible",
+        "url": "mailto:grible@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Email Dr. Tan",
+        "url": "mailto:tan@utk.edu",
         "icon": "fas fa-envelope"
       },
       {
@@ -3238,8 +3269,13 @@
     ],
     "top_links": [
       {
-        "label": "Email Dr. Rible and Dr. Tan",
-        "url": "mailto:grible@utk.edu,tan@utk.edu",
+        "label": "Email Dr. Rible",
+        "url": "mailto:grible@utk.edu",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "label": "Email Dr. Tan",
+        "url": "mailto:tan@utk.edu",
         "icon": "fas fa-envelope"
       },
       {
@@ -3273,5 +3309,6 @@
       }
     ]
   },
-  "pi_cv_title": "Dr. Rible's Curriculum Vitae (Selected)"
+  "pi_cv_title": "Dr. Rible's Curriculum Vitae (Selected)",
+  "hero_kicker_html": "Department of Applied Engineering<br>Department of Biomedical Engineering<br>University of Tennessee, Knoxville"
 }
