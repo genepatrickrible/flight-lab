@@ -40,7 +40,7 @@
       "icon": "fas fa-user-plus"
     }
   ],
-  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>The lab's other half is medicine. Dr. Tan's research in biomedical engineering covers medical and surgical robotics, human-robot interaction, wearable sensors, control, and mechatronics, from body sensor networks that track the heart and daily activity to a swimming microrobot for drug delivery. He helped build the University of Tennessee's Department of Biomedical Engineering around medical and technology innovation that improves human health, and that work anchors the lab's surgical robots, microrobots for blood vessels, and digital twins of patients.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
+  "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>The lab's other half is medicine. Dr. Tan works on medical and surgical robotics, wearable sensors, and human-robot interaction. For about ten years he has worked with surgeons at the University of Tennessee Medical Center on a wireless robotic camera that enters through the same incision as the surgical tools, now with NSF funding to build AI into it. With colleagues, he is also developing the Myo-Bridge, an implanted device that lets an amputee's own muscles drive a robotic prosthetic hand. This work anchors the lab's surgical robots, microrobots, and digital twins of patients.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
   "home_media_title": "THEMIS, our humanoid robot",
   "home_media": [
     {
@@ -572,12 +572,12 @@
       "description_html": "<p>A microrobot in a blood vessel is a small body in a pulsing, branching flow. We study how to steer magnetically actuated microrobots through such flows, with target uses in brain tumors, heart blockages, and gallbladder stones. The undergraduate MAG-MiNER team designed helical microrobots about 1.5 mm wide, had the first prototypes 3D printed in resin through the UT Manufacturing Core in October 2026, and designed a rotating permanent-magnet system to drive them at a fraction of the cost of electromagnetic coils. A review of control and navigation methods for these robots, written with Dr. Tan, is in preparation for IEEE Transactions on Medical Robotics and Bionics.</p>",
       "media": [
         {
-          "src": "static/images/research/micro-helix-cad.png",
-          "caption": "CAD model of the helical microrobot with a penetrating tip."
+          "src": "static/images/research/micro-helix-dianthoni.jpg",
+          "caption": "Helical microrobot designed by Di' Anthoni Billey of the MAG-MiNER team."
         },
         {
-          "src": "static/images/research/micro-prototypes.jpg",
-          "caption": "First resin-printed helical microrobot prototypes, October 2026."
+          "src": "static/images/research/micro-prototypes-team.jpg",
+          "caption": "First resin-printed microrobot prototypes, October 2026."
         },
         {
           "src": "static/images/research/micro-helix-dims.png",
@@ -600,7 +600,7 @@
         }
       ],
       "projects": [],
-      "cover": "static/images/research/micro-helix-cad.png"
+      "cover": "static/images/research/micro-helix-dianthoni.jpg"
     },
     {
       "slug": "digital-twin",
@@ -855,7 +855,7 @@
       "role": "pi",
       "group": "Principal Investigators",
       "title": "Professor and Associate Department Head, Department of Biomedical Engineering",
-      "bio": "PhD, Michigan State University; MS, Northeastern University, China; BS, Lanzhou University of Technology. Research in medical and surgical robotics, human-robot interaction, wearable sensors, control, and mechatronics. He was on the electrical and computer engineering faculty at Michigan Technological University before joining the University of Tennessee, Knoxville, in 2012. As interim program director, he led the move of biomedical engineering into its own department in 2025. He served on the organizing committee of IROS 2017, a leading robotics conference, and co-advises the lab's graduate students.",
+      "bio": "PhD, Michigan State University; MS, Northeastern University, China; BS, Lanzhou University of Technology. Research in medical and surgical robotics, human-robot interaction, wearable sensors, control, and mechatronics. He was on the electrical and computer engineering faculty at Michigan Technological University before joining the University of Tennessee, Knoxville, in 2012. His group has NSF funding to build AI into a wireless robotic camera for laparoscopic surgery, developed with surgeons at the University of Tennessee Medical Center. He served on the organizing committee of IROS 2017, a leading robotics conference, and co-advises the lab's graduate students.",
       "photo": "static/images/people/jindong-tan.jpg",
       "links": [
         {
@@ -1504,7 +1504,7 @@
       "venue": "Target: IEEE Transactions on Medical Robotics and Bionics",
       "year": "In preparation",
       "icon": "fas fa-pen-nib",
-      "thumb": "static/images/research/micro-helix-cad.png"
+      "thumb": "static/images/research/micro-helix-dianthoni.jpg"
     },
     {
       "kind": "In preparation",
@@ -2361,7 +2361,7 @@
     {
       "date": "2026-10",
       "tag": "Prototype",
-      "image": "static/images/microrobot-prototypes.jpg",
+      "image": "static/images/research/micro-prototypes-team.jpg",
       "text": "The MAG-MiNER team received its first resin-printed helical microrobots, about 1.5 mm wide, from the UT Manufacturing Core.",
       "links": [
         {
@@ -2522,7 +2522,7 @@
             "fit": "cover"
           },
           {
-            "src": "static/images/research/micro-prototypes.jpg",
+            "src": "static/images/research/micro-prototypes-team.jpg",
             "fit": "cover"
           },
           {
@@ -2807,8 +2807,8 @@
       "caption": "Lab members with the Pepper humanoid robots."
     },
     {
-      "src": "static/images/research/micro-prototypes.jpg",
-      "caption": "First helical microrobot prototypes, October 2026."
+      "src": "static/images/research/micro-prototypes-team.jpg",
+      "caption": "First resin-printed microrobot prototypes, October 2026."
     },
     {
       "src": "static/images/dt-umap-clusters.jpg",
@@ -2858,8 +2858,8 @@
       "fit": "contain"
     },
     {
-      "src": "static/images/research/micro-helix-cad.png",
-      "caption": "A 3 mm helical microrobot designed to swim through blood vessels.",
+      "src": "static/images/research/micro-helix-dianthoni.jpg",
+      "caption": "A helical microrobot designed by the MAG-MiNER team to swim through blood vessels.",
       "area": "microrobots"
     },
     {
@@ -3232,7 +3232,7 @@
       {
         "title": "Tell Us Your Idea",
         "text_html": "Send a short note on what you have in mind: a call for proposals, a problem, an invention, or a story.",
-        "url": "mailto:grible@utk.edu"
+        "url": "mailto:grible@utk.edu,tan@utk.edu"
       },
       {
         "title": "Meet",
