@@ -974,11 +974,14 @@
       "name": "Vincent Guo",
       "role": "student",
       "group": "Undergraduate Researchers",
-      "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection",
+      "title": "Undergraduate Researcher, Robotic Surgical Tool Inspection and Humanoid Robotics Team",
       "area": "surgical-robotics",
       "photo": "static/images/people/vincent-guo.jpg",
       "photo_ok": true,
-      "lead": "Team Leader"
+      "lead": "Team Leader, Tool Inspection",
+      "also_areas": [
+        "humanoid-robotics"
+      ]
     },
     {
       "name": "Claire Jeong",
