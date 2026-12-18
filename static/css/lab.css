@@ -458,3 +458,4 @@ a.stat-link .stat-label { text-decoration: underline; text-decoration-color: tra
 a.stat-link:hover .stat-label { text-decoration-color: currentColor; }
 .group-anchor { display: block; position: relative; top: -80px; visibility: hidden; }
 .group-title[id], .year-title[id] { scroll-margin-top: 140px; }
+.foot-also { margin-top: .9rem; }
