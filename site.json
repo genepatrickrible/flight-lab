@@ -2666,23 +2666,33 @@
   "stats": [
     {
       "value": 10,
-      "label": "research areas"
+      "label": "research areas",
+      "auto": "core_areas",
+      "url": "research.html"
     },
     {
       "value": 32,
-      "label": "student researchers"
+      "label": "student researchers",
+      "auto": "current_students",
+      "url": "people.html#graduate-students"
     },
     {
       "value": 8,
-      "label": "journal papers"
+      "label": "journal papers",
+      "auto": "kinds:Journal",
+      "url": "publications.html#filter=Journal"
     },
     {
       "value": 10,
-      "label": "papers in progress"
+      "label": "papers in progress",
+      "auto": "kinds:In preparation|Under review",
+      "url": "publications.html#filter=In%20preparation|Under%20review"
     },
     {
       "value": 7,
-      "label": "faculty and clinical collaborators"
+      "label": "faculty and clinical collaborators",
+      "auto": "group:Collaborators",
+      "url": "people.html#collaborators"
     }
   ],
   "banners": {

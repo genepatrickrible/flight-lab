@@ -129,7 +129,7 @@
     function apply() {
       var q = (input.value || '').toLowerCase().trim(), shown = 0;
       cards.forEach(function (c) {
-        var ok = (!kind || c.getAttribute('data-kind') === kind) && (!q || c.getAttribute('data-text').indexOf(q) >= 0);
+        var ok = (!kind || kind.split('|').indexOf(c.getAttribute('data-kind')) >= 0) && (!q || c.getAttribute('data-text').indexOf(q) >= 0);
         c.classList.toggle('is-hidden', !ok); if (ok) shown++;
       });
       years.forEach(function (y) {
@@ -141,6 +141,17 @@
     }
     chips.forEach(function (c) { c.addEventListener('click', function () { chips.forEach(function (x) { x.classList.remove('is-active'); }); c.classList.add('is-active'); kind = c.getAttribute('data-filter'); apply(); }); });
     input.addEventListener('input', apply);
+    // Deep links such as publications.html#filter=Journal or #filter=In%20preparation|Under%20review
+    function fromHash() {
+      var m = /^#filter=(.+)$/.exec(location.hash);
+      if (!m) return;
+      kind = decodeURIComponent(m[1]);
+      chips.forEach(function (x) { x.classList.toggle('is-active', x.getAttribute('data-filter') === kind); });
+      apply();
+      tools.scrollIntoView({ block: 'start' });
+    }
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
   }
 
   // Lightbox for images (videos open too)
