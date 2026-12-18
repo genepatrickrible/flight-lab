@@ -64,8 +64,24 @@
       "slug": "humanoid-robotics",
       "name": "Humanoid and Legged Robotics",
       "summary": "Humanoid and legged robots with two, three, four, or more legs, from bringing the THEMIS humanoid to walking to real-time control for robots in contact with the world.",
-      "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, and made it walk on December 11. The team now runs the manufacturer's simulation alongside the hardware and is defining student research projects on the robot.</p><p>Two legs are one case of a wider question. The lab's legged-robot work covers machines with two, three, four, six, or more legs, from humanoids to quadruped robot dogs and multi-legged walkers, and how each keeps its balance and footing on uneven, soft, or slippery ground.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
+      "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, made it walk on December 11, and on December 17 had it pick up cans of Coke and Sprite from a table and walk away holding them. The team now runs the manufacturer's simulation alongside the hardware and is defining student research projects on the robot.</p><p>Two legs are one case of a wider question. The lab's legged-robot work covers machines with two, three, four, six, or more legs, from humanoids to quadruped robot dogs and multi-legged walkers, and how each keeps its balance and footing on uneven, soft, or slippery ground.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
       "media": [
+        {
+          "src": "static/videos/themis-grab-coke.mp4",
+          "caption": "THEMIS reaches for a can of Coke on the table and picks it up, December 17, 2026."
+        },
+        {
+          "src": "static/videos/themis-carry-coke.mp4",
+          "caption": "THEMIS steps back from the table holding the Coke can, December 17, 2026."
+        },
+        {
+          "src": "static/videos/themis-grab-sprite.mp4",
+          "caption": "A second trial: THEMIS reaches for a can of Sprite and lifts it off the table, December 17, 2026."
+        },
+        {
+          "src": "static/videos/themis-carry-sprite.mp4",
+          "caption": "THEMIS turns and walks away carrying the Sprite, December 17, 2026."
+        },
         {
           "src": "static/videos/themis-walking-free.mp4",
           "caption": "THEMIS walking on its own in the lab, December 2026."
@@ -107,7 +123,7 @@
       "projects": [
         {
           "name": "THEMIS Bring-Up",
-          "summary": "The Humanoid Robotics Team's assembly, power and network setup, calibration, safety procedures, and first walking.",
+          "summary": "The Humanoid Robotics Team's assembly, power and network setup, calibration, safety procedures, first walking, and picking up objects from a table.",
           "links": []
         },
         {
@@ -2263,6 +2279,19 @@
   ],
   "news": [
     {
+      "date": "2026-12-17",
+      "tag": "Milestone",
+      "image": "static/videos/themis-grab-coke.mp4",
+      "text": "The Humanoid Robotics Team, led by Zohrab Aliyev, had the THEMIS humanoid robot pick up cans of Coke and Sprite from a table and walk away holding them.",
+      "links": [
+        {
+          "label": "Humanoid robotics",
+          "url": "research.html#humanoid-robotics",
+          "icon": "fas fa-robot"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "tag": "Conference",
       "text": "Two ePosters on robotic sorting of surgical instruments were accepted to the SAGES 2027 Annual Meeting.",
@@ -2656,6 +2685,11 @@
       "area": "flight-and-control"
     },
     {
+      "src": "static/videos/themis-grab-sprite.mp4",
+      "caption": "THEMIS humanoid robot picking up a can of Sprite, December 2026",
+      "area": "humanoid-robotics"
+    },
+    {
       "src": "static/videos/themis-first-walk.mp4",
       "caption": "First steps of THEMIS in our lab, December 11, 2026",
       "area": "humanoid-robotics"
@@ -2744,10 +2778,9 @@
   ],
   "home_results": [
     {
-      "src": "static/videos/themis-walking-free.mp4",
-      "caption": "THEMIS walks on its own for the first time, December 2026.",
-      "area": "humanoid-robotics",
-      "fit": "contain"
+      "src": "static/videos/themis-grab-sprite.mp4",
+      "caption": "THEMIS picks up a can of Sprite from a table, December 2026.",
+      "area": "humanoid-robotics"
     },
     {
       "src": "static/videos/fur-splash.mp4",
