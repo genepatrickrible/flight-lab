@@ -777,7 +777,7 @@
     }
   ],
   "people_groups": [
-    "Principal Investigator",
+    "Principal Investigators",
     "Graduate Students",
     "Undergraduate Researchers",
     "Senior Design Team: Kilimodrone",
@@ -789,7 +789,7 @@
     {
       "name": "Gene Patrick S. Rible, PhD",
       "role": "pi",
-      "group": "Principal Investigator",
+      "group": "Principal Investigators",
       "title": "Teaching Assistant Professor, Department of Applied Engineering",
       "bio": "PhD and MS in Aerospace Engineering (Systems and Controls), University of Tennessee, Knoxville; BS in Electronics and Communications Engineering, University of the Philippines Diliman. Research in robotics, AI, fluid dynamics, manufacturing, medical technologies, and aerospace. Since he was a kid, he has dreamed of flying and soaring in the wind, and space exploration has been his passion since he was eight, in second grade. His long-term aim is spacecraft and robots that explore planets, moons, and other bodies with unknown terrain, water, or air.",
       "photo": "static/images/people/gene-rible.jpg",
@@ -849,6 +849,32 @@
         "kilimodrone"
       ],
       "coach": "Co-Technical Coach"
+    },
+    {
+      "name": "Jindong Tan, PhD",
+      "role": "pi",
+      "group": "Principal Investigators",
+      "title": "Professor and Associate Department Head, Department of Biomedical Engineering",
+      "bio": "PhD, Michigan State University; MS, Northeastern University, China; BS, Lanzhou University of Technology. Research in medical and surgical robotics, human-robot interaction, wearable sensors, control, and mechatronics. He was on the electrical and computer engineering faculty at Michigan Technological University before joining the University of Tennessee, Knoxville, in 2012. As interim program director, he led the move of biomedical engineering into its own department in 2025. He served on the organizing committee of IROS 2017, a leading robotics conference, and co-advises the lab's graduate students.",
+      "photo": "static/images/people/jindong-tan.jpg",
+      "links": [
+        {
+          "label": "Email",
+          "url": "mailto:tan@utk.edu",
+          "icon": "fas fa-envelope"
+        },
+        {
+          "label": "UT profile",
+          "url": "https://tickle.utk.edu/bme/faculty/jindong-tan/",
+          "icon": "fas fa-building-columns"
+        },
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=ZhvOqsMAAAAJ",
+          "icon": "ai ai-google-scholar"
+        }
+      ],
+      "area": "surgical-robotics"
     },
     {
       "name": "Kevin Li",
@@ -1169,15 +1195,6 @@
       "area": "kilimodrone",
       "photo": "static/images/people/joshua-esteves-pereira.jpg",
       "photo_ok": true
-    },
-    {
-      "name": "Jindong Tan, PhD",
-      "role": "collaborator",
-      "group": "Collaborators",
-      "title": "Professor, Biomedical Engineering, University of Tennessee, Knoxville",
-      "bio": "Surgical and medical robotics; co-advisor of the graduate students.",
-      "photo": "static/images/people/jindong-tan.jpg",
-      "area": "surgical-robotics"
     },
     {
       "name": "Vyacheslav Kungurtsev, PhD",
@@ -3245,5 +3262,6 @@
         "html": "<p>The lab is part of the Department of Applied Engineering in the Tickle College of Engineering, which trains engineers for industry through hands-on work, two-semester senior design projects with company sponsors, internships, and co-ops. The department's Board of Advisors includes leaders from A.O. Smith, CFD Research, DENSO, HPE, IACMI, JTEKT, KPMG, Oak Ridge National Laboratory, Protomet, SL-Tennessee, Torch Technologies, Volkswagen, and Y-12.</p><p>Partners can also reach the college's shared facilities: Innovation South, a 40,000 square foot high bay built for work side by side with industry; the Institute for Advanced Materials and Manufacturing; the Kao Innovation and Collaboration Studio; TN-MADE; and the wind tunnels of the UT Space Institute.</p><p><a class=\"btn btn-sm\" href=\"https://tickle.utk.edu/applied/people/board-of-advisors/\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-users\"></i><span>AppE Board of Advisors</span></a> <a class=\"btn btn-sm\" href=\"https://tickle.utk.edu/applied/academics/senior-design/\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-diagram-project\"></i><span>Senior Design</span></a> <a class=\"btn btn-sm\" href=\"https://tickle.utk.edu/partnerships/corporate/\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-handshake\"></i><span>Tickle College Corporate Partnerships</span></a></p>"
       }
     ]
-  }
+  },
+  "pi_cv_title": "Dr. Rible's Curriculum Vitae (Selected)"
 }
