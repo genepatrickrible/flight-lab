@@ -952,15 +952,6 @@
       ]
     },
     {
-      "name": "William Perkins",
-      "role": "student",
-      "group": "Undergraduate Researchers",
-      "title": "Undergraduate Researcher, Humanoid Robotics Team",
-      "area": "humanoid-robotics",
-      "photo": "static/images/people/william-perkins.jpg",
-      "photo_ok": true
-    },
-    {
       "name": "Eric Popa",
       "role": "student",
       "group": "Undergraduate Researchers",
@@ -1294,6 +1285,15 @@
           "icon": "fas fa-building-columns"
         }
       ]
+    },
+    {
+      "name": "William Perkins",
+      "role": "student",
+      "group": "Alumni",
+      "title": "Undergraduate Researcher, Humanoid Robotics Team, Fall 2026",
+      "area": "humanoid-robotics",
+      "photo": "static/images/people/william-perkins.jpg",
+      "photo_ok": true
     },
     {
       "name": "Di' Anthoni Billey",
