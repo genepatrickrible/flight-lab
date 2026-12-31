@@ -6,6 +6,7 @@
   "description": "The FLIGHT Lab (Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies), led by Dr. Gene Rible of the Department of Applied Engineering and Dr. Jindong Tan of the Department of Biomedical Engineering at the University of Tennessee, Knoxville: humanoid robotics, flight and classical control, surgical and medical robotics, microrobots in blood flow, physics-informed modeling, spacecraft control and robots for planetary exploration, digital twins, and the fluid dynamics of drops and fibers.",
   "keywords": [
     "humanoid robotics",
+    "RockE THEMIS humanoid robot",
     "obstacle avoidance",
     "surgical robotics",
     "microrobots",
@@ -23,7 +24,7 @@
   "og_image": "static/images/themis-assembled.jpg",
   "hero_video": "static/videos/themis-walking-free.mp4",
   "hero_image": "static/images/themis-hero.jpg",
-  "hero_image_alt": "The THEMIS humanoid robot walking on its own in the lab, December 2026",
+  "hero_image_alt": "RockE, the lab's THEMIS humanoid robot, walking on its own in the lab, December 2026",
   "hero_links": [
     {
       "label": "Explore our research",
@@ -42,17 +43,17 @@
     }
   ],
   "mission_html": "<p>The FLIGHT Lab builds robots and studies the physics they live in: Flow, Locomotion, Intelligence, Guidance, and Humanoid Technologies. The work joins classical control theory, which gives guarantees on stability and safety, with AI methods that learn from data, and grounds both in the fluid and solid mechanics of the real task.</p><p>The lab's name starts with flight for a reason: since he was a kid, Dr. Rible has dreamed of flying and soaring in the wind. Its long-term horizon is space. Exploring other worlds has been his passion since he was eight, in second grade, and the control, fluid dynamics, and robotics we build on Earth point toward robots that can work on unknown ground, in water, and in thin or thick air.</p><p>The lab's other half is medicine. Dr. Tan works on medical and surgical robotics, wearable sensors, and human-robot interaction. For about ten years he has worked with surgeons at the University of Tennessee Medical Center on a wireless robotic camera that enters through the same incision as the surgical tools, now with NSF funding to build AI into it. With colleagues, he is also developing the Myo-Bridge, an implanted device that lets an amputee's own muscles drive a robotic prosthetic hand. This work anchors the lab's surgical robots, microrobots, and digital twins of patients.</p><p>Current projects range from a full-size humanoid robot to surgical robots, microrobots designed to travel through blood vessels, digital twins of patients, and robots for disaster zones and other worlds. Undergraduate researchers do much of this work, and most of our papers and posters have student authors.</p>",
-  "home_media_title": "THEMIS, our humanoid robot",
+  "home_media_title": "RockE, Our THEMIS Humanoid Robot",
   "home_media": [
     {
       "type": "video",
       "src": "static/videos/themis-first-walk.mp4",
-      "caption": "First walk, December 11, 2026. Humanoid Robotics Team leader Zohrab Aliyev steadies the hoist while THEMIS steps."
+      "caption": "First walk, December 11, 2026. Humanoid Robotics Team leader Zohrab Aliyev steadies the hoist while RockE steps."
     },
     {
       "type": "image",
       "src": "static/images/themis-assembled.jpg",
-      "caption": "THEMIS assembled in the lab, December 8, 2026."
+      "caption": "RockE assembled in the lab, December 8, 2026."
     },
     {
       "type": "video",
@@ -64,24 +65,24 @@
     {
       "slug": "humanoid-robotics",
       "name": "Humanoid and Legged Robotics",
-      "summary": "Humanoid and legged robots with two, three, four, or more legs, from bringing the THEMIS humanoid to walking to real-time control for robots in contact with the world.",
-      "description_html": "<p>THEMIS is a 1.6 m, 42-degree-of-freedom humanoid robot from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled it in November 2026, set it up on November 23, made it walk on December 11, and on December 17 had it pick up cans of Coke and Sprite from a table and walk away holding them. The team now runs the manufacturer's simulation alongside the hardware and student research on the robot has begun.</p><p><strong>Walking among people.</strong> Supul Baddegama is teaching THEMIS to walk to a goal without bumping into people who are moving around it. His method uses where a person is, how fast they are walking, and which way they are going to decide whether THEMIS should pass in front of them or behind them. It works in simulation with people walking at half, the same, and twice THEMIS's speed, and the next step is the real robot. <a href=\"#field-robotics\">Read more under Robots for Construction, Manufacturing, and Transportation</a>.</p><p>Two legs are one case of a wider question. The lab's legged-robot work covers machines with two, three, four, six, or more legs, from humanoids to quadruped robot dogs and multi-legged walkers, and how each keeps its balance and footing on uneven, soft, or slippery ground.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
+      "summary": "Humanoid and legged robots with two, three, four, or more legs, from the first steps of RockE, our THEMIS humanoid, to real-time control for robots in contact with the world.",
+      "description_html": "<p>Meet RockE, the lab's humanoid robot. RockE is a THEMIS, a 1.6 m, 42-degree-of-freedom humanoid from Westwood Robotics. The undergraduate Humanoid Robotics Team unboxed and assembled RockE in November 2026, completed the setup on November 23, got the robot walking on December 11, and on December 17 had it pick up cans of Coke and Sprite from a table and walk away holding them. The team now runs the manufacturer's simulation alongside the hardware and student research on the robot has begun.</p><p><strong>Walking among people.</strong> Supul Baddegama is teaching RockE to walk to a goal without bumping into people who are moving around it. His method uses where a person is, how fast they are walking, and which way they are going to decide whether RockE should pass in front of them or behind them. It works on a simulated THEMIS with people walking at half, the same, and twice the robot's speed, and the next step is RockE itself. <a href=\"#field-robotics\">Read more under Robots for Construction, Manufacturing, and Transportation</a>.</p><p>Two legs are one case of a wider question. The lab's legged-robot work covers machines with two, three, four, six, or more legs, from humanoids to quadruped robot dogs and multi-legged walkers, and how each keeps its balance and footing on uneven, soft, or slippery ground.</p><p>With Dr. Vyacheslav Kungurtsev of Oak Ridge National Laboratory, we study optimization-based control for robots that touch, press, and slide against their surroundings: how a nonlinear model predictive controller should switch methods as contact changes within one prediction horizon. This work is the subject of an invited-talk abstract submitted to the International Symposium on Mathematical Programming (ISMP 2027).</p>",
       "media": [
         {
           "src": "static/videos/themis-grab-coke.mp4",
-          "caption": "THEMIS reaches for a can of Coke on the table and picks it up, December 17, 2026."
+          "caption": "RockE, our THEMIS humanoid, reaches for a can of Coke on the table and picks it up, December 17, 2026."
         },
         {
           "src": "static/videos/themis-carry-coke.mp4",
-          "caption": "THEMIS steps back from the table holding the Coke can, December 17, 2026."
+          "caption": "RockE steps back from the table holding the Coke can, December 17, 2026."
         },
         {
           "src": "static/videos/themis-grab-sprite.mp4",
-          "caption": "A second trial: THEMIS reaches for a can of Sprite and lifts it off the table, December 17, 2026."
+          "caption": "A second trial: RockE reaches for a can of Sprite and lifts it off the table, December 17, 2026."
         },
         {
           "src": "static/videos/themis-carry-sprite.mp4",
-          "caption": "THEMIS turns and walks away carrying the Sprite, December 17, 2026."
+          "caption": "RockE turns and walks away carrying the Sprite, December 17, 2026."
         },
         {
           "src": "static/videos/themis-sim-person-twice-speed.mp4",
@@ -89,7 +90,7 @@
         },
         {
           "src": "static/videos/themis-walking-free.mp4",
-          "caption": "THEMIS walking on its own in the lab, December 2026."
+          "caption": "RockE walking on its own in the lab, December 2026."
         },
         {
           "src": "static/videos/themis-side-step.mp4",
@@ -106,7 +107,7 @@
         },
         {
           "src": "static/images/research/themis-gantry.jpg",
-          "caption": "THEMIS assembled and hanging in its safety gantry, December 8, 2026."
+          "caption": "RockE assembled and hanging in its safety gantry, December 8, 2026."
         },
         {
           "src": "static/images/themis-assembly.jpg",
@@ -127,13 +128,13 @@
       ],
       "projects": [
         {
-          "name": "THEMIS Bring-Up",
-          "summary": "The Humanoid Robotics Team's assembly, power and network setup, calibration, safety procedures, first walking, and picking up objects from a table.",
+          "name": "RockE Bring-Up",
+          "summary": "The Humanoid Robotics Team's work on RockE, our THEMIS humanoid: assembly, power and network setup, calibration, safety procedures, first walking, and picking up objects from a table.",
           "links": []
         },
         {
           "name": "Walking Safely Among People",
-          "summary": "Obstacle avoidance that uses each person's position, speed, and direction, so THEMIS can pass in front of them or behind them. Led by Supul Baddegama, now in simulation.",
+          "summary": "Obstacle avoidance that uses each person's position, speed, and direction, so RockE can pass in front of them or behind them. Led by Supul Baddegama, now in simulation.",
           "links": [
             {
               "label": "Safety Fields",
@@ -165,7 +166,7 @@
       "name": "Robots for Construction, Manufacturing, and Transportation",
       "kicker": "Field Robots, Safe Motion, Inspection, Highway Testbeds",
       "summary": "Humanoid, legged, and arm robots that take heavy and dangerous work off people on construction sites, factory floors, and highways.",
-      "description_html": "<p>Construction sites, factories, and highways are full of heavy, repetitive, and dangerous work. The lab's goal is robots, from the THEMIS humanoid and legged robots to robot arms, that take on that work and keep people out of harm's way.</p><p><strong>Seeing what is hidden.</strong> A humanoid scanning a part in 3D will often find its view blocked. Like a person, it has to reach in, move the part or whatever is in the way, and look again. The same active perception lets a robot inspect parts on a factory floor or check a structure on a job site.</p><p><strong>Moving safely around moving things.</strong> People, vehicles, and machines on a site are always moving. We treat each nearby body like a magnetic pole that repels the robot, with a push that depends not only on where the body is but also on how fast and in which direction it is moving, so the robot slows, steers, or stops before contact. The same idea brings fast motions, such as a swinging arm or a walking stride, to a safe stop. Supul Baddegama of the Humanoid Robotics Team is putting this idea to work on THEMIS. He started from a 2005 method tested on small wheeled soccer robots, then checked and improved its equations in a Python simulation. He ran it next on a simulated Unitree G1 humanoid in MuJoCo, and then on THEMIS in the Gazebo simulator. A person crosses THEMIS's path at half, the same, or twice its speed, and THEMIS chooses to go in front of them or behind them. It reached its goal in all three runs and came no closer to the person than about 1.4 m. He is now testing harder situations and working toward the real robot. Robots that work next to people at full speed is a goal we have explored with Dr. Caleb Ju of Industrial and Systems Engineering.</p><p><strong>Carrying loads over rough ground.</strong> Construction workers carry heavy loads across gravel, mud, slopes, and uneven floors. We study how humanoid and legged robots can walk while carrying a load on surfaces of different roughness, unevenness, and incline, so robots can take the heaviest manual labor off people. Md Alamgir Hossain's master's work with Dr. Jindong Tan and Dr. Shuai Li laid the groundwork: a humanoid that learned, through reinforcement learning, to walk while carrying loads of up to 9 lb across flat ground, ramps, stairs, narrow beams, scattered obstacles, and trenches, at speeds up to 0.42 m/s. <a href=\"https://doi.org/10.26599/JIC.2026.9180110\" target=\"_blank\" rel=\"noopener\">Read the paper in the <i>Journal of Intelligent Construction</i></a>.</p><p><strong>Transportation.</strong> With Dr. Jackeline Goenaga of the Center for Transportation Research, we are planning a scaled highway testbed: robotic vehicles on a loop with on- and off-ramps, road grade, and vehicle-to-vehicle communication, for testing connected and automated vehicle controls before they reach real roads. We are also exploring a humanoid robot as a flagger in highway work zones, which keeps workers out of traffic and asks how drivers respond to a robot.</p><p><strong>Smart manufacturing.</strong> A planned smart manufacturing and digital twin cell with industrial and SCARA robot arms, a conveyor and PLC line, and a 3D scanning and vision station would tie these ideas to production work, alongside our composites manufacturing research with Dr. Umesh Marathe.</p><p><strong>Future of Construction Initiative.</strong> The lab is joining the University of Tennessee, Knoxville's Future of Construction Initiative (FCi), formed in 2023 by nearly 50 faculty from engineering, architecture and design, and social work to study functionalized construction: buildings with sensors, energy storage, and other built-in functions. With Professor Marshall Prado of the College of Architecture + Design and Dr. Tayfun Efe Ertop of Mechanical, Aerospace, and Biomedical Engineering, who works on soft and continuum robots, we are planning visits to the initiative's fabrication lab and the buildings that house its equipment, which faculty can use for research. Its CHAMP facility, the Concrete Hybrid Autonomous Manufacturing Platform, runs two track-mounted robot arms: one 3D prints concrete, and the other places sensors and reinforcement or films the print to catch defects. We plan to contribute robot programming, sensing, and control to this work. <a href=\"https://cee.utk.edu/champ-welcomes-researchers-with-open-arms/\" target=\"_blank\" rel=\"noopener\">Read more about CHAMP</a>.</p>",
+      "description_html": "<p>Construction sites, factories, and highways are full of heavy, repetitive, and dangerous work. The lab's goal is robots, from RockE, our THEMIS humanoid, and legged robots to robot arms, that take on that work and keep people out of harm's way.</p><p><strong>Seeing what is hidden.</strong> A humanoid scanning a part in 3D will often find its view blocked. Like a person, it has to reach in, move the part or whatever is in the way, and look again. The same active perception lets a robot inspect parts on a factory floor or check a structure on a job site.</p><p><strong>Moving safely around moving things.</strong> People, vehicles, and machines on a site are always moving. We treat each nearby body like a magnetic pole that repels the robot, with a push that depends not only on where the body is but also on how fast and in which direction it is moving, so the robot slows, steers, or stops before contact. The same idea brings fast motions, such as a swinging arm or a walking stride, to a safe stop. Supul Baddegama of the Humanoid Robotics Team is putting this idea to work for RockE, our THEMIS humanoid. He started from a 2005 method tested on small wheeled soccer robots, then checked and improved its equations in a Python simulation. He ran it next on a simulated Unitree G1 humanoid in MuJoCo, and then on THEMIS in the Gazebo simulator. A person crosses THEMIS's path at half, the same, or twice its speed, and THEMIS chooses to go in front of them or behind them. It reached its goal in all three runs and came no closer to the person than about 1.4 m. He is now testing harder situations and working toward running it on RockE. Robots that work next to people at full speed is a goal we have explored with Dr. Caleb Ju of Industrial and Systems Engineering.</p><p><strong>Carrying loads over rough ground.</strong> Construction workers carry heavy loads across gravel, mud, slopes, and uneven floors. We study how humanoid and legged robots can walk while carrying a load on surfaces of different roughness, unevenness, and incline, so robots can take the heaviest manual labor off people. Md Alamgir Hossain's master's work with Dr. Jindong Tan and Dr. Shuai Li laid the groundwork: a humanoid that learned, through reinforcement learning, to walk while carrying loads of up to 9 lb across flat ground, ramps, stairs, narrow beams, scattered obstacles, and trenches, at speeds up to 0.42 m/s. <a href=\"https://doi.org/10.26599/JIC.2026.9180110\" target=\"_blank\" rel=\"noopener\">Read the paper in the <i>Journal of Intelligent Construction</i></a>.</p><p><strong>Transportation.</strong> With Dr. Jackeline Goenaga of the Center for Transportation Research, we are planning a scaled highway testbed: robotic vehicles on a loop with on- and off-ramps, road grade, and vehicle-to-vehicle communication, for testing connected and automated vehicle controls before they reach real roads. We are also exploring a humanoid robot as a flagger in highway work zones, which keeps workers out of traffic and asks how drivers respond to a robot.</p><p><strong>Smart manufacturing.</strong> A planned smart manufacturing and digital twin cell with industrial and SCARA robot arms, a conveyor and PLC line, and a 3D scanning and vision station would tie these ideas to production work, alongside our composites manufacturing research with Dr. Umesh Marathe.</p><p><strong>Future of Construction Initiative.</strong> The lab is joining the University of Tennessee, Knoxville's Future of Construction Initiative (FCi), formed in 2023 by nearly 50 faculty from engineering, architecture and design, and social work to study functionalized construction: buildings with sensors, energy storage, and other built-in functions. With Professor Marshall Prado of the College of Architecture + Design and Dr. Tayfun Efe Ertop of Mechanical, Aerospace, and Biomedical Engineering, who works on soft and continuum robots, we are planning visits to the initiative's fabrication lab and the buildings that house its equipment, which faculty can use for research. Its CHAMP facility, the Concrete Hybrid Autonomous Manufacturing Platform, runs two track-mounted robot arms: one 3D prints concrete, and the other places sensors and reinforcement or films the print to catch defects. We plan to contribute robot programming, sensing, and control to this work. <a href=\"https://cee.utk.edu/champ-welcomes-researchers-with-open-arms/\" target=\"_blank\" rel=\"noopener\">Read more about CHAMP</a>.</p>",
       "media": [
         {
           "src": "static/videos/themis-sim-person-half-speed.mp4",
@@ -181,7 +182,7 @@
         },
         {
           "src": "static/videos/themis-side-step.mp4",
-          "caption": "THEMIS stepping sideways, a first move toward walking with loads on uneven ground."
+          "caption": "RockE, our THEMIS humanoid, stepping sideways, a first move toward walking with loads on uneven ground."
         },
         {
           "src": "static/videos/robot-dogs-pappe-snappe.mp4",
@@ -448,7 +449,7 @@
         },
         {
           "src": "static/videos/themis-walking-free.mp4",
-          "caption": "THEMIS walking on its own, a step toward legged robots on unknown ground."
+          "caption": "RockE, our THEMIS humanoid, walking on its own, a step toward legged robots on unknown ground."
         },
         {
           "src": "static/videos/quad-teaser.mp4",
@@ -2331,7 +2332,7 @@
       "date": "2026-12-29",
       "tag": "Research",
       "image": "static/videos/themis-sim-person-closeup.mp4",
-      "text": "Supul Baddegama got the THEMIS humanoid robot to avoid a walking person in simulation, with the person crossing its path at half, the same, and twice the robot's speed.",
+      "text": "Supul Baddegama got a simulated THEMIS, the same model as our humanoid robot RockE, to avoid a walking person, with the person crossing its path at half, the same, and twice the robot's speed.",
       "links": [
         {
           "label": "Moving Safely Around People",
@@ -2344,7 +2345,7 @@
       "date": "2026-12-17",
       "tag": "Milestone",
       "image": "static/videos/themis-grab-coke.mp4",
-      "text": "The Humanoid Robotics Team, led by Zohrab Aliyev, had the THEMIS humanoid robot pick up cans of Coke and Sprite from a table and walk away holding them.",
+      "text": "The Humanoid Robotics Team, led by Zohrab Aliyev, had RockE, our THEMIS humanoid robot, pick up cans of Coke and Sprite from a table and walk away holding them.",
       "links": [
         {
           "label": "Humanoid robotics",
@@ -2374,7 +2375,7 @@
       "date": "2026-12-11",
       "tag": "Milestone",
       "image": "static/videos/themis-first-walk.mp4",
-      "text": "The Humanoid Robotics Team made the THEMIS humanoid robot take its first steps in our lab.",
+      "text": "The Humanoid Robotics Team got RockE, our THEMIS humanoid robot, to take its first steps in our lab.",
       "links": [
         {
           "label": "Humanoid robotics",
@@ -2400,7 +2401,7 @@
       "date": "2026-11-23",
       "tag": "Milestone",
       "image": "static/images/themis-unboxing.jpg",
-      "text": "The Humanoid Robotics Team unboxed and set up the THEMIS humanoid robot."
+      "text": "The Humanoid Robotics Team unboxed and set up RockE, our THEMIS humanoid robot."
     },
     {
       "date": "2026-10",
@@ -2689,11 +2690,11 @@
     "gallery": [
       {
         "src": "static/images/themis-unboxing.jpg",
-        "caption": "Unboxing the THEMIS humanoid, November 2026."
+        "caption": "Unboxing RockE, our THEMIS humanoid, November 2026."
       },
       {
         "src": "static/images/themis-assembly.jpg",
-        "caption": "Assembling THEMIS on the lifting hoist."
+        "caption": "Assembling RockE on the lifting hoist."
       },
       {
         "src": "static/videos/themis-first-walk.mp4",
@@ -2764,7 +2765,7 @@
   "hero_slides": [
     {
       "src": "static/videos/themis-side-step.mp4",
-      "caption": "THEMIS humanoid robot, side-stepping trial, December 2026",
+      "caption": "RockE, our THEMIS humanoid robot, side-stepping trial, December 2026",
       "area": "humanoid-robotics"
     },
     {
@@ -2784,12 +2785,12 @@
     },
     {
       "src": "static/videos/themis-grab-sprite.mp4",
-      "caption": "THEMIS humanoid robot picking up a can of Sprite, December 2026",
+      "caption": "RockE, our THEMIS humanoid robot, picking up a can of Sprite, December 2026",
       "area": "humanoid-robotics"
     },
     {
       "src": "static/videos/themis-first-walk.mp4",
-      "caption": "First steps of THEMIS in our lab, December 11, 2026",
+      "caption": "First steps of RockE, our THEMIS humanoid robot, December 11, 2026",
       "area": "humanoid-robotics"
     },
     {
@@ -2845,7 +2846,7 @@
   "about_media": [
     {
       "src": "static/images/themis-assembled.jpg",
-      "caption": "THEMIS assembled in the lab, December 8, 2026."
+      "caption": "RockE assembled in the lab, December 8, 2026."
     },
     {
       "src": "static/images/team-pepper-robots.jpg",
@@ -2877,7 +2878,7 @@
   "home_results": [
     {
       "src": "static/videos/themis-grab-sprite.mp4",
-      "caption": "THEMIS picks up a can of Sprite from a table, December 2026.",
+      "caption": "RockE, our THEMIS humanoid, picks up a can of Sprite from a table, December 2026.",
       "area": "humanoid-robotics"
     },
     {
@@ -3236,7 +3237,7 @@
       {
         "title": "Sponsored Projects and Testing",
         "icon": "fas fa-industry",
-        "text_html": "Sponsored research on your problem, tested on our hardware: robot arms, the THEMIS humanoid, machine vision, high-speed imaging, and the vertical wind tunnel."
+        "text_html": "Sponsored research on your problem, tested on our hardware: robot arms, RockE the THEMIS humanoid, machine vision, high-speed imaging, and the vertical wind tunnel."
       },
       {
         "title": "Senior Design Sponsorship",
@@ -3270,7 +3271,7 @@
       }
     ],
     "offers_title": "What the Lab Brings",
-    "offers_html": "<ul><li>Hardware that runs: the THEMIS humanoid robot, robot arms for surgical instrument handling, crawling laparoscope prototypes, quadcopters, and a vertical wind tunnel built in the lab.</li><li>Depth across fields: nonlinear and fail-safe control, robotics and AI, fluid dynamics, composites manufacturing, and medical devices.</li><li>A strong publication record in peer-reviewed journals and conferences, including journal covers and featured articles.</li><li>Working ties with Oak Ridge National Laboratory, the University of Tennessee Medical Center, and faculty across the Tickle College of Engineering.</li><li>A large team of undergraduate and graduate researchers who build, test, and present their work.</li></ul>",
+    "offers_html": "<ul><li>Hardware that runs: RockE the THEMIS humanoid robot, robot arms for surgical instrument handling, crawling laparoscope prototypes, quadcopters, and a vertical wind tunnel built in the lab.</li><li>Depth across fields: nonlinear and fail-safe control, robotics and AI, fluid dynamics, composites manufacturing, and medical devices.</li><li>A strong publication record in peer-reviewed journals and conferences, including journal covers and featured articles.</li><li>Working ties with Oak Ridge National Laboratory, the University of Tennessee Medical Center, and faculty across the Tickle College of Engineering.</li><li>A large team of undergraduate and graduate researchers who build, test, and present their work.</li></ul>",
     "steps_title": "Start a Conversation",
     "steps": [
       {
